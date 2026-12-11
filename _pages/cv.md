@@ -11,8 +11,8 @@ redirect_from:
 
 Education / 学歴
 ======
-* Ph.D. in Engineering, Toyohashi University of Technology, Dec 9, 2026 \
-  2026年12月9日 豊橋技術科学大学 博士（工学）取得
+* Ph.D. in Engineering, Toyohashi University of Technology, Dec 2026 \
+  2026年12月 豊橋技術科学大学 博士（工学）取得
 * Doctoral coursework completed; left without a degree, Toyohashi University of Technology, Mar 2025 \
   2025年3月 豊橋技術科学大学 博士後期課程 単位取得退学
 * M.S. in Engineering, Toyohashi University of Technology, Mar 2022 \
