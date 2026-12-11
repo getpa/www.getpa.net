@@ -9,11 +9,23 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+Education / 学歴
 ======
-* Coursework Completed /wo Degree, Toyohashi University of Technology, Mar 2025
-* M.S. in Enginnering, Toyohashi University of Technology, Mar 2022
-* B.S. in Engineering, Toyohashi University of Technology, Mar 2020
+* Ph.D. in Engineering, Toyohashi University of Technology, Dec 2026 \
+  2026年12月 豊橋技術科学大学 博士（工学）取得
+  * Doctoral dissertation: Development and Verification of Learning Behavior Collection System for Flipped Classroom \
+    博士論文：反転授業のための学習行動収集システムの開発と評価
+* Doctoral coursework completed; left without a degree, Toyohashi University of Technology, Mar 2025 \
+  2025年3月 豊橋技術科学大学 博士後期課程 単位取得退学
+* M.S. in Engineering, Toyohashi University of Technology, Mar 2022 \
+  2022年3月 豊橋技術科学大学 修士（工学）
+  * 修士論文：教師のガイドによって学習の個性化を支援するシステムの開発と反転授業の事前学習動画における検証
+* B.S. in Engineering, Toyohashi University of Technology, Mar 2020 \
+  2020年3月 豊橋技術科学大学 学士（工学）
+  * 卒業論文：インタラクションの質に着目した反転授業の事前学習動画に対するアノテーション手法の提案
+* Associate (Jun-gakushi), National Institute of Technology, Toyota College, Mar 2018 \
+  2018年3月 豊田工業高等専門学校 情報工学科 卒業（準学士）
+  * 卒業論文：複合現実を用いた「思考・判断」の「表現」を支援するシステムの開発 ーHoloLensを用いた教育支援システムの一例としてー
 
 Publications
 ======
