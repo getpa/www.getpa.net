@@ -1,0 +1,57 @@
+name: Researcher data and exports
+
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - '_publications/**'
+      - '_teaching/**'
+      - '_talks/**'
+      - '_pages/research-outputs.md'
+      - '_pages/cv.md'
+      - '_pages/about.md'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'sync/**'
+      - '.github/sync/**'
+      - '.github/workflows/publications.yml'
+      - '.github/workflows/research-sync-*.yml'
+  push:
+    branches: [master, main]
+    paths:
+      - 'data/**'
+      - '_publications/**'
+      - '_teaching/**'
+      - '_talks/**'
+      - '_pages/research-outputs.md'
+      - '_pages/cv.md'
+      - '_pages/about.md'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'sync/**'
+      - '.github/sync/**'
+      - '.github/workflows/publications.yml'
+      - '.github/workflows/research-sync-*.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/publications.py validate
+      - run: python scripts/publications.py site --check
+      - run: python scripts/research_sync.py validate
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/publications.py drafts --out build/publications-drafts
+      - run: python scripts/research_profile.py drafts --out build/publications-drafts/profile-forms.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publications-drafts-unapproved
+          path: build/publications-drafts

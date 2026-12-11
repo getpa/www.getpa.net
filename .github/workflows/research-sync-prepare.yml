@@ -1,0 +1,85 @@
+name: Prepare researcher sync PR
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'data/**'
+      - 'sync/state.json'
+      - 'scripts/**'
+      - '.github/sync/**'
+
+concurrency:
+  group: research-sync-prepare
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  prepare:
+    if: github.repository == 'getpa/www.getpa.net' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/research_sync.py validate
+      - run: python -m unittest discover -s tests -v
+      - name: Prepare the exact proposed operations
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+        run: python scripts/research_sync.py prepare --source-commit "$SOURCE_SHA"
+      - name: Create draft approval PR as GitHub Actions bot
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const policy = JSON.parse(fs.readFileSync('.github/sync/policy.json', 'utf8'));
+            const plan = JSON.parse(fs.readFileSync('sync/pending/request.json', 'utf8'));
+            if (!plan.operations.length) {
+              core.summary.addHeading('No external writes to approve');
+              core.summary.addRaw(`${plan.blocked.length} items need live observation or required fields. Ask Codex to inspect these first.`);
+              await core.summary.write();
+              return;
+            }
+            const branch = policy.branch_prefix + plan.plan_hash.slice(0, 16);
+            const {owner, repo} = context.repo;
+            const existing = await github.rest.pulls.list({owner, repo, state: 'open', head: `${owner}:${branch}`});
+            if (existing.data.length) {
+              core.summary.addLink('Existing approval PR', existing.data[0].html_url);
+              await core.summary.write();
+              return;
+            }
+            const base = (await github.rest.git.getCommit({owner, repo, commit_sha: context.sha})).data;
+            const tree = await github.rest.git.createTree({owner, repo, base_tree: base.tree.sha,
+              tree: policy.request_files.map(path => ({path, mode: '100644', type: 'blob', content: fs.readFileSync(path, 'utf8')}))});
+            const commit = await github.rest.git.createCommit({owner, repo, message: 'Prepare reviewed researcher information sync',
+              tree: tree.data.sha, parents: [context.sha]});
+            try {
+              await github.rest.git.createRef({owner, repo, ref: `refs/heads/${branch}`, sha: commit.data.sha});
+            } catch (e) {
+              // A closed/merged request is immutable. Do not overwrite its approved head.
+              if (e.status === 422) throw new Error('Plan branch already exists; refresh observations for a new plan.');
+              throw e;
+            }
+            const body = [
+              '本人によるApproveとマージで、request.jsonに列挙された操作のみを承認します。',
+              `反映候補: ${plan.operations.length}件 / 現状確認待ち: ${plan.blocked.length}件`,
+              '確認待ちは書き込み対象外です。Files changedのreview.mdとrequest.jsonを確認してください。',
+              `Plan: ${plan.plan_hash}`,
+              '承認後に内容や外部の現状が変わった場合は新しい承認PRを作ります。'
+            ].join('\n\n');
+            const pr = await github.rest.pulls.create({owner, repo, base: context.ref.replace('refs/heads/', ''), head: branch,
+              title: `研究者情報の反映確認（${plan.operations.length}件・未確認${plan.blocked.length}件）`, body, draft: true});
+            core.summary.addLink('Approval PR (mark ready, review, Approve, merge)', pr.data.html_url);
+            await core.summary.write();
+      - uses: actions/upload-artifact@v4
+        with:
+          name: researcher-sync-plan
+          path: sync/pending

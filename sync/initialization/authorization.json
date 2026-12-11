@@ -1,0 +1,7 @@
+{
+  "authority": "explicit-user-request-in-chat",
+  "request": "担当経験のある科目(授業)，学歴・取得学位、所属学会、委員歴、受賞、講演・ポスター、研究データ・ソフトウェアも追加。そして，現状のデータをマージして，初期状態として各サービスに反映させたい。",
+  "date_reconciliation": "科研費の研究期間はresearchmap、研究員の着任はサイト／ORCIDの2025年5月を採用",
+  "plan_hash": "eb988c6dfb9e312360c8378d3de79259cfcb0d1c03cef99d5ee6b4229715433e",
+  "note": "初回の明示依頼の記録。GitHubのApproveレビューを意味しない。未知の項目はログイン後に照合してから反映する。"
+}

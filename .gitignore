@@ -1,2 +1,4 @@
 _site/
 .claude/
+build/
+__pycache__/

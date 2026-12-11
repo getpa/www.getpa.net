@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repository": "getpa/www.getpa.net",
+  "approvers": ["getpa"],
+  "request_authors": ["github-actions[bot]"],
+  "branch_prefix": "codex/research-sync-",
+  "observation_max_age_days": 7,
+  "request_files": ["sync/pending/request.json", "sync/pending/review.md"],
+  "allowed_origins": ["https://researchmap.jp", "https://orcid.org"],
+  "researchmap_profile": "https://researchmap.jp/getpa"
+}
