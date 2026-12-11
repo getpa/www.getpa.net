@@ -1,0 +1,1645 @@
+{
+  "schema_version": 1,
+  "observations": {
+    "researchmap:research_experience:waseda-research-associate": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "51078304",
+      "before": {
+        "organization": {
+          "ja": "早稲田大学",
+          "en": "Waseda University"
+        },
+        "department": {
+          "ja": "人間科学学術院",
+          "en": "Faculty of Human Sciences"
+        },
+        "role": {
+          "ja": "助手",
+          "en": "Research Associate"
+        },
+        "start_date": "2025-04",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/51078304",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 7.0
+    },
+    "researchmap:research_experience:tut-ict-ra": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805943",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "department": {
+          "ja": "IT活用教育センター",
+          "en": "Center for IT-based Education"
+        },
+        "role": {
+          "ja": "RA",
+          "en": "RA"
+        },
+        "start_date": "2020-04",
+        "end_date": "2020-06",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/49805943",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 7.0
+    },
+    "researchmap:research_experience:toyota-kosen-lecturer": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806011",
+      "before": {
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "department": {
+          "ja": "情報工学科",
+          "en": "Department of Information and Computer Engineering"
+        },
+        "role": {
+          "ja": "非常勤講師",
+          "en": "Part-time Lecturer"
+        },
+        "start_date": "2021-10",
+        "end_date": "2024-02",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/49806011",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:employment:tut-researcher": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "34265637",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "Department of Computer Science and Engineering",
+        "role": "Researcher",
+        "start_date": "2025-05",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/34265637",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.413793103448276
+    },
+    "researchmap:affiliations:waseda-morita": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:affiliation:0",
+      "before": {
+        "organization": {
+          "ja": "早稲田大学",
+          "en": "Waseda University"
+        },
+        "department": {
+          "ja": "人間科学学術院",
+          "en": "Faculty of Human Sciences"
+        },
+        "role": {
+          "ja": "助手",
+          "en": "Research Associate"
+        },
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.333333333333333
+    },
+    "researchmap:research_projects:waseda-2026R-049": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885237",
+      "before": {
+        "organization": {
+          "ja": "早稲田大学"
+        },
+        "title": {
+          "ja": "実空間のガウシアンスプラッティング再構成と仮想状況付加による没入型学習環境の開発"
+        },
+        "start_date": "2026-07",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "特定課題研究助成費 科研費連動"
+        },
+        "grant_number": "2026R-049",
+        "participation": "principal-investigator"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/54885237",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_projects:jsps-startup-2026": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "50806098",
+      "before": {
+        "organization": {
+          "ja": "日本学術振興会"
+        },
+        "title": {
+          "ja": "通信制高校における学習行動分析を基にした面接指導デザインと行動収集システムの改良"
+        },
+        "start_date": "2025-07-31",
+        "end_date": "2027-03-31",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "科学研究費助成事業 研究活動スタート支援"
+        },
+        "grant_number": "25K23217",
+        "amount": 2730000,
+        "currency": "JPY"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/50806098",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_projects:toyota-D25-ST-0081": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885135",
+      "before": {
+        "organization": {
+          "ja": "公益財団法人トヨタ財団"
+        },
+        "title": {
+          "ja": "通信制高校における多様なニーズを考慮した教師・生徒をつなぐ生成AI進路指導支援システムの開発"
+        },
+        "start_date": "2026-04",
+        "end_date": "2029-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "先端技術と共創する新たな人間社会"
+        },
+        "participation": "co-investigator"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/54885135",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_projects:jsps-kiban-a-2026": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "50806099",
+      "before": {
+        "organization": {
+          "ja": "日本学術振興会",
+          "en": "Japan Society for the Promotion of Science"
+        },
+        "title": {
+          "ja": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立",
+          "en": "Establishing a STEAM learning environment utilizing generative AI and XR technology to explore and create"
+        },
+        "start_date": "2024-04-01",
+        "end_date": "2029-03-31",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "科学研究費助成事業 基盤研究(A)",
+          "en": "Grants-in-Aid for Scientific Research Grant-in-Aid for Scientific Research (A)"
+        },
+        "grant_number": "24H00169",
+        "amount": 47710000,
+        "currency": "JPY"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/50806099",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_projects:waseda-2026E-040": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885262",
+      "before": {
+        "organization": {
+          "ja": "早稲田大学"
+        },
+        "title": {
+          "ja": "生体情報とクリックストリームを統合した学習者の状態推定システムの開発と検証"
+        },
+        "start_date": "2026-04",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "特定課題研究助成費 アーリーキャリア支援"
+        },
+        "grant_number": "2026E-040",
+        "participation": "principal-investigator"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/54885262",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_projects:waseda-2025C-585": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885186",
+      "before": {
+        "organization": {
+          "ja": "早稲田大学"
+        },
+        "title": {
+          "ja": "通信制高校における学習行動分析を基にした面接指導デザインと行動収集システムの改良"
+        },
+        "start_date": "2025-06",
+        "end_date": "2026-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "特定課題研究助成費 研究基盤形成"
+        },
+        "grant_number": "2025C-585",
+        "participation": "principal-investigator"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/54885186",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:education:doctoral-coursework": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805876",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "department": {
+          "ja": "大学院工学研究科",
+          "en": "Graduate School of Engineering"
+        },
+        "course": {
+          "ja": "情報・知能工学系",
+          "en": "Department of Computer Science and Engineering"
+        },
+        "outcome": {
+          "ja": "単位取得満期退学",
+          "en": "Coursework Completed /wo Degree"
+        },
+        "start_date": "2022-04",
+        "end_date": "2025-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/education/49805876",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:education:masters-program": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805866",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "department": {
+          "ja": "大学院工学研究科",
+          "en": "Graduate School of Engineering"
+        },
+        "course": {
+          "ja": "情報・知能工学系",
+          "en": "Department of Computer Science and Engineering"
+        },
+        "start_date": "2020-04",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/education/49805866",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:education:bachelors-program": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805860",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "department": {
+          "ja": "工学部",
+          "en": "Faculty of Engineering"
+        },
+        "course": {
+          "ja": "情報・知能工学系",
+          "en": "Department of Computer Science and Engineering"
+        },
+        "start_date": "2018-04",
+        "end_date": "2020-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/education/49805860",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:education:toyota-kosen": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805854",
+      "before": {
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "department": {
+          "ja": "情報工学科",
+          "en": "Department of Information and Computer Engineering"
+        },
+        "start_date": "2013-04",
+        "end_date": "2018-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/education/49805854",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806604": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806604",
+      "before": {
+        "organization": {
+          "ja": "日本学生支援機構"
+        },
+        "title": {
+          "ja": "特に優れた業績による返還免除（半額）"
+        },
+        "award_date": "2022-06",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2022-06",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806604",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806603": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806603",
+      "before": {
+        "organization": {
+          "ja": "リンナイ奨学財団"
+        },
+        "title": {
+          "ja": "給付奨学金"
+        },
+        "award_date": "2022-04",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2022-04",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806603",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806597": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806597",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "優秀学生支援制度 博士前期課程在学生支援"
+        },
+        "award_date": "2022-03",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2022-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806597",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806592": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806592",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "学生表彰（学術研究活動）"
+        },
+        "award_date": "2022-03",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2022-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806592",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806588": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806588",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "特別研究報告会（修士論文本審査会）最優秀特別研究発表賞"
+        },
+        "award_date": "2022-02",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2022-02",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806588",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806581": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806581",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "優秀学生支援制度 博士前期課程在学生支援"
+        },
+        "award_date": "2021-04",
+        "visibility": "public",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "start_date": "2021-04",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806581",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:awards:award-49806574": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806574",
+      "before": {
+        "organization": {
+          "ja": "2020年度先進的技術シンポジウム（ATS2020）"
+        },
+        "title": {
+          "ja": "優秀講演賞"
+        },
+        "award_date": "2021-03",
+        "visibility": "public",
+        "authors": [
+          "内山 慎太郎",
+          "小林 美緒",
+          "奥本 隼人",
+          "梅村 恭司",
+          "市川 裕子"
+        ],
+        "start_date": "2021-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/awards/49806574",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:degrees:master-engineering": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:degree:1",
+      "before": {
+        "degree": {
+          "ja": "修士（工学）",
+          "en": "Master (Engineering)"
+        },
+        "visibility": "public",
+        "role": {
+          "ja": "修士（工学）",
+          "en": "Master (Engineering)"
+        },
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "award_date": "2022-03",
+        "end_date": "2022-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 4.0
+    },
+    "researchmap:degrees:bachelor-engineering": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:degree:0",
+      "before": {
+        "degree": {
+          "ja": "学士（工学）",
+          "en": "Bachelor (Engineering)"
+        },
+        "visibility": "public",
+        "role": {
+          "ja": "学士（工学）",
+          "en": "Bachelor (Engineering)"
+        },
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "award_date": "2020-03",
+        "end_date": "2020-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 4.0
+    },
+    "researchmap:association_memberships:jsise-member": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805983",
+      "before": {
+        "organization": {
+          "ja": "教育システム情報学会",
+          "en": "Japanese Society for Information and Systems in Education"
+        },
+        "start_date": "2020-11",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805983",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:association_memberships:jset-member": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805977",
+      "before": {
+        "organization": {
+          "ja": "日本教育工学会",
+          "en": "Japan Society for Educational Technology"
+        },
+        "start_date": "2019-08",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805977",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:committee_memberships:icaicta2024-chair": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805895",
+      "before": {
+        "organization": {
+          "en": "The 11th International Conference on Advanced Informatics: Concepts, Theory and Applications"
+        },
+        "role": {
+          "en": "Publicity Chair"
+        },
+        "start_date": "2024-03",
+        "end_date": "2024-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805895",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:committee_memberships:koyodai-advisor": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55411010",
+      "before": {
+        "organization": {
+          "ja": "早稲田大阪学園 向陽台高等学校"
+        },
+        "role": {
+          "ja": "指導助言者"
+        },
+        "description": {
+          "ja": "文部科学省「多様性に応じた新時代の学び充実支援事業」"
+        },
+        "start_date": "2023-05",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55411010",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:committee_memberships:icaicta2022-chair": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805892",
+      "before": {
+        "organization": {
+          "en": "The 9th International Conference on Advanced Informatics: Concepts, Theory and Applications"
+        },
+        "role": {
+          "en": "Publicity Co-chair"
+        },
+        "start_date": "2022-03",
+        "end_date": "2022-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805892",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:committee_memberships:icaicta2020-chair": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805886",
+      "before": {
+        "organization": {
+          "en": "The 7th International Conference on Advanced Informatics: Concepts, Theory and Applications"
+        },
+        "role": {
+          "en": "Publicity Co-chair"
+        },
+        "start_date": "2020-01",
+        "end_date": "2020-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805886",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:teaching_experience:2021-autumn-nittc": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806045",
+      "before": {
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "title": {
+          "ja": "プログラミング言語論",
+          "en": "Programming Language Theory"
+        },
+        "start_date": "2021-10",
+        "end_date": "2024-02",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806045",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:teaching_experience:2023-autumn-nittc": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806528",
+      "before": {
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "title": {
+          "ja": "工学実験",
+          "en": "Engineering Experiment"
+        },
+        "start_date": "2023-11",
+        "end_date": "2023-12",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806528",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2018-08-14-ICAICTA2018": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806063",
+      "before": {
+        "title": "MIXED REALITY WITH HOLOLENS TO ENHANCE THE EXPRESSION ABILITY IN EDUCATION",
+        "authors": [
+          "Shintaro Uchiyama",
+          "Hiroshi Inagaki"
+        ],
+        "publication_date": "2018-09",
+        "venue": "The proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications",
+        "category": "published_papers",
+        "doi": "",
+        "publishing_type": "international_conference_proceedings"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/49806063",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2018-08-14-ICAICTA2018": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939120",
+      "before": {
+        "title": "MIXED REALITY WITH HOLOLENS TO ENHANCE THE\n               EXPRESSION ABILITY IN EDUCATION",
+        "publication_date": "2018",
+        "doi": "",
+        "venue": "2018 5th International Conference on Advanced Informatics:\n               Concept, Theory, and Applications",
+        "authors": [
+          "Uchiyama, Shintaro",
+          "Inagaki, Hiroshi"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939120",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:published_papers:2019-09-20-ICAICTA2019": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806099",
+      "before": {
+        "title": "Usefulness of Instructor Annotations on Flipped Learning Preparation Video System",
+        "authors": [
+          "Shintaro Uchiyama",
+          "Hayato Okumoto",
+          "Mitsuo Yoshida",
+          "Yuko Ichikawa",
+          "Kyoji Umemura"
+        ],
+        "publication_date": "2019-09",
+        "venue": "2019 International Conference of Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+        "category": "published_papers",
+        "doi": "10.1109/icaicta.2019.8904173",
+        "publishing_type": "international_conference_proceedings",
+        "url": "https://doi.org/10.1109/icaicta.2019.8904173"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/49806099",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2019-09-20-ICAICTA2019": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137938187",
+      "before": {
+        "title": "Usefulness of Instructor Annotations on Flipped Learning Preparation Video System",
+        "publication_date": "2019-09",
+        "doi": "10.1109/icaicta.2019.8904173",
+        "venue": "2019 International Conference of Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+        "url": "http://dx.doi.org/10.1109/icaicta.2019.8904173",
+        "authors": [
+          "Shintaro Uchiyama",
+          "Hayato Okumoto",
+          "Mitsuo Yoshida",
+          "Yuko Ichikawa",
+          "Kyoji Umemura"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137938187",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 10
+    },
+    "researchmap:misc:2020-02-29-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806277",
+      "before": {
+        "title": "Area Selector：インタラクションの質に着目した反転授業の事前学習動画に対するアノテーション手法",
+        "authors": [
+          "内山 慎太郎",
+          "吉田 光男",
+          "市川 裕子",
+          "梅村 恭司"
+        ],
+        "publication_date": "2020-02",
+        "venue": "日本教育工学会 2020年春季全国大会 講演論文集",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806277",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2020-02-29-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939119",
+      "before": {
+        "title": "Area Selector：インタラクションの質に着目した反転授業の事前学習動画に対するアノテーション手法",
+        "publication_date": "2020",
+        "doi": "",
+        "venue": "日本教育工学会 2020年春季全国大会 講演論文集",
+        "authors": [
+          "内山, 慎太郎",
+          "吉田, 光男",
+          "市川, 裕子",
+          "梅村, 恭司"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939119",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:misc:2020-09-12-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806286",
+      "before": {
+        "title": "スマートフォンを用いた簡易VR環境によるオンライン対面授業受講環境のプロトタイプ構築",
+        "authors": [
+          "内山 慎太郎",
+          "吉田 光男",
+          "梅村 恭司"
+        ],
+        "publication_date": "2020-09",
+        "venue": "日本教育工学会 2020年秋季全国大会 講演論文集",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806286",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2020-09-12-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939115",
+      "before": {
+        "title": "スマートフォンを用いた簡易VR環境によるオンライン対面授業受講環境のプロトタイプ構築",
+        "publication_date": "2020",
+        "doi": "",
+        "venue": "日本教育工学会 2020年秋季全国大会 講演論文集",
+        "authors": [
+          "内山, 慎太郎",
+          "吉田, 光男",
+          "梅村, 恭司"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939115",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:misc:2020-12-16-wiss2020": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806291",
+      "before": {
+        "title": "個別の位置指定を集約することで全体の意見分布を共有するシステム",
+        "authors": [
+          "門下 佳樹",
+          "内山 慎太郎",
+          "吉田 光男",
+          "梅村 恭司"
+        ],
+        "publication_date": "2020-12",
+        "venue": "",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806291",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2020-12-16-wiss2020": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939117",
+      "before": {
+        "title": "個別の位置指定を集約することで全体の意見分布を共有するシステム",
+        "publication_date": "2020",
+        "doi": "",
+        "venue": "第28回インタラクティブシステムとソフトウェアに関するワークショップ",
+        "authors": [
+          "門下, 佳樹",
+          "内山, 慎太郎",
+          "吉田, 光男",
+          "梅村, 恭司"
+        ]
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939117",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:misc:2021-03-09-ats2020": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806368",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築",
+        "authors": [
+          "内山 慎太郎",
+          "小林 美緒",
+          "奥本 隼",
+          "梅村 恭司",
+          "市川 裕子"
+        ],
+        "publication_date": "2021-03",
+        "venue": "2020年度先進的技術シンポジウム（ATS2020）",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806368",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2021-03-09-ats2020": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939122",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築",
+        "publication_date": "2021",
+        "doi": "",
+        "authors": [
+          "内山, 慎太郎",
+          "小林, 美緒",
+          "奥本, 隼",
+          "梅村, 恭司",
+          "市川, 裕子"
+        ]
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939122",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:misc:2021-08-17-ISATE2021": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806418",
+      "before": {
+        "title": "Utilizing ICT in a Practical Lecture of Information Literacy for First-Year Students at Anan KOSEN",
+        "authors": [
+          "M Kobayashi",
+          "T Matsumoto",
+          "S Uchiyama",
+          "H Okumoto",
+          "Y Ichikawa",
+          "K Umemura"
+        ],
+        "publication_date": "2021-08",
+        "venue": "The proceedings of 14th International Symposium on Advances in Technology Education",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806418",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2021-08-17-ISATE2021": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939112",
+      "before": {
+        "title": "Utilizing ICT in a Practical Lecture of Information Literacy\n               for First-Year Students at Anan KOSEN",
+        "publication_date": "2021",
+        "doi": "",
+        "venue": "14th International Symposium on Advances in Technology Education",
+        "url": "https://julkaisut.turkuamk.fi/isbn9789522167941.pdf",
+        "authors": [
+          "Kobayashi, M",
+          "Matsumoto, T",
+          "Uchiyama, S",
+          "Okumoto, H and\n               Ichikawa, Y",
+          "Umemura, K"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939112",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:misc:2022-03-08-ats2021": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806460",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築",
+        "authors": [
+          "ドルジプレブ トゥルムンフ",
+          "小林 美緒",
+          "内山 慎太郎",
+          "梅村 恭司",
+          "奥本 隼"
+        ],
+        "publication_date": "2022-03",
+        "venue": "2021年度先進的技術シンポジウム（ATS2021）",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806460",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2022-03-08-ats2021": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939114",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の 大学・高専・企業共同作業による構築",
+        "publication_date": "2022",
+        "doi": "",
+        "authors": [
+          "ドルジプレブ, トゥルムンフ",
+          "小林, 美緒",
+          "内山, 慎太郎",
+          "梅村, 恭司",
+          "奥本, 隼"
+        ]
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939114",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:published_papers:2022-journal-jset": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805741",
+      "before": {
+        "title": "反転授業の事前学習動画において教師から学習者に対してアノテーションを付与する機能の開発と検証",
+        "authors": [
+          "内山慎太郎",
+          "吉田光男",
+          "梅村恭司"
+        ],
+        "publication_date": "2022",
+        "venue": "日本教育工学会論文誌",
+        "category": "published_papers",
+        "doi": "10.15077/jjet.45092",
+        "publishing_type": "scientific_journal",
+        "volume": "46",
+        "issue": "2",
+        "pages": "377--392",
+        "url": "https://doi.org/10.15077/jjet.45092"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/49805741",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2022-journal-jset": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "137939113",
+      "before": {
+        "title": "反転授業の事前学習動画において教師から学習者に対してアノテーションを付与する機能の開発と検証",
+        "publication_date": "2022",
+        "doi": "10.15077/jjet.45092",
+        "venue": "日本教育工学会論文誌",
+        "url": "http://dx.doi.org/10.15077/jjet.45092",
+        "authors": [
+          "内山, 慎太郎",
+          "吉田, 光男",
+          "梅村, 恭司"
+        ],
+        "type": "journal-article"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939113",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 10
+    },
+    "researchmap:misc:2023-07-24-arxiv": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49805742",
+      "before": {
+        "title": "Large Language Model-based System to Provide Immediate Feedback to Students in Flipped Classroom Preparation Learning",
+        "authors": [
+          "Shintaro Uchiyama",
+          "Kyoji Umemura",
+          "Yusuke Morita"
+        ],
+        "publication_date": "2023",
+        "venue": "",
+        "category": "misc",
+        "doi": "10.48550/arxiv.2307.11388",
+        "url": "https://doi.org/10.48550/ARXIV.2307.11388"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49805742",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2023-07-24-arxiv": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "139212153",
+      "before": {
+        "title": "Large Language Model-based System to Provide Immediate Feedback to Students in Flipped Classroom Preparation Learning",
+        "publication_date": "2023",
+        "doi": "10.48550/arxiv.2307.11388",
+        "url": "https://arxiv.org/abs/2307.11388",
+        "authors": [
+          "Shintaro Uchiyama",
+          "Kyoji Umemura",
+          "Yusuke Morita"
+        ],
+        "type": "preprint"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/139212153",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 10
+    },
+    "researchmap:misc:2023-09-16-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806478",
+      "before": {
+        "title": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム",
+        "authors": [
+          "内山 慎太郎",
+          "梅村 恭司",
+          "森田 裕介"
+        ],
+        "publication_date": "2023-09",
+        "venue": "日本教育工学会 2023年秋季全国大会 講演論文集",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806478",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2023-12-01-gradforum2023": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806491",
+      "before": {
+        "title": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
+        "authors": [
+          "内山慎太郎"
+        ],
+        "publication_date": "2023-12",
+        "venue": "大学院教育改革フォーラム2023",
+        "category": "misc",
+        "doi": "",
+        "publishing_type": "summary_national_conference"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806491",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2025-03-04-speasip2025": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "49806508",
+      "before": {
+        "title": "非自己回帰音声認識モデルのドメイン適応における温度パラメータの効果",
+        "authors": [
+          "内山 慎太郎",
+          "高城 巽成",
+          "若林 佑幸",
+          "北岡教英"
+        ],
+        "publication_date": "2025-03",
+        "venue": "第11回 音声・音響・信号処理ワークショップ（SPEASIP）",
+        "category": "misc",
+        "doi": "",
+        "pages": "SLP-95"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/49806508",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2025-09-27-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337213",
+      "before": {
+        "title": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討",
+        "authors": [
+          "内山 慎太郎",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "publication_date": "2025-09",
+        "venue": "日本教育工学会 2025年秋季全国大会 講演論文集",
+        "category": "misc",
+        "doi": "",
+        "issue": "2-C04",
+        "pages": "199--200"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/54337213",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2026-03-07-jset-annual-biometric-mouse": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337214",
+      "before": {
+        "title": "自宅での講義動画視聴システムの利用を想定した生体情報計測マウスの開発と予備評価",
+        "authors": [
+          "内山 慎太郎",
+          "鈴木 涼太",
+          "森田 裕介"
+        ],
+        "publication_date": "2026-03",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "category": "misc",
+        "doi": "",
+        "issue": "2-S04B4",
+        "pages": "303--304"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/54337214",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2026-03-07-jset-annual-disaster-ai": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337215",
+      "before": {
+        "title": "画像生成AIを用いた防災コンテンツの防災教育応用に関する統合的分析",
+        "authors": [
+          "川口 夕璃",
+          "内山 慎太郎",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "publication_date": "2026-03",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "category": "misc",
+        "doi": "",
+        "issue": "1-S13J2",
+        "pages": "103--104"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/54337215",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:misc:2026-03-07-jset-annual-soccer-content": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337216",
+      "before": {
+        "title": "サッカーの攻撃選手視点で制作したコンテンツにおける提示方法の評価",
+        "authors": [
+          "平野 右京",
+          "内山 慎太郎",
+          "仲谷 佳恵",
+          "森田 裕介"
+        ],
+        "publication_date": "2026-03",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "category": "misc",
+        "doi": "",
+        "issue": "3-S13Z1",
+        "pages": "411--412"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/54337216",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-06-kagakukyoiku-kenkyu": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337167",
+      "before": {
+        "title": "公立通信制高校数学Ⅰの単位修得率向上を目指した個別化教授システムによる面接指導の設計と実践",
+        "authors": [
+          "加藤圭太",
+          "降矢菜々香",
+          "内山慎太郎",
+          "森田裕介"
+        ],
+        "publication_date": "2026-06",
+        "venue": "科学教育研究",
+        "category": "published_papers",
+        "doi": "",
+        "publishing_type": "scientific_journal",
+        "volume": "50",
+        "issue": "2",
+        "pages": "174--186"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/54337167",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-10-jset-learning-behavior": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885516",
+      "before": {
+        "title": "動画・スライド統合ログ収集システムを活用した学習行動把握と支援判断の可能性の検討",
+        "authors": [
+          "内山 慎太郎",
+          "廣中 詩織",
+          "森田 裕介",
+          "梅村 恭司"
+        ],
+        "publication_date": "2026-10",
+        "venue": "日本教育工学会論文誌（in press）",
+        "category": "published_papers",
+        "doi": "10.15077/jjet.50033",
+        "publishing_type": "scientific_journal",
+        "volume": "50",
+        "issue": "3",
+        "url": "https://doi.org/10.15077/jjet.50033"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/54885516",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-12-jset-disaster-ai": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54885492",
+      "before": {
+        "title": "画像生成AIを用いた全天球画像編集による防災教育教材作製方法の提案と評価",
+        "authors": [
+          "内山 慎太郎",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "publication_date": "2026-12",
+        "venue": "日本教育工学会論文誌（in press）",
+        "category": "published_papers",
+        "doi": "",
+        "publishing_type": "scientific_journal",
+        "volume": "50",
+        "issue": "Suppl."
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/54885492",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-cscl": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "54337159",
+      "before": {
+        "title": "A Case Study on the Effect of TAs’ Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions",
+        "authors": [
+          "Nozomi Fujikawa",
+          "Sanii Mizuno",
+          "Shintaro Uchiyama",
+          "Yusuke Morita"
+        ],
+        "publication_date": "2026",
+        "venue": "19th International Conference on Computer-Supported Collaborative Learning (CSCL)",
+        "category": "published_papers",
+        "doi": "",
+        "publishing_type": "international_conference_proceedings",
+        "pages": "464--468"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/54337159",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-jssej-steam": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55288144",
+      "before": {
+        "title": "科学教育に関連したSTEAM教育研究の現状把握と課題抽出の試み―国内の実践研究に焦点を当てて―",
+        "authors": [
+          "森田 裕介",
+          "内山 慎太郎",
+          "江草 遼平",
+          "木村 優里",
+          "瀬戸崎 典夫",
+          "北澤 武",
+          "辻 宏子"
+        ],
+        "publication_date": "2026-07",
+        "venue": "科学教育研究",
+        "category": "published_papers",
+        "doi": "10.14935/jssej.50.47",
+        "publishing_type": "scientific_journal",
+        "volume": "50",
+        "issue": "2",
+        "pages": "47--60",
+        "url": "https://doi.org/10.14935/jssej.50.47"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/55288144",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:published_papers:2026-11-16-vrst-soccer": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55411072",
+      "before": {
+        "title": "A Prototype VR Content Integrating Gaze-Tracking and Bodily-Motion Measurement for 1-on-1 Soccer Training",
+        "authors": [
+          "Ukyou Hirano",
+          "Shintaro Uchiyama",
+          "Yusuke Morita"
+        ],
+        "publication_date": "2026-11-16",
+        "venue": "Proceedings of the 32nd ACM Symposium on Virtual Reality Software and Technology",
+        "category": "published_papers",
+        "doi": "10.1145/3822517.3849924",
+        "publishing_type": "international_conference_proceedings",
+        "pages": "1--2",
+        "url": "https://doi.org/10.1145/3822517.3849924"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/55411072",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:work:2026-11-16-vrst-soccer": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "233555007",
+      "before": {
+        "title": "A Prototype VR Content Integrating Gaze-Tracking and Bodily-Motion Measurement for 1-on-1 Soccer Training",
+        "publication_date": "2026-11-16",
+        "doi": "10.1145/3822517.3849924",
+        "url": "https://doi.org/10.1145/3822517.3849924",
+        "authors": [
+          "Ukyou Hirano",
+          "Shintaro Uchiyama",
+          "Yusuke Morita"
+        ],
+        "type": "conference-paper"
+      },
+      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/233555007",
+      "read_only": true,
+      "public_only": true,
+      "match_score": 10
+    }
+  }
+}
