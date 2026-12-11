@@ -9,11 +9,16 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+Education / 学歴
 ======
-* Coursework Completed /wo Degree, Toyohashi University of Technology, Mar 2025
-* M.S. in Enginnering, Toyohashi University of Technology, Mar 2022
-* B.S. in Engineering, Toyohashi University of Technology, Mar 2020
+* Ph.D. in Engineering, Toyohashi University of Technology, Dec 9, 2026 \
+  2026年12月9日 豊橋技術科学大学 博士（工学）取得
+* Doctoral coursework completed; left without a degree, Toyohashi University of Technology, Mar 2025 \
+  2025年3月 豊橋技術科学大学 博士後期課程 単位取得退学
+* M.S. in Engineering, Toyohashi University of Technology, Mar 2022 \
+  2022年3月 豊橋技術科学大学 修士（工学）
+* B.S. in Engineering, Toyohashi University of Technology, Mar 2020 \
+  2020年3月 豊橋技術科学大学 学士（工学）
 
 Publications
 ======

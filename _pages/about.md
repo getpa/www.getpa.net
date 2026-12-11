@@ -18,6 +18,9 @@ Researcher (Spoken Language Processing Laboratory), Department of Computer Scien
 After graduating from National Institute of Technology, Toyota College; I entered Toyohashi University of Technology.\
 豊田工業高等専門学校を卒業後，豊橋技術科学大学に進学．
 
+I received my Ph.D. in Engineering from Toyohashi University of Technology on December 9, 2026.\
+2026年12月9日，豊橋技術科学大学にて博士（工学）を取得．
+
 Now I mainly research about the information system that helps to do Flipped Learning with Educational Technology.\
 主に反転授業を支援するシステムの研究開発，評価に従事．システム開発では主にサーバーサイドでRuby on Rails，フロントエンドでTypeScript(Angular + Ionic)を用いている．データ分析にはJuliaを利用．
 
