@@ -31,7 +31,7 @@ def rm_fields(raw, section):
     for target, candidates in {
         'organization': ('affiliation', 'association', 'academic_society_name', 'institution_name', 'offer_organization'),
         'department': ('section', 'department'), 'role': ('job', 'committee_name'),
-        'title': ('paper_title', 'award_name', 'subject_name', 'research_project_title'),
+        'title': ('paper_title', 'award_name', 'subject_name', 'research_project_title', 'presentation_title', 'work_title'),
         'degree': ('degree',), 'course': ('course',), 'outcome': ('note',),
         'description': ('description',), 'award_date': ('award_date',),
     }.items():
@@ -64,6 +64,21 @@ def rm_fields(raw, section):
             fields['pages'] = raw['starting_page'] + ('--' + raw['ending_page'] if raw.get('ending_page') else '')
         if raw.get('see_also'):
             fields['url'] = next((x['@id'] for x in raw['see_also'] if x.get('@id', '').startswith('http')), '')
+    if section in ('presentations', 'works'):
+        fields = {k: v for k, v in fields.items() if k in ('title', 'description', 'visibility')}
+        if raw.get('publication_date'):
+            fields['publication_date'] = raw['publication_date']
+        author_key = 'presenters' if section == 'presentations' else 'creators'
+        names = raw.get(author_key, {})
+        if names:
+            fields['authors'] = [r['name'] for r in names.get('ja', names.get('en', []))]
+        if raw.get('event'):
+            fields['venue'] = raw['event']
+        if raw.get('see_also'):
+            fields['url'] = raw['see_also'][0]['@id']
+        if section == 'presentations':
+            fields['work_type'] = {'poster_presentation': 'conference-poster',
+                                   'public_discourse': 'lecture-speech'}.get(raw.get('presentation_type'), raw.get('presentation_type'))
     if section == 'awards':
         fields['authors'] = [r['name'] for r in raw.get('winners', {}).get('ja', [])]
         fields['start_date'] = raw.get('award_date')
@@ -90,7 +105,7 @@ def rm_fields(raw, section):
     return fields
 
 
-def orcid_records(record, works):
+def orcid_records(record, works, funding=()):
     summary = record['activities-summary']
     result = []
     for section, container in [('employment', 'employments'), ('education', 'educations'),
@@ -105,18 +120,52 @@ def orcid_records(record, works):
                               'department': raw.get('department-name') or '', 'role': raw.get('role-title') or '',
                               'start_date': date(raw.get('start-date')), 'end_date': date(raw.get('end-date')),
                               'ongoing': raw.get('end-date') is None, 'visibility': raw.get('visibility', 'public').lower()}
+                    if section == 'distinction':
+                        fields.update(title=raw.get('role-title') or '', award_date=fields['start_date'], ongoing=False)
                     result.append({'section': section, 'remote_id': str(raw['put-code']), 'fields': fields,
                                    'evidence': 'https://orcid.org' + raw['path'],
                                    'read_only': bool((raw.get('source') or {}).get('source-client-id'))})
     normalized = pubs.orcid_snapshot(works, record['orcid-identifier']['path'])
     for raw, normalized_work in zip(works, normalized['records']):
+        if raw.get('type') in ('conference-poster', 'lecture-speech', 'software', 'data-set'):
+            normalized_work['fields']['work_type'] = raw['type']
+        normalized_work['fields']['visibility'] = raw.get('visibility', 'public').lower()
         result.append({'section': 'work', 'remote_id': normalized_work['remote_id'],
                        'fields': normalized_work['fields'], 'evidence': 'https://orcid.org' + raw['path'],
+                       'read_only': bool((raw.get('source') or {}).get('source-client-id'))})
+    for raw in funding:
+        expected = '/' + record['orcid-identifier']['path'] + '/funding/'
+        if not raw.get('path', '').startswith(expected):
+            raise ValueError('ORCID funding belongs to a different account')
+        fields = {'title': raw['title']['title']['value'],
+                  'organization': raw['organization']['name'],
+                  'organization_address': raw['organization']['address'],
+                  'program': (raw.get('organization-defined-type') or {}).get('value', ''),
+                  'funding_type': raw['type'],
+                  'start_date': date(raw.get('start-date')), 'end_date': date(raw.get('end-date')),
+                  'ongoing': raw.get('end-date') is None, 'visibility': raw['visibility'].lower()}
+        for identifier in (raw.get('external-ids') or {}).get('external-id') or []:
+            if identifier['external-id-type'] == 'grant_number' and identifier['external-id-relationship'] == 'self':
+                fields['grant_number'] = identifier['external-id-value']
+        if raw.get('amount'):
+            fields.update(amount=float(raw['amount']['value']), currency=raw['amount']['currency-code'])
+        if raw.get('url'):
+            fields['url'] = raw['url']['value']
+        result.append({'section': 'funding', 'remote_id': str(raw['put-code']), 'fields': fields,
+                       'evidence': 'https://orcid.org' + raw['path'],
                        'read_only': bool((raw.get('source') or {}).get('source-client-id'))})
     return result
 
 
 def matching_score(wanted, current):
+    # A paper and its poster may have the same title and year but are distinct works.
+    wanted_type = wanted.get('work_type') or wanted.get('type')
+    current_type = current.get('work_type') or current.get('type')
+    if wanted_type and current_type and wanted_type != current_type:
+        return -1
+    if wanted.get('grant_number') and current.get('grant_number'):
+        if wanted['grant_number'] != current['grant_number']:
+            return -1
     if wanted.get('doi') and current.get('doi'):
         return 10 if pubs.doi(wanted['doi']) == pubs.doi(current['doi']) else -1
     score = 0
@@ -145,11 +194,11 @@ def matching_score(wanted, current):
     return score
 
 
-def import_public(data, state, policy, researchmap, orcid, works):
+def import_public(data, state, policy, researchmap, orcid, works, funding=()):
     timestamp = dt.datetime.now(dt.timezone.utc).isoformat()
     observations = dict(state['observations'])
     rm_groups = {g['@type']: g['items'] for g in researchmap['@graph']}
-    current_orcid = orcid_records(orcid, works)
+    current_orcid = orcid_records(orcid, works, funding)
     record_map = {r['id']: profile.effective(r, data['profile'])
                   for section in profile.ALL_SECTIONS for r in data['profile'][section]}
     record_map.update({r['id']: r for r in data['publications']['publications']})
@@ -172,7 +221,9 @@ def import_public(data, state, policy, researchmap, orcid, works):
                 if score >= (4 if section in ('published_papers', 'misc') else 2):
                     candidates.append((score, raw['rm:id'], fields, raw['@id'], False))
         else:
-            candidates = [(matching_score(form['fields'], r['fields']), r['remote_id'], r['fields'], r['evidence'], r['read_only'])
+            external_id = source.get('orcid_put_code') or source.get('orcid', {}).get('put_code')
+            candidates = [(100 if external_id and str(external_id) == r['remote_id'] else matching_score(form['fields'], r['fields']),
+                           r['remote_id'], r['fields'], r['evidence'], r['read_only'])
                           for r in current_orcid if r['section'] == form['section']]
             candidates = [r for r in candidates if r[0] >= (4 if form['section'] == 'work' else 2)]
         candidates.sort(key=lambda r: r[0], reverse=True)
@@ -203,12 +254,14 @@ def main():
     parser.add_argument('--researchmap', required=True)
     parser.add_argument('--orcid', required=True)
     parser.add_argument('--orcid-works', required=True)
+    parser.add_argument('--orcid-funding', help='Optional full public ORCID funding records')
     parser.add_argument('--out', default='build/imported-public-state.json')
     args = parser.parse_args()
     data = sync.sources()
     state = pubs.read(sync.ROOT / 'sync/state.json')
     policy = pubs.read(sync.ROOT / '.github/sync/policy.json')
-    output = import_public(data, state, policy, pubs.read(args.researchmap), pubs.read(args.orcid), pubs.read(args.orcid_works))
+    output = import_public(data, state, policy, pubs.read(args.researchmap), pubs.read(args.orcid), pubs.read(args.orcid_works),
+                           pubs.read(args.orcid_funding) if args.orcid_funding else ())
     pubs.write(args.out, pubs.dump(output))
     print('Observed public existing items:', len(output['observations']))
 

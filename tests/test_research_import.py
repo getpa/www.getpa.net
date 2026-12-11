@@ -11,6 +11,39 @@ import research_sync as sync
 
 
 class ImportTest(unittest.TestCase):
+    def test_paper_and_poster_with_identical_titles_are_distinct(self):
+        self.assertLess(importer.matching_score(
+            {'title': 'Same research', 'type': 'conference-paper'},
+            {'title': 'Same research', 'work_type': 'conference-poster'}), 0)
+
+    def test_full_funding_keeps_grant_number_amount_and_account(self):
+        account = '0009-0004-9912-6283'
+        record = {'orcid-identifier': {'path': account}, 'activities-summary': {}}
+        funding = {'path': '/' + account + '/funding/42', 'put-code': 42,
+                   'title': {'title': {'value': 'Project'}}, 'type': 'grant',
+                   'organization': {'name': 'University', 'address': {'city': 'City', 'country': 'JP'}},
+                   'visibility': 'public', 'amount': {'value': '1200.0', 'currency-code': 'JPY'},
+                   'external-ids': {'external-id': [{'external-id-type': 'grant_number',
+                       'external-id-value': 'G-42', 'external-id-relationship': 'self'}]}}
+        result = importer.orcid_records(record, [], [funding])[0]
+        self.assertEqual(result['fields']['grant_number'], 'G-42')
+        self.assertEqual(result['fields']['amount'], 1200)
+        self.assertEqual(result['remote_id'], '42')
+        funding['path'] = '/another-account/funding/42'
+        with self.assertRaises(ValueError):
+            importer.orcid_records(record, [], [funding])
+
+    def test_researchmap_poster_and_software_are_observable(self):
+        fields = importer.rm_fields({'presentation_title': {'ja': '発表'},
+            'presenters': {'ja': [{'name': 'Author'}]}, 'presentation_type': 'poster_presentation',
+            'event': {'ja': '大会'}, 'publication_date': '2026-03', 'display': 'disclosed'}, 'presentations')
+        self.assertEqual(fields['work_type'], 'conference-poster')
+        self.assertEqual(fields['authors'], ['Author'])
+        fields = importer.rm_fields({'work_title': {'ja': 'ソフトウェア'},
+            'creators': {'ja': [{'name': 'Author'}]},
+            'see_also': [{'@id': 'https://example.org/software'}]}, 'works')
+        self.assertEqual(fields['url'], 'https://example.org/software')
+
     def test_different_department_and_degree_do_not_match(self):
         wanted = {'organization': 'University', 'role': 'RA', 'department': 'Leading programme'}
         other = {'organization': 'University', 'role': 'RA', 'department': 'IT Centre'}

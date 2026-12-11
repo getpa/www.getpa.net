@@ -25,8 +25,14 @@
         "markdown": "* 2025/4-継続中 早稲田大学 人間科学学術院 助手\n",
         "source_hash": "f475e4652edad84cef57efd4be6cef64ab3bac4f758c13f8c978a79e67c5ad0e"
       },
-      "organization_address": null,
-      "orcid_language": "en"
+      "organization_address": {
+        "city": "Tokyo",
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "orcid_language": "en",
+      "orcid_put_code": "34265581",
+      "researchmap_id": "51078304"
     },
     {
       "id": "waseda-osaka-staff",
@@ -50,7 +56,8 @@
         "markdown": "* 2023/6-2024/3 早稲田大阪学園 非常勤職員\n",
         "source_hash": "04402a2c0696808612b4f6ae51583cf9b3c05b19c31a55128aa44666f0edf9f6"
       },
-      "organization_address": null
+      "organization_address": null,
+      "researchmap_id": "55643876"
     },
     {
       "id": "toyota-kosen-lecturer",
@@ -73,12 +80,17 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyota",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "researchmap_id": "49806011",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_experience/49806011"
       ],
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "41282700"
     },
     {
       "id": "tut-leading-ra",
@@ -102,7 +114,13 @@
         "markdown": "* 2020/4-2022/3\tリーディングプログラム RA\n",
         "source_hash": "a320a0b07806389c76ccbef3994c4a670c2e16a58d58a22a76358b4ef62cb8a3"
       },
-      "organization_address": null
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "orcid_put_code": "41282655",
+      "researchmap_id": "55643877"
     },
     {
       "id": "tut-ict-ra",
@@ -126,7 +144,13 @@
         "markdown": "* 2020/4-2020/6\tIT活用教育センター RA\n",
         "source_hash": "58997ec5ebb460bc5ff352822b7aec9f9b923b2f5d22ce866fe1a5b808b9dbb2"
       },
-      "organization_address": null
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "orcid_put_code": "41282684",
+      "researchmap_id": "49805943"
     },
     {
       "id": "software-unregister",
@@ -235,7 +259,7 @@
       "export_enabled": false,
       "site": {
         "markdown": "* 2025/5-継続中 早稲田大阪学園向陽台高等学校 実証研究 外部専門家委員\n",
-        "source_hash": "2194aeac5a3fed30d2e6165ce4abea3a6b52768c590889f3e247bfd32c4b2536"
+        "source_hash": "624dd4b63d13195b4baae5b458f7664a6047f2db9e3dec9420a03bbff3b2ca56"
       }
     },
     {
@@ -263,8 +287,17 @@
         "markdown": "* 2025/5-継続中 豊橋技術科学大学 情報・知能工学系 非常勤研究員（音声言語処理研究室）\n",
         "source_hash": "c10101b87bdba715d0f1ddc72e31bc3e7396a030e857be09870adf17b98b6e73"
       },
-      "organization_address": null,
-      "orcid_language": "en"
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "orcid_language": "en",
+      "orcid_put_code": "34265637",
+      "researchmap_career_ids": [
+        "55411105",
+        "55643874"
+      ]
     },
     {
       "id": "waseda-morita",
@@ -304,7 +337,8 @@
         "markdown": "* 2024/4-2025/3\t豊橋技術科学大学 情報・知能工学系 音声言語処理研究室\n",
         "source_hash": "f5a79255c40e7051396bc320b41d469ac31b65db69f55e5741ea7957a5257a95"
       },
-      "organization_address": null
+      "organization_address": null,
+      "researchmap_id": "55643878"
     },
     {
       "id": "icaicta2024-chair",
@@ -388,7 +422,8 @@
         "markdown": "* 2019/4-2024/3\t豊橋技術科学大学 情報・知能工学系 応用数理ネットワーク研究室\n",
         "source_hash": "0c3351db5d45e9f35074647fcace014b8623835f6c93dae1a22a0ca3ff37a59d"
       },
-      "organization_address": null
+      "organization_address": null,
+      "researchmap_id": "55643879"
     },
     {
       "id": "jset-member",
@@ -439,12 +474,17 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null,
+      "organization_address": {
+        "city": "Tokyo",
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/54885237"
       ],
-      "researchmap_id": "54885237"
+      "researchmap_id": "54885237",
+      "orcid_put_code": "2703970"
     },
     {
       "id": "jsps-startup-2026",
@@ -481,13 +521,18 @@
       "amount": 2730000,
       "currency": "JPY",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Chiyoda-ku",
+        "region": "Tokyo",
+        "country": "JP"
+      },
       "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/50806098"
       ],
       "researchmap_id": "50806098",
-      "amount_scope": "whole-project"
+      "amount_scope": "whole-project",
+      "orcid_put_code": "2703967"
     },
     {
       "id": "toyota-D25-ST-0081",
@@ -568,13 +613,18 @@
       "amount": 47710000,
       "currency": "JPY",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Chiyoda-ku",
+        "region": "Tokyo",
+        "country": "JP"
+      },
       "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/50806099"
       ],
       "researchmap_id": "50806099",
-      "amount_scope": "whole-project"
+      "amount_scope": "whole-project",
+      "orcid_put_code": "2703969"
     },
     {
       "id": "waseda-2026E-040",
@@ -611,12 +661,17 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null,
+      "organization_address": {
+        "city": "Tokyo",
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/54885262"
       ],
-      "researchmap_id": "54885262"
+      "researchmap_id": "54885262",
+      "orcid_put_code": "2703971"
     },
     {
       "id": "waseda-2025C-585",
@@ -653,12 +708,17 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null,
+      "organization_address": {
+        "city": "Tokyo",
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/54885186"
       ],
-      "researchmap_id": "54885186"
+      "researchmap_id": "54885186",
+      "orcid_put_code": "2703973"
     },
     {
       "id": "tut-leading-2020",
@@ -696,8 +756,14 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "funding_type": "grant",
+      "researchmap_id": "55643883",
+      "orcid_put_code": "2703975"
     },
     {
       "id": "tut-kosen-2020",
@@ -734,8 +800,14 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "funding_type": "grant",
+      "researchmap_id": "55643884",
+      "orcid_put_code": "2703976"
     },
     {
       "id": "tut-kosen-2021",
@@ -772,8 +844,14 @@
       "amount": null,
       "currency": null,
       "export_enabled": true,
-      "organization_address": null,
-      "funding_type": null
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
+      "funding_type": "grant",
+      "researchmap_id": "55643885",
+      "orcid_put_code": "2703977"
     }
   ],
   "overview": {
@@ -804,11 +882,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Shinjuku-ku",
+        "region": "Tokyo",
+        "country": "JP"
+      },
       "researchmap_id": "49805983",
       "source_refs": [
         "https://api.researchmap.jp/getpa/association_memberships/49805983"
-      ]
+      ],
+      "orcid_put_code": "41282755"
     },
     {
       "id": "jset-member",
@@ -829,11 +912,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Minato-ku",
+        "region": "Tokyo",
+        "country": "JP"
+      },
       "researchmap_id": "49805977",
       "source_refs": [
         "https://api.researchmap.jp/getpa/association_memberships/49805977"
-      ]
+      ],
+      "orcid_put_code": "41282741"
     }
   ],
   "committees": [
@@ -843,7 +931,7 @@
         "ja": "早稲田大阪学園 向陽台高等学校"
       },
       "role": {
-        "ja": "指導助言者"
+        "ja": "実証研究 外部専門家委員"
       },
       "department": {
         "ja": ""
@@ -855,7 +943,8 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null
+      "organization_address": null,
+      "researchmap_id": "55643875"
     },
     {
       "id": "icaicta2024-chair",
@@ -975,7 +1064,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "course": {
         "ja": "情報・知能工学系",
         "en": "Department of Computer Science and Engineering"
@@ -992,7 +1085,8 @@
         "markdown": "* Doctoral coursework completed; left without a degree, Toyohashi University of Technology, Mar 2025 \\\n  2025年3月 豊橋技術科学大学 博士後期課程 単位取得退学\n",
         "source_hash": "b16c7d510800d63b1ea7c6a1082794f0252d420cc851b51f8213f91649694fcc"
       },
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "41282450"
     },
     {
       "id": "masters-program",
@@ -1015,7 +1109,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "course": {
         "ja": "情報・知能工学系",
         "en": "Department of Computer Science and Engineering"
@@ -1029,7 +1127,8 @@
         "ja": "修士（工学）",
         "en": "Master of Engineering"
       },
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "20689205"
     },
     {
       "id": "bachelors-program",
@@ -1052,7 +1151,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "course": {
         "ja": "情報・知能工学系",
         "en": "Department of Computer Science and Engineering"
@@ -1066,7 +1169,8 @@
         "ja": "学士（工学）",
         "en": "Bachelor of Engineering"
       },
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "20689209"
     },
     {
       "id": "toyota-kosen",
@@ -1089,7 +1193,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyota",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "course": {},
       "outcome": {},
       "researchmap_id": "49805854",
@@ -1100,7 +1208,8 @@
         "ja": "準学士",
         "en": "Associate (Jun-gakushi)"
       },
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "20689219"
     }
   ],
   "degrees": [
@@ -1122,7 +1231,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "degree": {
         "ja": "博士（工学）",
         "en": "Ph.D. in Engineering"
@@ -1136,7 +1249,8 @@
         "ja": "反転授業のための学習行動収集システムの開発と評価",
         "en": "Development and Verification of Learning Behavior Collection System for Flipped Classroom"
       },
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "orcid_put_code": "41282428"
     },
     {
       "id": "master-engineering",
@@ -1235,11 +1349,13 @@
   "education_cv_order": [
     {
       "section": "degrees",
-      "id": "doctor-engineering"
+      "id": "doctor-engineering",
+      "orcid_put_code": "41282428"
     },
     {
       "section": "education",
-      "id": "doctoral-coursework"
+      "id": "doctoral-coursework",
+      "orcid_put_code": "41282450"
     },
     {
       "section": "degrees",
@@ -1337,7 +1453,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2022-03",
       "title": {
         "ja": "優秀学生支援制度 博士前期課程在学生支援"
@@ -1352,7 +1472,8 @@
       "researchmap_id": "49806597",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806597"
-      ]
+      ],
+      "orcid_put_code": "41282761"
     },
     {
       "id": "award-49806592",
@@ -1370,7 +1491,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2022-03",
       "title": {
         "ja": "学生表彰（学術研究活動）"
@@ -1385,7 +1510,8 @@
       "researchmap_id": "49806592",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806592"
-      ]
+      ],
+      "orcid_put_code": "41282764"
     },
     {
       "id": "award-49806588",
@@ -1403,7 +1529,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2022-02",
       "title": {
         "ja": "特別研究報告会（修士論文本審査会）最優秀特別研究発表賞"
@@ -1418,7 +1548,8 @@
       "researchmap_id": "49806588",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806588"
-      ]
+      ],
+      "orcid_put_code": "41282766"
     },
     {
       "id": "award-49806581",
@@ -1436,7 +1567,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2021-04",
       "title": {
         "ja": "優秀学生支援制度 博士前期課程在学生支援"
@@ -1451,7 +1586,8 @@
       "researchmap_id": "49806581",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806581"
-      ]
+      ],
+      "orcid_put_code": "41282769"
     },
     {
       "id": "award-49806574",
@@ -1511,7 +1647,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "数理工学演習Ⅰ"
+        "ja": "数理工学演習Ⅰ",
+        "en": "Mathematical Engineering Exercises I"
       },
       "description": {
         "ja": "2017/12-2018/2\t豊田工業高等専門学校「数理工学演習Ⅰ」"
@@ -1529,8 +1666,9 @@
         },
         "body": "\n\n2017/12-2018/2\t豊田工業高等専門学校「数理工学演習Ⅰ」",
         "original": "---\ntitle: \"TA: 数理工学演習Ⅰ\"\ncollection: teaching\ntype: \"Teaching Assistant\"\npermalink: /teaching/2017-winter-ta\nvenue: \"Dept. of Information and Computer Enginnering; National Institute of Technology, Toyota College\"\ndate: 2017-12-01\nlocation: \"Toyota, Japan\"\n---\n\n2017/12-2018/2\t豊田工業高等専門学校「数理工学演習Ⅰ」",
-        "source_hash": "e3994b8d887d53026d18ee320261cc85bc7b6fd001e92c29076172c7d377d695"
-      }
+        "source_hash": "e06e989bd83c5dda31503da5c1403330d171395908e7212e74ded73f8a3298e1"
+      },
+      "researchmap_id": "55643880"
     },
     {
       "id": "2020-winter-ta",
@@ -1551,7 +1689,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "プログラミング演習Ⅳ"
+        "ja": "プログラミング演習Ⅳ",
+        "en": "Programming Exercises IV"
       },
       "description": {
         "ja": "2020/12-2021/2\t豊橋技術科学大学「プログラミング演習Ⅳ」"
@@ -1569,8 +1708,9 @@
         },
         "body": "\n\n2020/12-2021/2\t豊橋技術科学大学「プログラミング演習Ⅳ」",
         "original": "---\ntitle: \"TA: プログラミング演習Ⅳ\"\ncollection: teaching\ntype: \"Teaching Assistant\"\npermalink: /teaching/2020-winter-ta\nvenue: \"Dept. of Computer Science and Enginnering, Toyohashi University of Technology\"\ndate: 2020-12-1\nlocation: \"Toyohashi, Aichi\"\n---\n\n2020/12-2021/2\t豊橋技術科学大学「プログラミング演習Ⅳ」",
-        "source_hash": "e20201a80f8d9dbbe49049dd2828f1873383595ce9934951a76eee1759ebf0f6"
-      }
+        "source_hash": "73537d1f297bcf67aeecab1bebcdbb3687dacd9f3172a761d13216102fe0a196"
+      },
+      "researchmap_id": "55643881"
     },
     {
       "id": "2021-autumn-nittc",
@@ -1681,7 +1821,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "情報・知能工学基礎実験"
+        "ja": "情報・知能工学基礎実験",
+        "en": "Basic Experiments in Computer Science and Engineering"
       },
       "description": {
         "ja": ""
@@ -1699,8 +1840,9 @@
         },
         "body": "\n",
         "original": "---\ntitle: \"TA: 情報・知能工学基礎実験\"\ncollection: teaching\ntype: \"Teaching Assistant\"\npermalink: /teaching/2024-spring-ta\nvenue: \"Dept. of Computer Science and Enginnering, Toyohashi University of Technology\"\ndate: 2024-4-1\nlocation: \"Toyohashi, Japan\"\n---\n",
-        "source_hash": "da5550a1eb81f4bc1eef658b3e737454f38e035557298a05c15e0f1383a4aa96"
-      }
+        "source_hash": "f603d0084e367c7cac71705d879af5ec8f5f0a9c4f182aa8b1f2bf40b862b5e0"
+      },
+      "researchmap_id": "55643882"
     }
   ],
   "presentations": [
@@ -1745,7 +1887,9 @@
         },
         "body": "\n[Poster](https://www.getpa.net/files/jset2023a_poster.pdf)\n",
         "source_hash": "83f9c4d0b8d2bd9ded643237350497a8bb9c0e4be2fe74bf8b4a2c1d5c9d90c1"
-      }
+      },
+      "researchmap_id": "55643886",
+      "orcid_put_code": "236404755"
     },
     {
       "id": "poster-2023-12-01-gradforum2023",
@@ -1765,7 +1909,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "en": "Development and Verification of User-Behavior Collection System for Flipped Classroom"
+        "en": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
+        "ja": "Development and Verification of User-Behavior Collection System for Flipped Classroom"
       },
       "publication_date": "2023-12",
       "authors": [
@@ -1786,7 +1931,9 @@
         },
         "body": "\n[Poster](https://www.getpa.net/files/gradforum2023_poster.pdf)\n",
         "source_hash": "17f1726f34b4e1922ab7d09482b92f115d74ace1942abb48915861baf7731ef1"
-      }
+      },
+      "researchmap_id": "55643887",
+      "orcid_put_code": "236404822"
     },
     {
       "id": "poster-2025-09-27-jset-annual",
@@ -1830,7 +1977,9 @@
         },
         "body": "\n[Poster](https://www.getpa.net/files/jset2025a_poster.pdf)\n",
         "source_hash": "b73894cf2aae09479616311480ccfd023a314f35e17ce048bd083191878fbc52"
-      }
+      },
+      "researchmap_id": "55643888",
+      "orcid_put_code": "236404839"
     },
     {
       "id": "tedx-toyotakosen-2022",
@@ -1852,7 +2001,8 @@
       ],
       "organization_address": null,
       "title": {
-        "en": "TEDxToyotaKOSEN (Speaker)"
+        "en": "TEDxToyotaKOSEN (Speaker)",
+        "ja": "TEDxToyotaKOSEN (Speaker)"
       },
       "work_type": "lecture-speech",
       "publication_date": "2022-02-26",
@@ -1869,7 +2019,8 @@
         },
         "body": "\n[Event](https://www.ted.com/tedx/events/48471)\n",
         "source_hash": "9f1f2cb14f6911495922a16c2f6f46ba427e7c20f28cd554dd86e060b7c548db"
-      }
+      },
+      "researchmap_id": "55643889"
     }
   ],
   "research_data": [],
@@ -1903,7 +2054,9 @@
       ],
       "description": {
         "ja": "CircuitJsとWebIOPiを用いたGPIO連携の改変部分。上流ソフトウェア全体の単独著作を主張しない。"
-      }
+      },
+      "researchmap_id": "55643890",
+      "orcid_put_code": "236404662"
     }
   ]
 }

@@ -23,7 +23,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/51078304",
       "read_only": false,
       "public_only": true,
@@ -51,7 +51,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/49805943",
       "read_only": false,
       "public_only": true,
@@ -79,7 +79,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/49806011",
       "read_only": false,
       "public_only": true,
@@ -103,11 +103,11 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/34265637",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.413793103448276
+      "match_score": 100
     },
     "researchmap:affiliations:waseda-morita": {
       "status": "found",
@@ -115,12 +115,12 @@
       "remote_id": "R000085521:affiliation:0",
       "before": {
         "organization": {
-          "ja": "早稲田大学",
-          "en": "Waseda University"
+          "en": "Waseda University",
+          "ja": "早稲田大学"
         },
         "department": {
-          "ja": "人間科学学術院",
-          "en": "Faculty of Human Sciences"
+          "en": "Faculty of Human Sciences",
+          "ja": "人間科学学術院"
         },
         "role": {
           "ja": "助手",
@@ -128,7 +128,7 @@
         },
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -155,7 +155,7 @@
         "grant_number": "2026R-049",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885237",
       "read_only": false,
       "public_only": true,
@@ -183,7 +183,7 @@
         "amount": 2730000,
         "currency": "JPY"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/50806098",
       "read_only": false,
       "public_only": true,
@@ -209,7 +209,7 @@
         },
         "participation": "co-investigator"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885135",
       "read_only": false,
       "public_only": true,
@@ -240,7 +240,7 @@
         "amount": 47710000,
         "currency": "JPY"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/50806099",
       "read_only": false,
       "public_only": true,
@@ -267,7 +267,7 @@
         "grant_number": "2026E-040",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885262",
       "read_only": false,
       "public_only": true,
@@ -294,7 +294,7 @@
         "grant_number": "2025C-585",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885186",
       "read_only": false,
       "public_only": true,
@@ -326,7 +326,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805876",
       "read_only": false,
       "public_only": true,
@@ -354,7 +354,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805866",
       "read_only": false,
       "public_only": true,
@@ -382,7 +382,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805860",
       "read_only": false,
       "public_only": true,
@@ -406,7 +406,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805854",
       "read_only": false,
       "public_only": true,
@@ -431,7 +431,7 @@
         "start_date": "2022-06",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806604",
       "read_only": false,
       "public_only": true,
@@ -456,7 +456,7 @@
         "start_date": "2022-04",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806603",
       "read_only": false,
       "public_only": true,
@@ -481,7 +481,7 @@
         "start_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806597",
       "read_only": false,
       "public_only": true,
@@ -506,7 +506,7 @@
         "start_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806592",
       "read_only": false,
       "public_only": true,
@@ -531,7 +531,7 @@
         "start_date": "2022-02",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806588",
       "read_only": false,
       "public_only": true,
@@ -556,7 +556,7 @@
         "start_date": "2021-04",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806581",
       "read_only": false,
       "public_only": true,
@@ -585,7 +585,7 @@
         "start_date": "2021-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806574",
       "read_only": false,
       "public_only": true,
@@ -613,7 +613,7 @@
         "end_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -641,7 +641,7 @@
         "end_date": "2020-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -661,7 +661,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805983",
       "read_only": false,
       "public_only": true,
@@ -681,7 +681,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805977",
       "read_only": false,
       "public_only": true,
@@ -703,7 +703,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805895",
       "read_only": false,
       "public_only": true,
@@ -724,11 +724,11 @@
           "ja": "文部科学省「多様性に応じた新時代の学び充実支援事業」"
         },
         "start_date": "2023-05",
-        "end_date": "2027-03",
+        "end_date": "2024-03",
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55411010",
       "read_only": false,
       "public_only": true,
@@ -750,7 +750,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805892",
       "read_only": false,
       "public_only": true,
@@ -772,7 +772,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805886",
       "read_only": false,
       "public_only": true,
@@ -796,7 +796,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806045",
       "read_only": false,
       "public_only": true,
@@ -820,7 +820,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806528",
       "read_only": false,
       "public_only": true,
@@ -842,7 +842,7 @@
         "doi": "",
         "publishing_type": "international_conference_proceedings"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49806063",
       "read_only": false,
       "public_only": true,
@@ -861,9 +861,10 @@
           "Uchiyama, Shintaro",
           "Inagaki, Hiroshi"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939120",
       "read_only": false,
       "public_only": true,
@@ -889,7 +890,7 @@
         "publishing_type": "international_conference_proceedings",
         "url": "https://doi.org/10.1109/icaicta.2019.8904173"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49806099",
       "read_only": false,
       "public_only": true,
@@ -912,9 +913,10 @@
           "Yuko Ichikawa",
           "Kyoji Umemura"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137938187",
       "read_only": false,
       "public_only": true,
@@ -937,7 +939,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806277",
       "read_only": false,
       "public_only": true,
@@ -958,9 +960,10 @@
           "市川, 裕子",
           "梅村, 恭司"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939119",
       "read_only": false,
       "public_only": true,
@@ -982,7 +985,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806286",
       "read_only": false,
       "public_only": true,
@@ -1002,9 +1005,10 @@
           "吉田, 光男",
           "梅村, 恭司"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939115",
       "read_only": false,
       "public_only": true,
@@ -1027,7 +1031,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806291",
       "read_only": false,
       "public_only": true,
@@ -1047,9 +1051,10 @@
           "内山, 慎太郎",
           "吉田, 光男",
           "梅村, 恭司"
-        ]
+        ],
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939117",
       "read_only": false,
       "public_only": true,
@@ -1073,7 +1078,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806368",
       "read_only": false,
       "public_only": true,
@@ -1093,9 +1098,10 @@
           "奥本, 隼",
           "梅村, 恭司",
           "市川, 裕子"
-        ]
+        ],
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939122",
       "read_only": false,
       "public_only": true,
@@ -1120,7 +1126,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806418",
       "read_only": false,
       "public_only": true,
@@ -1143,9 +1149,10 @@
           "Okumoto, H and\n               Ichikawa, Y",
           "Umemura, K"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939112",
       "read_only": false,
       "public_only": true,
@@ -1169,7 +1176,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806460",
       "read_only": false,
       "public_only": true,
@@ -1189,9 +1196,10 @@
           "内山, 慎太郎",
           "梅村, 恭司",
           "奥本, 隼"
-        ]
+        ],
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939114",
       "read_only": false,
       "public_only": true,
@@ -1218,7 +1226,7 @@
         "pages": "377--392",
         "url": "https://doi.org/10.15077/jjet.45092"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49805741",
       "read_only": false,
       "public_only": true,
@@ -1239,9 +1247,10 @@
           "吉田, 光男",
           "梅村, 恭司"
         ],
-        "type": "journal-article"
+        "type": "journal-article",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939113",
       "read_only": false,
       "public_only": true,
@@ -1264,7 +1273,7 @@
         "doi": "10.48550/arxiv.2307.11388",
         "url": "https://doi.org/10.48550/ARXIV.2307.11388"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49805742",
       "read_only": false,
       "public_only": true,
@@ -1284,9 +1293,10 @@
           "Kyoji Umemura",
           "Yusuke Morita"
         ],
-        "type": "preprint"
+        "type": "preprint",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/139212153",
       "read_only": false,
       "public_only": true,
@@ -1308,7 +1318,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806478",
       "read_only": false,
       "public_only": true,
@@ -1329,7 +1339,7 @@
         "doi": "",
         "publishing_type": "summary_national_conference"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806491",
       "read_only": false,
       "public_only": true,
@@ -1353,7 +1363,7 @@
         "doi": "",
         "pages": "SLP-95"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806508",
       "read_only": false,
       "public_only": true,
@@ -1378,7 +1388,7 @@
         "issue": "2-C04",
         "pages": "199--200"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337213",
       "read_only": false,
       "public_only": true,
@@ -1402,7 +1412,7 @@
         "issue": "2-S04B4",
         "pages": "303--304"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337214",
       "read_only": false,
       "public_only": true,
@@ -1427,7 +1437,7 @@
         "issue": "1-S13J2",
         "pages": "103--104"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337215",
       "read_only": false,
       "public_only": true,
@@ -1452,7 +1462,7 @@
         "issue": "3-S13Z1",
         "pages": "411--412"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337216",
       "read_only": false,
       "public_only": true,
@@ -1479,7 +1489,7 @@
         "issue": "2",
         "pages": "174--186"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54337167",
       "read_only": false,
       "public_only": true,
@@ -1506,7 +1516,7 @@
         "issue": "3",
         "url": "https://doi.org/10.15077/jjet.50033"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54885516",
       "read_only": false,
       "public_only": true,
@@ -1532,7 +1542,7 @@
         "volume": "50",
         "issue": "Suppl."
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54885492",
       "read_only": false,
       "public_only": true,
@@ -1557,7 +1567,7 @@
         "publishing_type": "international_conference_proceedings",
         "pages": "464--468"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54337159",
       "read_only": false,
       "public_only": true,
@@ -1588,7 +1598,7 @@
         "pages": "47--60",
         "url": "https://doi.org/10.14935/jssej.50.47"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/55288144",
       "read_only": false,
       "public_only": true,
@@ -1613,7 +1623,7 @@
         "pages": "1--2",
         "url": "https://doi.org/10.1145/3822517.3849924"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/55411072",
       "read_only": false,
       "public_only": true,
@@ -1633,13 +1643,1507 @@
           "Shintaro Uchiyama",
           "Yusuke Morita"
         ],
-        "type": "conference-paper"
+        "type": "conference-paper",
+        "visibility": "public"
       },
-      "observed_at": "2026-12-11T14:05:35.105219+00:00",
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/233555007",
       "read_only": true,
       "public_only": true,
       "match_score": 10
+    },
+    "orcid:employment:waseda-research-associate": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "34265581",
+      "before": {
+        "organization": "Waseda University",
+        "organization_address": {
+          "city": "Tokyo",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "department": "Faculty of Human Sciences",
+        "role": "Research Associate",
+        "start_date": "2025-04",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/34265581",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_experience:waseda-osaka-staff": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643876",
+      "before": {
+        "organization": {
+          "ja": "早稲田大阪学園"
+        },
+        "role": {
+          "ja": "非常勤職員"
+        },
+        "start_date": "2023-06",
+        "end_date": "2024-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/55643876",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:employment:toyota-kosen-lecturer": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282700",
+      "before": {
+        "organization": "National Institute of Technology, Toyota College",
+        "organization_address": {
+          "city": "Toyota",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "情報工学科",
+        "role": "非常勤講師",
+        "start_date": "2021-10",
+        "end_date": "2024-02",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282700",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:research_experience:tut-leading-ra": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643877",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "department": {
+          "ja": "博士課程教育リーディングプログラム"
+        },
+        "role": {
+          "ja": "RA"
+        },
+        "start_date": "2020-04",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/55643877",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 7.0
+    },
+    "orcid:employment:tut-leading-ra": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282655",
+      "before": {
+        "organization": "Toyohashi Tech",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "博士課程教育リーディングプログラム",
+        "role": "RA",
+        "start_date": "2020-04",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282655",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:employment:tut-ict-ra": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282684",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "IT活用教育センター",
+        "role": "RA",
+        "start_date": "2020-04",
+        "end_date": "2020-06",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282684",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:affiliations:tut-researcher": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:affiliation:1",
+      "before": {
+        "organization": {
+          "en": "Toyohashi University of Technology",
+          "ja": "豊橋技術科学大学"
+        },
+        "department": {
+          "en": "Spoken Language Processing Laboratory, Department of Computer Science and Engineering",
+          "ja": "情報・知能工学系 音声言語処理研究室"
+        },
+        "role": {
+          "ja": "非常勤研究員",
+          "en": "Researcher"
+        },
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:research_experience:tut-speech-lab": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643878",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "department": {
+          "ja": "情報・知能工学系 音声言語処理研究室"
+        },
+        "start_date": "2024-04",
+        "end_date": "2025-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/55643878",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "researchmap:research_experience:tut-network-lab": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643879",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "department": {
+          "ja": "情報・知能工学系 応用数理ネットワーク研究室"
+        },
+        "start_date": "2019-04",
+        "end_date": "2024-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_experience/55643879",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:funding:waseda-2026R-049": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703970",
+      "before": {
+        "title": "実空間のガウシアンスプラッティング再構成と仮想状況付加による没入型学習環境の開発",
+        "organization": "早稲田大学",
+        "organization_address": {
+          "city": "Tokyo",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "特定課題研究助成費（科研費連動）",
+        "funding_type": "grant",
+        "start_date": "2026-07",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "2026R-049",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703970",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:jsps-startup-2026": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703967",
+      "before": {
+        "title": "通信制高校における学習行動分析を基にした面接指導デザインと行動収集システムの改良",
+        "organization": "日本学術振興会",
+        "organization_address": {
+          "city": "Chiyoda-ku",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "科学研究費助成事業 研究活動スタート支援",
+        "funding_type": "grant",
+        "start_date": "2025-07",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "25K23217",
+        "amount": 2730000.0,
+        "currency": "JPY",
+        "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-25K23217/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703967",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:jsps-kiban-a-2026": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703969",
+      "before": {
+        "title": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立",
+        "organization": "日本学術振興会",
+        "organization_address": {
+          "city": "Chiyoda-ku",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "科学研究費助成事業 基盤研究（A）",
+        "funding_type": "grant",
+        "start_date": "2024-04",
+        "end_date": "2029-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "24H00169",
+        "amount": 47710000.0,
+        "currency": "JPY",
+        "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24H00169/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703969",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:waseda-2026E-040": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703971",
+      "before": {
+        "title": "生体情報とクリックストリームを統合した学習者の状態推定システムの開発と検証",
+        "organization": "早稲田大学",
+        "organization_address": {
+          "city": "Tokyo",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "特定課題研究助成費（アーリーキャリア支援）",
+        "funding_type": "grant",
+        "start_date": "2026-04",
+        "end_date": "2027-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "2026E-040",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703971",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:waseda-2025C-585": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703973",
+      "before": {
+        "title": "通信制高校における学習行動分析を基にした面接指導デザインと行動収集システムの改良",
+        "organization": "早稲田大学",
+        "organization_address": {
+          "city": "Tokyo",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "特定課題研究助成費（研究基盤形成）",
+        "funding_type": "grant",
+        "start_date": "2025-06",
+        "end_date": "2026-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "2025C-585",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703973",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:research_projects:tut-leading-2020": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643883",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "博士課程教育リーディングプログラム教育研究費"
+        },
+        "start_date": "2020-04",
+        "end_date": "2025-01",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "博士課程教育リーディングプログラム教育研究費"
+        }
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/55643883",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:tut-leading-2020": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703975",
+      "before": {
+        "title": "博士課程教育リーディングプログラム教育研究費",
+        "organization": "豊橋技術科学大学",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "program": "博士課程教育リーディングプログラム教育研究費",
+        "funding_type": "grant",
+        "start_date": "2020-04",
+        "end_date": "2025-01",
+        "ongoing": false,
+        "visibility": "public",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703975",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:research_projects:tut-kosen-2020": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643884",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築"
+        },
+        "start_date": "2020-06",
+        "end_date": "2021-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "2020年度豊橋技術科学大学高専連携教育研究プロジェクト"
+        },
+        "participation": "co-investigator"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/55643884",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:tut-kosen-2020": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703976",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築",
+        "organization": "豊橋技術科学大学",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "program": "2020年度豊橋技術科学大学高専連携教育研究プロジェクト",
+        "funding_type": "grant",
+        "start_date": "2020-06",
+        "end_date": "2021-03",
+        "ongoing": false,
+        "visibility": "public",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703976",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:research_projects:tut-kosen-2021": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643885",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学"
+        },
+        "title": {
+          "ja": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築"
+        },
+        "start_date": "2021-07",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public",
+        "program": {
+          "ja": "2021年度豊橋技術科学大学高専連携教育研究プロジェクト"
+        },
+        "participation": "co-investigator"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/research_projects/55643885",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:funding:tut-kosen-2021": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2703977",
+      "before": {
+        "title": "高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築",
+        "organization": "豊橋技術科学大学",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "program": "2021年度豊橋技術科学大学高専連携教育研究プロジェクト",
+        "funding_type": "grant",
+        "start_date": "2021-07",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public",
+        "url": "https://www.getpa.net/cv/"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703977",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:education:doctoral-coursework": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282450",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "Graduate School of Engineering, Department of Computer Science and Engineering",
+        "role": "Doctoral coursework completed; left without a degree",
+        "start_date": "2022-04",
+        "end_date": "2025-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282450",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:education:masters-program": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "20689205",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "Dept. of Computer Science and Engineering",
+        "role": "Master of Engineering",
+        "start_date": "2020-04",
+        "end_date": "2022-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689205",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:education:bachelors-program": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "20689209",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "Dept. of Computer Science and Engineering",
+        "role": "Bachelor of Engineering",
+        "start_date": "2018-04",
+        "end_date": "2020-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689209",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:education:toyota-kosen": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "20689219",
+      "before": {
+        "organization": "National Institute of Technology, Toyota College",
+        "organization_address": {
+          "city": "Toyota",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "Dept. of Information and Computer Engineering",
+        "role": "Foundation degree of Engineering",
+        "start_date": "2013-04",
+        "end_date": "2018-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689219",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:distinction:award-49806597": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282761",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "優秀学生支援制度 博士前期課程在学生支援",
+        "start_date": "2022-03",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "優秀学生支援制度 博士前期課程在学生支援",
+        "award_date": "2022-03"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282761",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:distinction:award-49806592": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282764",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "学生表彰（学術研究活動）",
+        "start_date": "2022-03",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "学生表彰（学術研究活動）",
+        "award_date": "2022-03"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282764",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:distinction:award-49806588": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282766",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "特別研究報告会（修士論文本審査会）最優秀特別研究発表賞",
+        "start_date": "2022-02",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "特別研究報告会（修士論文本審査会）最優秀特別研究発表賞",
+        "award_date": "2022-02"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282766",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:distinction:award-49806581": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282769",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "優秀学生支援制度 博士前期課程在学生支援",
+        "start_date": "2021-04",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "優秀学生支援制度 博士前期課程在学生支援",
+        "award_date": "2021-04"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282769",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "researchmap:degrees:doctor-engineering": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:degree:2",
+      "before": {
+        "degree": {
+          "ja": "博士（工学）",
+          "en": "Ph.D. in Engineering"
+        },
+        "visibility": "public",
+        "role": {
+          "ja": "博士（工学）",
+          "en": "Ph.D. in Engineering"
+        },
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "award_date": "2026-12",
+        "end_date": "2026-12",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 4.0
+    },
+    "orcid:education:doctor-engineering": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282428",
+      "before": {
+        "organization": "Toyohashi University of Technology",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "Ph.D. in Engineering",
+        "start_date": null,
+        "end_date": "2026-12",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282428",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
+    },
+    "orcid:membership:jsise-member": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282755",
+      "before": {
+        "organization": "教育システム情報学会",
+        "organization_address": {
+          "city": "Shinjuku-ku",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "会員",
+        "start_date": "2020-11",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282755",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:membership:jset-member": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41282741",
+      "before": {
+        "organization": "日本教育工学会",
+        "organization_address": {
+          "city": "Minato-ku",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "会員",
+        "start_date": "2019-08",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282741",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "researchmap:committee_memberships:koyodai-expert": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643875",
+      "before": {
+        "organization": {
+          "ja": "早稲田大阪学園 向陽台高等学校"
+        },
+        "role": {
+          "ja": "実証研究 外部専門家委員"
+        },
+        "start_date": "2025-05",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55643875",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "researchmap:teaching_experience:2017-winter-ta": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643880",
+      "before": {
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "title": {
+          "ja": "数理工学演習Ⅰ",
+          "en": "Mathematical Engineering Exercises I"
+        },
+        "start_date": "2017-12",
+        "end_date": "2018-02",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643880",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:teaching_experience:2020-winter-ta": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643881",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "title": {
+          "ja": "プログラミング演習Ⅳ",
+          "en": "Programming Exercises IV"
+        },
+        "start_date": "2020-12",
+        "end_date": "2021-02",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643881",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:teaching_experience:2024-spring-ta": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643882",
+      "before": {
+        "organization": {
+          "ja": "豊橋技術科学大学",
+          "en": "Toyohashi University of Technology"
+        },
+        "title": {
+          "ja": "情報・知能工学基礎実験",
+          "en": "Basic Experiments in Computer Science and Engineering"
+        },
+        "start_date": "2024-04",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643882",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "researchmap:presentations:poster-2023-09-16-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643886",
+      "before": {
+        "title": {
+          "ja": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム"
+        },
+        "visibility": "public",
+        "publication_date": "2023-09-16",
+        "authors": [
+          "内山 慎太郎",
+          "梅村 恭司",
+          "森田 裕介"
+        ],
+        "venue": {
+          "ja": "日本教育工学会 2023年秋季全国大会 講演論文集"
+        },
+        "url": "https://www.getpa.net/files/jset2023a_poster.pdf",
+        "work_type": "conference-poster"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/presentations/55643886",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:poster-2023-09-16-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404755",
+      "before": {
+        "title": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム",
+        "publication_date": "2023-09-16",
+        "doi": "",
+        "venue": "日本教育工学会 2023年秋季全国大会",
+        "url": "https://www.getpa.net/files/jset2023a_poster.pdf",
+        "authors": [
+          "Shintaro Uchiyama",
+          "梅村 恭司",
+          "森田 裕介"
+        ],
+        "work_type": "conference-poster",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404755",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:presentations:poster-2023-12-01-gradforum2023": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643887",
+      "before": {
+        "title": {
+          "ja": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
+          "en": "Development and Verification of User-Behavior Collection System for Flipped Classroom"
+        },
+        "visibility": "public",
+        "publication_date": "2023-12",
+        "authors": [
+          "内山 慎太郎"
+        ],
+        "venue": {
+          "ja": "大学院教育改革フォーラム2023"
+        },
+        "url": "https://www.getpa.net/files/gradforum2023_poster.pdf",
+        "work_type": "conference-poster"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/presentations/55643887",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:poster-2023-12-01-gradforum2023": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404822",
+      "before": {
+        "title": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
+        "publication_date": "2023-12",
+        "doi": "",
+        "venue": "大学院教育改革フォーラム2023",
+        "url": "https://www.getpa.net/files/gradforum2023_poster.pdf",
+        "authors": [
+          "Shintaro Uchiyama"
+        ],
+        "work_type": "conference-poster",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404822",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:presentations:poster-2025-09-27-jset-annual": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643888",
+      "before": {
+        "title": {
+          "ja": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討"
+        },
+        "visibility": "public",
+        "publication_date": "2025-09-27",
+        "authors": [
+          "内山 慎太郎",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "venue": {
+          "ja": "日本教育工学会 2025年秋季全国大会 講演論文集"
+        },
+        "url": "https://www.getpa.net/files/jset2025a_poster.pdf",
+        "work_type": "conference-poster"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/presentations/55643888",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:poster-2025-09-27-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404839",
+      "before": {
+        "title": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討",
+        "publication_date": "2025-09-27",
+        "doi": "",
+        "venue": "日本教育工学会 2025年秋季全国大会",
+        "url": "https://www.getpa.net/files/jset2025a_poster.pdf",
+        "authors": [
+          "Shintaro Uchiyama",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "work_type": "conference-poster",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404839",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:presentations:tedx-toyotakosen-2022": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643889",
+      "before": {
+        "title": {
+          "ja": "TEDxToyotaKOSEN (Speaker)",
+          "en": "TEDxToyotaKOSEN (Speaker)"
+        },
+        "visibility": "public",
+        "publication_date": "2022-02-26",
+        "venue": {
+          "ja": "TEDxToyotaKOSEN"
+        },
+        "url": "https://www.ted.com/tedx/events/48471",
+        "work_type": "lecture-speech"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/presentations/55643889",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:works:circuitjs-gpio-webiopi": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643890",
+      "before": {
+        "title": {
+          "ja": "Raspberry PiのGPIOをデジタル入出力できる回路シミュレータ"
+        },
+        "description": {
+          "ja": "CircuitJsとWebIOPiを用いたGPIO連携の改変部分。上流ソフトウェア全体の単独著作を主張しない。"
+        },
+        "visibility": "public",
+        "authors": [
+          "内山 慎太郎"
+        ],
+        "url": "https://github.com/getpa/CircuitJs-GPIOModwithWebIOPi"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/works/55643890",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:work:circuitjs-gpio-webiopi": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404662",
+      "before": {
+        "title": "Raspberry PiのGPIOをデジタル入出力できる回路シミュレータ",
+        "doi": "",
+        "url": "https://github.com/getpa/CircuitJs-GPIOModwithWebIOPi",
+        "authors": [
+          "Shintaro Uchiyama"
+        ],
+        "work_type": "software",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404662",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:work:2023-09-16-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404184",
+      "before": {
+        "title": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム",
+        "publication_date": "2023-09",
+        "doi": "",
+        "venue": "日本教育工学会 2023年秋季全国大会 講演論文集",
+        "url": "https://www.getpa.net/publication/2023-09-16-jset-annual",
+        "authors": [
+          "内山 慎太郎",
+          "梅村 恭司",
+          "森田 裕介"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404184",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2023-12-01-gradforum2023": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404188",
+      "before": {
+        "title": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
+        "publication_date": "2023-12",
+        "doi": "",
+        "venue": "大学院教育改革フォーラム2023",
+        "url": "https://www.getpa.net/publication/2023-12-01-gradforum2023",
+        "authors": [
+          "内山 慎太郎"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404188",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2025-03-04-speasip2025": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404185",
+      "before": {
+        "title": "非自己回帰音声認識モデルのドメイン適応における温度パラメータの効果",
+        "publication_date": "2025-03",
+        "doi": "",
+        "venue": "第11回 音声・音響・信号処理ワークショップ（SPEASIP）",
+        "url": "https://www.getpa.net/publication/2025-03-04-speasip2025",
+        "authors": [
+          "内山 慎太郎",
+          "高城 巽成",
+          "若林 佑幸",
+          "北岡教英"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404185",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2025-09-27-jset-annual": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404186",
+      "before": {
+        "title": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討",
+        "publication_date": "2025-09",
+        "doi": "",
+        "venue": "日本教育工学会 2025年秋季全国大会 講演論文集",
+        "url": "https://www.getpa.net/publication/2025-09-27-jset-annual",
+        "authors": [
+          "内山 慎太郎",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404186",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-03-07-jset-annual-biometric-mouse": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404189",
+      "before": {
+        "title": "自宅での講義動画視聴システムの利用を想定した生体情報計測マウスの開発と予備評価",
+        "publication_date": "2026-03",
+        "doi": "",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "url": "https://www.getpa.net/publication/2026-03-07-jset-annual-biometric-mouse",
+        "authors": [
+          "内山 慎太郎",
+          "鈴木 涼太",
+          "森田 裕介"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404189",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-03-07-jset-annual-disaster-ai": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404179",
+      "before": {
+        "title": "画像生成AIを用いた防災コンテンツの防災教育応用に関する統合的分析",
+        "publication_date": "2026-03",
+        "doi": "",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "url": "https://www.getpa.net/publication/2026-03-07-jset-annual-disaster-ai",
+        "authors": [
+          "川口 夕璃",
+          "内山 慎太郎",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404179",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-03-07-jset-annual-soccer-content": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404183",
+      "before": {
+        "title": "サッカーの攻撃選手視点で制作したコンテンツにおける提示方法の評価",
+        "publication_date": "2026-03",
+        "doi": "",
+        "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
+        "url": "https://www.getpa.net/publication/2026-03-07-jset-annual-soccer-content",
+        "authors": [
+          "平野 右京",
+          "内山 慎太郎",
+          "仲谷 佳恵",
+          "森田 裕介"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404183",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "researchmap:published_papers:2026-03-speasip2025": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643891",
+      "before": {
+        "title": "認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別",
+        "authors": [
+          "田村 駿弥",
+          "内山 慎太郎",
+          "若林 佑幸",
+          "西村 良太",
+          "北岡 教英"
+        ],
+        "publication_date": "2026-03",
+        "venue": "SPEASIP2025",
+        "category": "published_papers",
+        "doi": ""
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/published_papers/55643891",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-03-speasip2025": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404178",
+      "before": {
+        "title": "認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別",
+        "publication_date": "2026-03",
+        "doi": "",
+        "venue": "SPEASIP2025",
+        "url": "https://www.getpa.net/publication/2026-03-speasip2025",
+        "authors": [
+          "田村 駿弥",
+          "内山 慎太郎",
+          "若林 佑幸",
+          "西村 良太",
+          "北岡 教英"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404178",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-06-kagakukyoiku-kenkyu": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404181",
+      "before": {
+        "title": "公立通信制高校数学Ⅰの単位修得率向上を目指した個別化教授システムによる面接指導の設計と実践",
+        "publication_date": "2026-06",
+        "doi": "",
+        "venue": "科学教育研究",
+        "url": "https://www.getpa.net/publication/2026-06-kagakukyoiku-kenkyu",
+        "authors": [
+          "加藤 圭太",
+          "降矢 菜々香",
+          "内山 慎太郎",
+          "森田 裕介"
+        ],
+        "type": "journal-article",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404181",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-10-jset-learning-behavior": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404180",
+      "before": {
+        "title": "動画・スライド統合ログ収集システムを活用した学習行動把握と支援判断の可能性の検討",
+        "publication_date": "2026-10",
+        "doi": "10.15077/jjet.50033",
+        "venue": "日本教育工学会論文誌（in press）",
+        "url": "https://doi.org/10.15077/jjet.50033",
+        "authors": [
+          "内山 慎太郎",
+          "廣中 詩織",
+          "森田 裕介",
+          "梅村 恭司"
+        ],
+        "type": "journal-article",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404180",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 10
+    },
+    "orcid:work:2026-12-jset-disaster-ai": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404177",
+      "before": {
+        "title": "画像生成AIを用いた全天球画像編集による防災教育教材作製方法の提案と評価",
+        "publication_date": "2026-12",
+        "doi": "",
+        "venue": "日本教育工学会論文誌（in press）",
+        "url": "https://www.getpa.net/publication/2026-12-jset-disaster-ai",
+        "authors": [
+          "内山 慎太郎",
+          "川口 夕璃",
+          "飯田 祐",
+          "森田 裕介"
+        ],
+        "type": "journal-article",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404177",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-cscl": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404182",
+      "before": {
+        "title": "A Case Study on the Effect of TAs' Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions",
+        "publication_date": "2026-06",
+        "doi": "",
+        "venue": "In the proceedings of the 19th International Conference on Computer-Supported Collaborative Learning (CSCL)",
+        "url": "https://www.getpa.net/publication/2026-cscl",
+        "authors": [
+          "Nozomi Fujikawa",
+          "Sanii Mizuno",
+          "Shintaro Uchiyama",
+          "Yusuke Morita"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404182",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
+    },
+    "orcid:work:2026-jssej-steam": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236404187",
+      "before": {
+        "title": "科学教育に関連したSTEAM教育研究の現状把握と課題抽出の試み―国内の実践研究に焦点を当てて―",
+        "publication_date": "2026-07",
+        "doi": "10.14935/jssej.50.47",
+        "venue": "科学教育研究",
+        "url": "https://doi.org/10.14935/jssej.50.47",
+        "authors": [
+          "森田 裕介",
+          "内山 慎太郎",
+          "江草 遼平",
+          "木村 優里",
+          "瀬戸崎 典夫",
+          "北澤 武",
+          "辻 宏子"
+        ],
+        "type": "journal-article",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404187",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 10
+    },
+    "researchmap:degrees:associate-jungakushi": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "R000085521:degree:3",
+      "before": {
+        "degree": {
+          "ja": "準学士",
+          "en": "Associate (Jun-gakushi)"
+        },
+        "visibility": "public",
+        "role": {
+          "ja": "準学士",
+          "en": "Associate (Jun-gakushi)"
+        },
+        "organization": {
+          "ja": "豊田工業高等専門学校",
+          "en": "National Institute of Technology, Toyota College"
+        },
+        "award_date": "2018-03",
+        "end_date": "2018-03",
+        "ongoing": false
+      },
+      "observed_at": "2026-12-11T15:14:22.487355+00:00",
+      "evidence": "https://researchmap.jp/getpa",
+      "read_only": false,
+      "public_only": false,
+      "observation_source": "authenticated-owner-profile",
+      "note": "準学士(2018年3月 豊田工業高等専門学校)を本人画面で確認。degree:3は配列位置であり業績IDではない。"
     }
   }
 }

@@ -58,6 +58,7 @@ class SyncTest(unittest.TestCase):
     def test_found_equal_is_unchanged_absent_is_add(self):
         self.state['observations'][self.form['key']] = self.observation()
         self.assertIn(self.form['key'], self.plan()['unchanged'])
+        self.data['profile']['careers'][0]['organization_address'] = None
         self.state['observations'][self.form['key']] = self.observation('absent')
         # A new employment item also needs the organisation's city/country.
         self.assertFalse(self.plan()['operations'])
