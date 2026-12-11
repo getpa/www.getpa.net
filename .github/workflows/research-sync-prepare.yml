@@ -64,9 +64,17 @@ jobs:
             try {
               await github.rest.git.createRef({owner, repo, ref: `refs/heads/${branch}`, sha: commit.data.sha});
             } catch (e) {
-              // A closed/merged request is immutable. Do not overwrite its approved head.
-              if (e.status === 422) throw new Error('Plan branch already exists; refresh observations for a new plan.');
-              throw e;
+              if (e.status !== 422) throw e;
+              // Recover an orphan branch after PR creation was denied by repository settings.
+              // Never move an existing head or reuse it for a different request.
+              const ref = (await github.rest.git.getRef({owner, repo, ref: `heads/${branch}`})).data;
+              const saved = (await github.rest.repos.getContent({owner, repo, path: 'sync/pending/request.json', ref: ref.object.sha})).data;
+              const savedPlan = JSON.parse(Buffer.from(saved.content, 'base64').toString('utf8'));
+              const diff = (await github.rest.repos.compareCommits({owner, repo, base: context.sha, head: ref.object.sha})).data;
+              if (JSON.stringify(savedPlan) !== JSON.stringify(plan) || !diff.files?.length ||
+                  diff.files.some(f => !policy.request_files.includes(f.filename))) {
+                throw new Error('Existing branch differs from this exact plan; create a new plan.');
+              }
             }
             const body = [
               '本人によるApproveとマージで、request.jsonに列挙された操作のみを承認します。',
