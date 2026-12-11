@@ -157,6 +157,9 @@ ActionsからCodex Desktopのブラウザを直接呼び出したり、ログイ
 
 この実装をdefault branchへマージするとワークフローを利用できます。
 Settings → Actions → Generalで、ActionsがPRを作成できる設定が必要です。
+初回実行では `GitHub Actions is not permitted to create or approve pull requests` を確認しました。
+同画面のWorkflow permissionsにある `Allow GitHub Actions to create and approve pull requests` を有効にしてから、失敗したPrepareワークフローを再実行します。
+このワークフロー自身が本人の代わりにApproveすることはありません。途中で作成したブランチは、内容が同じ計画であることを確認して再利用します。
 本人レビューの要件をGitHubのマージ操作でも強制したい場合は、branch protection/rulesetでrequired reviewと古い承認の取り消しを設定します。
 設定がなくても、この実装のhandoff検証は本人の最新版Approveを必須とします。
 
