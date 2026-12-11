@@ -13,6 +13,8 @@ Education / 学歴
 ======
 * Ph.D. in Engineering, Toyohashi University of Technology, Dec 2026 \
   2026年12月 豊橋技術科学大学 博士（工学）取得
+  * Doctoral dissertation: Development and Verification of Learning Behavior Collection System for Flipped Classroom \
+    博士論文：反転授業のための学習行動収集システムの開発と評価
 * Doctoral coursework completed; left without a degree, Toyohashi University of Technology, Mar 2025 \
   2025年3月 豊橋技術科学大学 博士後期課程 単位取得退学
 * M.S. in Engineering, Toyohashi University of Technology, Mar 2022 \
