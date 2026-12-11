@@ -17,6 +17,7 @@ class PublicationsTest(unittest.TestCase):
         self.data = m.load_data()
         self.p = copy.deepcopy(next(p for p in self.data['publications'] if p['id'] == '2026-jssej-steam'))
         self.p['researchmap'].pop('id', None)
+        self.p.pop('orcid', None)  # Fixture represents a work with no saved external IDs.
 
     def snapshot(self, service='researchmap', fields=None, complete=True):
         return {'schema_version': 1, 'service': service, 'account': 'test', 'complete': complete,

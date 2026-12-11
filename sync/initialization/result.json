@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "status": "partially-applied-awaiting-orcid-login",
+  "authority": "sync/initialization/authorization.json",
+  "latest_user_instruction": "指導助言者は2023年5月〜2024年3月で揃える。反映結果をGitHub基準データへ記録。",
+  "verified_at": "2026-12-11T15:15:08.631632+00:00",
+  "researchmap": {
+    "import_file": "researchmap-initial-2.json",
+    "import_task_id": "Yxl_ZaIBRJbN-uhautNs",
+    "result": "正常に終わりました",
+    "operation_count": 19,
+    "operations": [
+      {
+        "key": "researchmap:researchers:initial",
+        "status": "saved-and-verified",
+        "remote_id": "R000085521",
+        "evidence": "https://researchmap.jp/getpa",
+        "note": "研究者の学位・所属配列"
+      },
+      {
+        "key": "researchmap:committee_memberships:koyodai-expert",
+        "status": "saved-and-verified",
+        "remote_id": "55643875",
+        "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55643875",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_experience:tut-researcher",
+        "status": "saved-and-verified",
+        "remote_id": "55411105",
+        "evidence": "https://researchmap.jp/getpa",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_experience:waseda-osaka-staff",
+        "status": "saved-and-verified",
+        "remote_id": "55643876",
+        "evidence": "https://api.researchmap.jp/getpa/research_experience/55643876",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_experience:tut-leading-ra",
+        "status": "saved-and-verified",
+        "remote_id": "55643877",
+        "evidence": "https://api.researchmap.jp/getpa/research_experience/55643877",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_experience:tut-speech-lab",
+        "status": "saved-and-verified",
+        "remote_id": "55643878",
+        "evidence": "https://api.researchmap.jp/getpa/research_experience/55643878",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_experience:tut-network-lab",
+        "status": "saved-and-verified",
+        "remote_id": "55643879",
+        "evidence": "https://api.researchmap.jp/getpa/research_experience/55643879",
+        "note": ""
+      },
+      {
+        "key": "researchmap:teaching_experience:2017-winter-ta",
+        "status": "saved-and-verified",
+        "remote_id": "55643880",
+        "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643880",
+        "note": ""
+      },
+      {
+        "key": "researchmap:teaching_experience:2020-winter-ta",
+        "status": "saved-and-verified",
+        "remote_id": "55643881",
+        "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643881",
+        "note": ""
+      },
+      {
+        "key": "researchmap:teaching_experience:2024-spring-ta",
+        "status": "saved-and-verified",
+        "remote_id": "55643882",
+        "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643882",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_projects:tut-leading-2020",
+        "status": "saved-and-verified",
+        "remote_id": "55643883",
+        "evidence": "https://api.researchmap.jp/getpa/research_projects/55643883",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_projects:tut-kosen-2020",
+        "status": "saved-and-verified",
+        "remote_id": "55643884",
+        "evidence": "https://api.researchmap.jp/getpa/research_projects/55643884",
+        "note": ""
+      },
+      {
+        "key": "researchmap:research_projects:tut-kosen-2021",
+        "status": "saved-and-verified",
+        "remote_id": "55643885",
+        "evidence": "https://api.researchmap.jp/getpa/research_projects/55643885",
+        "note": ""
+      },
+      {
+        "key": "researchmap:presentations:poster-2023-09-16-jset-annual",
+        "status": "saved-and-verified",
+        "remote_id": "55643886",
+        "evidence": "https://api.researchmap.jp/getpa/presentations/55643886",
+        "note": ""
+      },
+      {
+        "key": "researchmap:presentations:poster-2023-12-01-gradforum2023",
+        "status": "saved-and-verified",
+        "remote_id": "55643887",
+        "evidence": "https://api.researchmap.jp/getpa/presentations/55643887",
+        "note": ""
+      },
+      {
+        "key": "researchmap:presentations:poster-2025-09-27-jset-annual",
+        "status": "saved-and-verified",
+        "remote_id": "55643888",
+        "evidence": "https://api.researchmap.jp/getpa/presentations/55643888",
+        "note": ""
+      },
+      {
+        "key": "researchmap:presentations:tedx-toyotakosen-2022",
+        "status": "saved-and-verified",
+        "remote_id": "55643889",
+        "evidence": "https://api.researchmap.jp/getpa/presentations/55643889",
+        "note": ""
+      },
+      {
+        "key": "researchmap:works:circuitjs-gpio-webiopi",
+        "status": "saved-and-verified",
+        "remote_id": "55643890",
+        "evidence": "https://api.researchmap.jp/getpa/works/55643890",
+        "note": ""
+      },
+      {
+        "key": "researchmap:published_papers:2026-03-speasip2025",
+        "status": "saved-and-verified",
+        "remote_id": "55643891",
+        "evidence": "https://api.researchmap.jp/getpa/published_papers/55643891",
+        "note": ""
+      }
+    ],
+    "followup_corrections": [
+      {
+        "section": "committee_memberships",
+        "remote_id": "55411010",
+        "end_date": "2024-03",
+        "evidence": "https://researchmap.jp/getpa/committee_memberships/55411010"
+      },
+      {
+        "section": "research_experience",
+        "remote_id": "55643874",
+        "start_date": "2025-05",
+        "note": "所属追加に伴ってサービス側で自動生成された経歴。既存55411105と同じ着任月に修正。両方のIDを基準データに記録。"
+      }
+    ]
+  },
+  "orcid": {
+    "account": "0009-0004-9912-6283",
+    "counts": {
+      "works": 31,
+      "employment": 5,
+      "education": 5,
+      "membership": 2,
+      "distinction": 4,
+      "service": 0,
+      "funding": 8
+    },
+    "newly_saved": [
+      {
+        "key": "orcid:employment:toyota-kosen-lecturer",
+        "remote_id": "41282700",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282700"
+      },
+      {
+        "key": "orcid:employment:tut-leading-ra",
+        "remote_id": "41282655",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282655"
+      },
+      {
+        "key": "orcid:employment:tut-ict-ra",
+        "remote_id": "41282684",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282684"
+      },
+      {
+        "key": "orcid:funding:waseda-2026R-049",
+        "remote_id": "2703970",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703970"
+      },
+      {
+        "key": "orcid:funding:jsps-startup-2026",
+        "remote_id": "2703967",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703967"
+      },
+      {
+        "key": "orcid:funding:jsps-kiban-a-2026",
+        "remote_id": "2703969",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703969"
+      },
+      {
+        "key": "orcid:funding:waseda-2026E-040",
+        "remote_id": "2703971",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703971"
+      },
+      {
+        "key": "orcid:funding:waseda-2025C-585",
+        "remote_id": "2703973",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703973"
+      },
+      {
+        "key": "orcid:funding:tut-leading-2020",
+        "remote_id": "2703975",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703975"
+      },
+      {
+        "key": "orcid:funding:tut-kosen-2020",
+        "remote_id": "2703976",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703976"
+      },
+      {
+        "key": "orcid:funding:tut-kosen-2021",
+        "remote_id": "2703977",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703977"
+      },
+      {
+        "key": "orcid:education:doctoral-coursework",
+        "remote_id": "41282450",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282450"
+      },
+      {
+        "key": "orcid:distinction:award-49806597",
+        "remote_id": "41282761",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282761"
+      },
+      {
+        "key": "orcid:distinction:award-49806592",
+        "remote_id": "41282764",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282764"
+      },
+      {
+        "key": "orcid:distinction:award-49806588",
+        "remote_id": "41282766",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282766"
+      },
+      {
+        "key": "orcid:distinction:award-49806581",
+        "remote_id": "41282769",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282769"
+      },
+      {
+        "key": "orcid:education:doctor-engineering",
+        "remote_id": "41282428",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282428"
+      },
+      {
+        "key": "orcid:membership:jsise-member",
+        "remote_id": "41282755",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282755"
+      },
+      {
+        "key": "orcid:membership:jset-member",
+        "remote_id": "41282741",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282741"
+      },
+      {
+        "key": "orcid:work:poster-2023-09-16-jset-annual",
+        "remote_id": "236404755",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404755"
+      },
+      {
+        "key": "orcid:work:poster-2023-12-01-gradforum2023",
+        "remote_id": "236404822",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404822"
+      },
+      {
+        "key": "orcid:work:poster-2025-09-27-jset-annual",
+        "remote_id": "236404839",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404839"
+      },
+      {
+        "key": "orcid:work:circuitjs-gpio-webiopi",
+        "remote_id": "236404662",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404662"
+      },
+      {
+        "key": "orcid:work:2023-09-16-jset-annual",
+        "remote_id": "236404184",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404184"
+      },
+      {
+        "key": "orcid:work:2023-12-01-gradforum2023",
+        "remote_id": "236404188",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404188"
+      },
+      {
+        "key": "orcid:work:2025-03-04-speasip2025",
+        "remote_id": "236404185",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404185"
+      },
+      {
+        "key": "orcid:work:2025-09-27-jset-annual",
+        "remote_id": "236404186",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404186"
+      },
+      {
+        "key": "orcid:work:2026-03-07-jset-annual-biometric-mouse",
+        "remote_id": "236404189",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404189"
+      },
+      {
+        "key": "orcid:work:2026-03-07-jset-annual-disaster-ai",
+        "remote_id": "236404179",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404179"
+      },
+      {
+        "key": "orcid:work:2026-03-07-jset-annual-soccer-content",
+        "remote_id": "236404183",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404183"
+      },
+      {
+        "key": "orcid:work:2026-03-speasip2025",
+        "remote_id": "236404178",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404178"
+      },
+      {
+        "key": "orcid:work:2026-06-kagakukyoiku-kenkyu",
+        "remote_id": "236404181",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404181"
+      },
+      {
+        "key": "orcid:work:2026-10-jset-learning-behavior",
+        "remote_id": "236404180",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404180"
+      },
+      {
+        "key": "orcid:work:2026-12-jset-disaster-ai",
+        "remote_id": "236404177",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404177"
+      },
+      {
+        "key": "orcid:work:2026-cscl",
+        "remote_id": "236404182",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404182"
+      },
+      {
+        "key": "orcid:work:2026-jssej-steam",
+        "remote_id": "236404187",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404187"
+      }
+    ],
+    "pending": [
+      {
+        "key": "orcid:employment:waseda-osaka-staff",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:funding:toyota-D25-ST-0081",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:distinction:award-49806604",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:distinction:award-49806603",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:distinction:award-49806574",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:service:koyodai-expert",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:service:icaicta2024-chair",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:service:koyodai-advisor",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:service:icaicta2022-chair",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:service:icaicta2020-chair",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:work:tedx-toyotakosen-2022",
+        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+      },
+      {
+        "key": "orcid:education:toyota-kosen",
+        "reason": "既存のFoundation degree of Engineeringを準学士の表記に修正予定。未保存。"
+      }
+    ],
+    "unmanaged_existing_theses": 3
+  },
+  "notes": [
+    "GitHub上のApproveレビューを代行・偽装した記録ではない。初回の明示依頼に基づく実施記録。",
+    "公開APIと本人画面で確認した項目のみfoundとして記録。未反映を完了扱いにしない。",
+    "researchmapで既存の学位論文3件とORCIDの既存学位論文3件は今回再登録せず、削除もしていない。",
+    "researchmapの準学士は本人画面で確認。公開API応答に含まれないため本人画面の観測として区別。"
+  ]
+}

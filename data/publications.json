@@ -45,7 +45,10 @@
       "legacy_citation": "Shintaro Uchiyama,  Hiroshi Inagaki, &quot;MIXED REALITY WITH HOLOLENS TO ENHANCE THE EXPRESSION ABILITY IN EDUCATION.&quot; In the proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications, 2018.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/49806063"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939120"
+      }
     },
     {
       "id": "2019-09-20-ICAICTA2019",
@@ -90,7 +93,10 @@
       "legacy_citation": "Shintaro Uchiyama,  Hayato Okumoto,  Mitsuo Yoshida,  Yuko Ichikawa,  Kyoji Umemura, &quot;Usefulness of Instructor Annotations on Flipped Learning Preparation Video System.&quot; In the proceedings of The 2019 International Conference on Advanced Informatics: Concepts, Theory and Applications, 2019.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/49806099"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137938187"
+      }
     },
     {
       "id": "2020-02-29-jset-annual",
@@ -133,7 +139,10 @@
       "legacy_citation": "内山 慎太郎, 吉田 光男, 市川 裕子, 梅村 恭司, &quot;Area Selector：インタラクションの質に着目した反転授業の事前学習動画に対するアノテーション手法.&quot; 日本教育工学会 2020年春季全国大会 講演論文集, 2020.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806277"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939119"
+      }
     },
     {
       "id": "2020-09-12-jset-annual",
@@ -175,7 +184,10 @@
       "legacy_citation": "内山 慎太郎, 吉田 光男, 梅村 恭司, &quot;スマートフォンを用いた簡易VR環境によるオンライン対面授業受講環境のプロトタイプ構築.&quot; 日本教育工学会 2020年秋季全国大会 講演論文集, 2020.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806286"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939115"
+      }
     },
     {
       "id": "2020-12-16-wiss2020",
@@ -218,7 +230,10 @@
       "legacy_citation": "門下 佳樹, 内山 慎太郎, 吉田 光男, 梅村 恭司, &quot;個別の位置指定を集約することで全体の意見分布を共有するシステム.&quot; 第28回インタラクティブシステムとソフトウェアに関するワークショップ, 2020.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806291"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939117"
+      }
     },
     {
       "id": "2021-03-09-ats2020",
@@ -264,7 +279,10 @@
       "legacy_citation": "内山 慎太郎, 小林 美緒, 奥本 隼, 梅村 恭司, 市川 裕子, &quot;高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築.&quot; 2020年度先進的技術シンポジウム（ATS2020）, 2021.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806368"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939122"
+      }
     },
     {
       "id": "2021-08-17-ISATE2021",
@@ -310,7 +328,10 @@
       "legacy_citation": " M Kobayashi,  T Matsumoto,  S Uchiyama,  H Okumoto,  Y Ichikawa,  K Umemura, &quot;Utilizing ICT in a Practical Lecture of Information Literacy for First-Year Students at Anan KOSEN.&quot; In the proceedings of 14th International Symposium on Advances in Technology Education, 2021.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806418"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939112"
+      }
     },
     {
       "id": "2022-03-08-ats2021",
@@ -354,7 +375,10 @@
       "legacy_citation": "ドルジプレブ トゥルムンフ, 小林 美緒, 内山 慎太郎, 梅村 恭司, 奥本 隼, &quot;高専での遠隔・反転授業を促進するビデオ教育環境の大学・高専・企業共同作業による構築.&quot; 2021年度先進的技術シンポジウム（ATS2021）, 2022.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806460"
-      ]
+      ],
+      "orcid": {
+        "put_code": "137939114"
+      }
     },
     {
       "id": "2022-journal-jset",
@@ -401,7 +425,10 @@
       ],
       "volume": "46",
       "issue": "2",
-      "pages": "377--392"
+      "pages": "377--392",
+      "orcid": {
+        "put_code": "137939113"
+      }
     },
     {
       "id": "2023-07-24-arxiv",
@@ -447,7 +474,10 @@
       "legacy_citation": "Shintaro Uchiyama, Kyoji Umemura, Yusuke Morita, &quot;Large Language Model-based System to Provide Immediate Feedback to Students in Flipped Classroom Preparation Learning.&quot; arXiv:2307.11388 [cs.HC], 2023.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49805742"
-      ]
+      ],
+      "orcid": {
+        "put_code": "139212153"
+      }
     },
     {
       "id": "2023-09-16-jset-annual",
@@ -489,7 +519,10 @@
       "legacy_citation": "内山 慎太郎, 梅村 恭司, 森田 裕介, &quot;NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム.&quot; 日本教育工学会 2023年秋季全国大会 講演論文集, 2023.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806478"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404184"
+      }
     },
     {
       "id": "2023-12-01-gradforum2023",
@@ -530,7 +563,10 @@
       "legacy_citation": "内山 慎太郎, &quot;Development and Verification of User-Behavior Collection System for Flipped Classroom.&quot; 大学院教育改革フォーラム2023, 2023.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806491"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404188"
+      }
     },
     {
       "id": "2025-03-04-speasip2025",
@@ -574,7 +610,10 @@
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/49806508"
       ],
-      "pages": "SLP-95"
+      "pages": "SLP-95",
+      "orcid": {
+        "put_code": "236404185"
+      }
     },
     {
       "id": "2025-09-27-jset-annual",
@@ -619,7 +658,10 @@
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/54337213"
       ],
-      "issue": "2-C04"
+      "issue": "2-C04",
+      "orcid": {
+        "put_code": "236404186"
+      }
     },
     {
       "id": "2026-03-07-jset-annual-biometric-mouse",
@@ -663,7 +705,10 @@
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/54337214"
       ],
-      "issue": "2-S04B4"
+      "issue": "2-S04B4",
+      "orcid": {
+        "put_code": "236404189"
+      }
     },
     {
       "id": "2026-03-07-jset-annual-disaster-ai",
@@ -708,7 +753,10 @@
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/54337215"
       ],
-      "issue": "1-S13J2"
+      "issue": "1-S13J2",
+      "orcid": {
+        "put_code": "236404179"
+      }
     },
     {
       "id": "2026-03-07-jset-annual-soccer-content",
@@ -753,7 +801,10 @@
       "source_refs": [
         "https://api.researchmap.jp/getpa/misc/54337216"
       ],
-      "issue": "3-S13Z1"
+      "issue": "3-S13Z1",
+      "orcid": {
+        "put_code": "236404183"
+      }
     },
     {
       "id": "2026-03-speasip2025",
@@ -773,7 +824,8 @@
       "url": "",
       "researchmap": {
         "category": "published_papers",
-        "publishing_type": "symposium"
+        "publishing_type": "symposium",
+        "id": "55643891"
       },
       "review_notes": [
         "既存サイトから移行。著者表記・業績種別・発行年月を反映前に確認。",
@@ -794,7 +846,10 @@
         ],
         "citation_source_hash": "1b373993b80385d0c6968884748f52d927bba47bb157fcef2bed0904f397817a"
       },
-      "legacy_citation": "田村 駿弥, 内山 慎太郎, 若林 佑幸, 西村 良太, 北岡 教英, &quot;認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別.&quot; SPEASIP2025, (6 pages), 2026."
+      "legacy_citation": "田村 駿弥, 内山 慎太郎, 若林 佑幸, 西村 良太, 北岡 教英, &quot;認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別.&quot; SPEASIP2025, (6 pages), 2026.",
+      "orcid": {
+        "put_code": "236404178"
+      }
     },
     {
       "id": "2026-06-kagakukyoiku-kenkyu",
@@ -841,7 +896,10 @@
       "legacy_citation": "加藤 圭太, 降矢 菜々香, 内山 慎太郎, 森田 裕介, &quot;公立通信制高校数学Ⅰの単位修得率向上を目指した個別化教授システムによる面接指導の設計と実践.&quot; 科学教育研究, 50(2), pp. 174-186, 2026.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/54337167"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404181"
+      }
     },
     {
       "id": "2026-10-jset-learning-behavior",
@@ -888,7 +946,10 @@
       "legacy_citation": "内山 慎太郎, 廣中 詩織, 森田 裕介, 梅村 恭司, &quot;動画・スライド統合ログ収集システムを活用した学習行動把握と支援判断の可能性の検討.&quot; 日本教育工学会論文誌, 50(3), 2026（in press）.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/54885516"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404180"
+      }
     },
     {
       "id": "2026-12-jset-disaster-ai",
@@ -935,7 +996,10 @@
       "legacy_citation": "内山 慎太郎, 川口 夕璃, 飯田 祐, 森田 裕介, &quot;画像生成AIを用いた全天球画像編集による防災教育教材作製方法の提案と評価.&quot; 日本教育工学会論文誌, 50(Suppl.), 2026（in press）.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/54885492"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404177"
+      }
     },
     {
       "id": "2026-cscl",
@@ -980,7 +1044,10 @@
       "legacy_citation": "Nozomi Fujikawa, Sanii Mizuno, Shintaro Uchiyama, Yusuke Morita, &quot;A Case Study on the Effect of TAs&#39; Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions.&quot; In the proceedings of the 19th International Conference on Computer-Supported Collaborative Learning (CSCL), pp. 464-468, 2026.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/54337159"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404182"
+      }
     },
     {
       "id": "2026-jssej-steam",
@@ -1031,7 +1098,10 @@
       "legacy_citation": "森田 裕介, 内山 慎太郎, 江草 遼平, 木村 優里, 瀬戸崎 典夫, 北澤 武, 辻 宏子, &quot;科学教育に関連したSTEAM教育研究の現状把握と課題抽出の試み―国内の実践研究に焦点を当てて―.&quot; 科学教育研究, 50(2), pp. 47-60, 2026.",
       "source_refs": [
         "https://api.researchmap.jp/getpa/published_papers/55288144"
-      ]
+      ],
+      "orcid": {
+        "put_code": "236404187"
+      }
     },
     {
       "id": "2026-11-16-vrst-soccer",
@@ -1073,6 +1143,9 @@
           "paperurl",
           "citation"
         ]
+      },
+      "orcid": {
+        "put_code": "233555007"
       }
     }
   ]
