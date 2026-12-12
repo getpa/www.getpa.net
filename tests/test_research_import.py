@@ -11,6 +11,13 @@ import research_sync as sync
 
 
 class ImportTest(unittest.TestCase):
+    def test_researchmap_poster_exclusion_preserves_orcid_export(self):
+        data = copy.deepcopy(sync.sources()['profile'])
+        poster = data['presentations'][0]
+        poster['excluded_services'] = ['researchmap']
+        rows = [r for r in profile.forms(data) if r['id'] == poster['id']]
+        self.assertEqual([r['service'] for r in rows], ['orcid'])
+
     def test_paper_and_poster_with_identical_titles_are_distinct(self):
         self.assertLess(importer.matching_score(
             {'title': 'Same research', 'type': 'conference-paper'},

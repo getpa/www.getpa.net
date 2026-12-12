@@ -2550,34 +2550,6 @@
       "public_only": true,
       "match_score": 100
     },
-    "researchmap:presentations:poster-2023-09-16-jset-annual": {
-      "status": "ambiguous",
-      "account": "https://researchmap.jp/getpa",
-      "remote_id": "55643886",
-      "before": {
-        "title": {
-          "ja": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム"
-        },
-        "visibility": "public",
-        "publication_date": "2023-09-16",
-        "authors": [
-          "内山 慎太郎",
-          "梅村 恭司",
-          "森田 裕介"
-        ],
-        "venue": {
-          "ja": "日本教育工学会 2023年秋季全国大会 講演論文集"
-        },
-        "url": "https://www.getpa.net/files/jset2023a_poster.pdf",
-        "work_type": "conference-poster"
-      },
-      "observed_at": "2026-12-12T03:33:09.646578+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
-      "read_only": false,
-      "public_only": true,
-      "match_score": 6.0,
-      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
-    },
     "orcid:work:poster-2023-09-16-jset-annual": {
       "status": "found",
       "account": "0009-0004-9912-6283",
@@ -2649,35 +2621,6 @@
       "read_only": false,
       "public_only": true,
       "match_score": 100
-    },
-    "researchmap:presentations:poster-2025-09-27-jset-annual": {
-      "status": "ambiguous",
-      "account": "https://researchmap.jp/getpa",
-      "remote_id": "55643888",
-      "before": {
-        "title": {
-          "ja": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討"
-        },
-        "visibility": "public",
-        "publication_date": "2025-09-27",
-        "authors": [
-          "内山 慎太郎",
-          "川口 夕璃",
-          "飯田 祐",
-          "森田 裕介"
-        ],
-        "venue": {
-          "ja": "日本教育工学会 2025年秋季全国大会 講演論文集"
-        },
-        "url": "https://www.getpa.net/files/jset2025a_poster.pdf",
-        "work_type": "conference-poster"
-      },
-      "observed_at": "2026-12-12T03:33:09.646668+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
-      "read_only": false,
-      "public_only": true,
-      "match_score": 6.0,
-      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
     },
     "orcid:work:poster-2025-09-27-jset-annual": {
       "status": "found",
@@ -2939,31 +2882,6 @@
       "read_only": false,
       "public_only": true,
       "match_score": 100
-    },
-    "researchmap:published_papers:2026-03-speasip2025": {
-      "status": "ambiguous",
-      "account": "https://researchmap.jp/getpa",
-      "remote_id": "55643891",
-      "before": {
-        "title": "認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別",
-        "authors": [
-          "田村 駿弥",
-          "内山 慎太郎",
-          "若林 佑幸",
-          "西村 良太",
-          "北岡 教英"
-        ],
-        "publication_date": "2026-03",
-        "venue": "SPEASIP2025",
-        "category": "published_papers",
-        "doi": ""
-      },
-      "observed_at": "2026-12-12T03:33:09.646670+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
-      "read_only": false,
-      "public_only": true,
-      "match_score": 6.0,
-      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
     },
     "orcid:work:2026-03-speasip2025": {
       "status": "found",
@@ -3418,6 +3336,31 @@
       "read_only": false,
       "public_only": true,
       "match_score": 6.0
+    },
+    "researchmap:misc:2026-03-speasip2025": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55643891",
+      "before": {
+        "title": "認知症診断における雑談を対象とした言語的統計量と事前学習モデル由来の音声，言語特徴を用いた認知症判別",
+        "authors": [
+          "田村 駿弥",
+          "内山 慎太郎",
+          "若林 佑幸",
+          "西村 良太",
+          "北岡 教英"
+        ],
+        "publication_date": "2026-03",
+        "venue": "SPEASIP2025",
+        "category": "misc",
+        "doi": ""
+      },
+      "observed_at": "2026-12-12T03:33:09.646670+00:00",
+      "evidence": "https://api.researchmap.jp/getpa/misc/55643891",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0,
+      "note": "本人がMISCへ移動した変更を確認し採用。"
     }
   }
 }

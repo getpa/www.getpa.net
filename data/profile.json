@@ -1913,7 +1913,9 @@
       "ongoing": false,
       "visibility": "public",
       "export_enabled": true,
-      "notes": [],
+      "notes": [
+        "2026-12-12 本人がresearchmap上で整理したため同サービスへの再登録を除外。サイト・ORCIDのポスター情報は保持。"
+      ],
       "organization_address": null,
       "title": {
         "ja": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム"
@@ -1941,7 +1943,10 @@
         "source_hash": "83f9c4d0b8d2bd9ded643237350497a8bb9c0e4be2fe74bf8b4a2c1d5c9d90c1"
       },
       "researchmap_id": "55643886",
-      "orcid_put_code": "236404755"
+      "orcid_put_code": "236404755",
+      "excluded_services": [
+        "researchmap"
+      ]
     },
     {
       "id": "poster-2023-12-01-gradforum2023",
@@ -2002,7 +2007,9 @@
       "ongoing": false,
       "visibility": "public",
       "export_enabled": true,
-      "notes": [],
+      "notes": [
+        "2026-12-12 本人がresearchmap上で整理したため同サービスへの再登録を除外。サイト・ORCIDのポスター情報は保持。"
+      ],
       "organization_address": null,
       "title": {
         "ja": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討"
@@ -2031,7 +2038,10 @@
         "source_hash": "b73894cf2aae09479616311480ccfd023a314f35e17ce048bd083191878fbc52"
       },
       "researchmap_id": "55643888",
-      "orcid_put_code": "236404839"
+      "orcid_put_code": "236404839",
+      "excluded_services": [
+        "researchmap"
+      ]
     },
     {
       "id": "tedx-toyotakosen-2022",
