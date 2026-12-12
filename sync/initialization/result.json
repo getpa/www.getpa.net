@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "status": "partially-applied-awaiting-orcid-login",
+  "status": "orcid-initial-entries-completed-researchmap-reconciliation-pending",
   "authority": "sync/initialization/authorization.json",
   "latest_user_instruction": "指導助言者は2023年5月〜2024年3月で揃える。反映結果をGitHub基準データへ記録。",
-  "verified_at": "2026-12-11T15:15:08.631632+00:00",
+  "verified_at": "2026-12-12T03:32:41.914550+00:00",
   "researchmap": {
     "import_file": "researchmap-initial-2.json",
     "import_task_id": "Yxl_ZaIBRJbN-uhautNs",
@@ -157,18 +157,38 @@
         "start_date": "2025-05",
         "note": "所属追加に伴ってサービス側で自動生成された経歴。既存55411105と同じ着任月に修正。両方のIDを基準データに記録。"
       }
+    ],
+    "concurrent_changes_pending_confirmation": [
+      {
+        "section": "presentations",
+        "remote_ids": [
+          "55643886",
+          "55643888"
+        ],
+        "change": "直近公開データに見つからない。再追加やORCID削除は行わず本人確認待ち。"
+      },
+      {
+        "section": "published_papers/misc",
+        "remote_id": "55643891",
+        "change": "SPEASIP業績がpublished_papersからmiscに移動。分類は本人確認待ち。"
+      },
+      {
+        "section": "research_experience",
+        "remote_id": "55643874",
+        "change": "所属追加で自動生成された経歴が直近データに見つからない。既存55411105は残存。再作成しない。"
+      }
     ]
   },
   "orcid": {
     "account": "0009-0004-9912-6283",
     "counts": {
-      "works": 31,
-      "employment": 5,
+      "works": 32,
+      "employment": 6,
       "education": 5,
       "membership": 2,
-      "distinction": 4,
-      "service": 0,
-      "funding": 8
+      "distinction": 7,
+      "service": 5,
+      "funding": 9
     },
     "newly_saved": [
       {
@@ -350,64 +370,80 @@
         "key": "orcid:work:2026-jssej-steam",
         "remote_id": "236404187",
         "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404187"
-      }
-    ],
-    "pending": [
+      },
       {
         "key": "orcid:employment:waseda-osaka-staff",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293925",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41293925"
       },
       {
         "key": "orcid:funding:toyota-D25-ST-0081",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "2704484",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2704484"
       },
       {
         "key": "orcid:distinction:award-49806604",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293917",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293917"
       },
       {
         "key": "orcid:distinction:award-49806603",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293920",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293920"
       },
       {
         "key": "orcid:distinction:award-49806574",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293922",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293922"
       },
       {
         "key": "orcid:service:koyodai-expert",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293896",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293896"
       },
       {
         "key": "orcid:service:icaicta2024-chair",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293906",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293906"
       },
       {
         "key": "orcid:service:koyodai-advisor",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293898",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293898"
       },
       {
         "key": "orcid:service:icaicta2022-chair",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293912",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293912"
       },
       {
         "key": "orcid:service:icaicta2020-chair",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
+        "remote_id": "41293916",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293916"
       },
       {
         "key": "orcid:work:tedx-toyotakosen-2022",
-        "reason": "ORCID再ログイン後に本人画面で確認して保存"
-      },
-      {
-        "key": "orcid:education:toyota-kosen",
-        "reason": "既存のFoundation degree of Engineeringを準学士の表記に修正予定。未保存。"
+        "remote_id": "236464240",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/work/236464240"
       }
     ],
-    "unmanaged_existing_theses": 3
+    "pending": [],
+    "unmanaged_existing_theses": 3,
+    "updated_existing": [
+      {
+        "key": "orcid:education:toyota-kosen",
+        "remote_id": "20689219",
+        "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689219",
+        "before": "Foundation degree of Engineering",
+        "after": "Associate (Jun-gakushi)"
+      }
+    ]
   },
   "notes": [
     "GitHub上のApproveレビューを代行・偽装した記録ではない。初回の明示依頼に基づく実施記録。",
     "公開APIと本人画面で確認した項目のみfoundとして記録。未反映を完了扱いにしない。",
     "researchmapで既存の学位論文3件とORCIDの既存学位論文3件は今回再登録せず、削除もしていない。",
-    "researchmapの準学士は本人画面で確認。公開API応答に含まれないため本人画面の観測として区別。"
+    "researchmapの準学士は本人画面で確認。公開API応答に含まれないため本人画面の観測として区別。",
+    "ORCIDへの残り11件の新規追加と準学士の既存1件更新を本人画面・公開APIで確認。秘密の認証情報は記録しない。"
   ]
 }

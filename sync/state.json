@@ -23,11 +23,11 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/51078304",
       "read_only": false,
       "public_only": true,
-      "match_score": 7.0
+      "match_score": 100
     },
     "researchmap:research_experience:tut-ict-ra": {
       "status": "found",
@@ -51,11 +51,11 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/49805943",
       "read_only": false,
       "public_only": true,
-      "match_score": 7.0
+      "match_score": 100
     },
     "researchmap:research_experience:toyota-kosen-lecturer": {
       "status": "found",
@@ -79,7 +79,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/49806011",
       "read_only": false,
       "public_only": true,
@@ -103,7 +103,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/34265637",
       "read_only": false,
       "public_only": true,
@@ -128,7 +128,7 @@
         },
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -155,7 +155,7 @@
         "grant_number": "2026R-049",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885237",
       "read_only": false,
       "public_only": true,
@@ -183,7 +183,7 @@
         "amount": 2730000,
         "currency": "JPY"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/50806098",
       "read_only": false,
       "public_only": true,
@@ -209,7 +209,7 @@
         },
         "participation": "co-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885135",
       "read_only": false,
       "public_only": true,
@@ -240,7 +240,7 @@
         "amount": 47710000,
         "currency": "JPY"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/50806099",
       "read_only": false,
       "public_only": true,
@@ -267,7 +267,7 @@
         "grant_number": "2026E-040",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885262",
       "read_only": false,
       "public_only": true,
@@ -294,7 +294,7 @@
         "grant_number": "2025C-585",
         "participation": "principal-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/54885186",
       "read_only": false,
       "public_only": true,
@@ -326,7 +326,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805876",
       "read_only": false,
       "public_only": true,
@@ -354,7 +354,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805866",
       "read_only": false,
       "public_only": true,
@@ -382,7 +382,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805860",
       "read_only": false,
       "public_only": true,
@@ -406,7 +406,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/education/49805854",
       "read_only": false,
       "public_only": true,
@@ -431,7 +431,7 @@
         "start_date": "2022-06",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806604",
       "read_only": false,
       "public_only": true,
@@ -456,7 +456,7 @@
         "start_date": "2022-04",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806603",
       "read_only": false,
       "public_only": true,
@@ -481,7 +481,7 @@
         "start_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806597",
       "read_only": false,
       "public_only": true,
@@ -506,7 +506,7 @@
         "start_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806592",
       "read_only": false,
       "public_only": true,
@@ -531,7 +531,7 @@
         "start_date": "2022-02",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806588",
       "read_only": false,
       "public_only": true,
@@ -556,7 +556,7 @@
         "start_date": "2021-04",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806581",
       "read_only": false,
       "public_only": true,
@@ -585,7 +585,7 @@
         "start_date": "2021-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/awards/49806574",
       "read_only": false,
       "public_only": true,
@@ -613,7 +613,7 @@
         "end_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -641,7 +641,7 @@
         "end_date": "2020-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -661,7 +661,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805983",
       "read_only": false,
       "public_only": true,
@@ -681,7 +681,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/association_memberships/49805977",
       "read_only": false,
       "public_only": true,
@@ -703,7 +703,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805895",
       "read_only": false,
       "public_only": true,
@@ -728,7 +728,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55411010",
       "read_only": false,
       "public_only": true,
@@ -750,7 +750,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805892",
       "read_only": false,
       "public_only": true,
@@ -772,7 +772,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/49805886",
       "read_only": false,
       "public_only": true,
@@ -796,7 +796,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806045",
       "read_only": false,
       "public_only": true,
@@ -820,7 +820,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/49806528",
       "read_only": false,
       "public_only": true,
@@ -842,7 +842,7 @@
         "doi": "",
         "publishing_type": "international_conference_proceedings"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49806063",
       "read_only": false,
       "public_only": true,
@@ -864,11 +864,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939120",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:published_papers:2019-09-20-ICAICTA2019": {
       "status": "found",
@@ -890,7 +890,7 @@
         "publishing_type": "international_conference_proceedings",
         "url": "https://doi.org/10.1109/icaicta.2019.8904173"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49806099",
       "read_only": false,
       "public_only": true,
@@ -916,11 +916,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137938187",
       "read_only": false,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "researchmap:misc:2020-02-29-jset-annual": {
       "status": "found",
@@ -939,7 +939,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806277",
       "read_only": false,
       "public_only": true,
@@ -963,11 +963,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939119",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:misc:2020-09-12-jset-annual": {
       "status": "found",
@@ -985,7 +985,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806286",
       "read_only": false,
       "public_only": true,
@@ -1008,11 +1008,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939115",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:misc:2020-12-16-wiss2020": {
       "status": "found",
@@ -1031,7 +1031,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806291",
       "read_only": false,
       "public_only": true,
@@ -1054,11 +1054,11 @@
         ],
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939117",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:misc:2021-03-09-ats2020": {
       "status": "found",
@@ -1078,7 +1078,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806368",
       "read_only": false,
       "public_only": true,
@@ -1101,11 +1101,11 @@
         ],
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939122",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:misc:2021-08-17-ISATE2021": {
       "status": "found",
@@ -1126,7 +1126,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806418",
       "read_only": false,
       "public_only": true,
@@ -1152,11 +1152,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939112",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:misc:2022-03-08-ats2021": {
       "status": "found",
@@ -1176,7 +1176,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806460",
       "read_only": false,
       "public_only": true,
@@ -1199,11 +1199,11 @@
         ],
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939114",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:published_papers:2022-journal-jset": {
       "status": "found",
@@ -1226,7 +1226,7 @@
         "pages": "377--392",
         "url": "https://doi.org/10.15077/jjet.45092"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/49805741",
       "read_only": false,
       "public_only": true,
@@ -1250,11 +1250,11 @@
         "type": "journal-article",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/137939113",
       "read_only": false,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "researchmap:misc:2023-07-24-arxiv": {
       "status": "found",
@@ -1273,7 +1273,7 @@
         "doi": "10.48550/arxiv.2307.11388",
         "url": "https://doi.org/10.48550/ARXIV.2307.11388"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49805742",
       "read_only": false,
       "public_only": true,
@@ -1296,11 +1296,11 @@
         "type": "preprint",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/139212153",
       "read_only": false,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "researchmap:misc:2023-09-16-jset-annual": {
       "status": "found",
@@ -1318,7 +1318,7 @@
         "category": "misc",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806478",
       "read_only": false,
       "public_only": true,
@@ -1339,7 +1339,7 @@
         "doi": "",
         "publishing_type": "summary_national_conference"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806491",
       "read_only": false,
       "public_only": true,
@@ -1363,7 +1363,7 @@
         "doi": "",
         "pages": "SLP-95"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/49806508",
       "read_only": false,
       "public_only": true,
@@ -1388,7 +1388,7 @@
         "issue": "2-C04",
         "pages": "199--200"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337213",
       "read_only": false,
       "public_only": true,
@@ -1412,7 +1412,7 @@
         "issue": "2-S04B4",
         "pages": "303--304"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337214",
       "read_only": false,
       "public_only": true,
@@ -1437,7 +1437,7 @@
         "issue": "1-S13J2",
         "pages": "103--104"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337215",
       "read_only": false,
       "public_only": true,
@@ -1462,7 +1462,7 @@
         "issue": "3-S13Z1",
         "pages": "411--412"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/misc/54337216",
       "read_only": false,
       "public_only": true,
@@ -1489,7 +1489,7 @@
         "issue": "2",
         "pages": "174--186"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54337167",
       "read_only": false,
       "public_only": true,
@@ -1516,7 +1516,7 @@
         "issue": "3",
         "url": "https://doi.org/10.15077/jjet.50033"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54885516",
       "read_only": false,
       "public_only": true,
@@ -1542,7 +1542,7 @@
         "volume": "50",
         "issue": "Suppl."
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54885492",
       "read_only": false,
       "public_only": true,
@@ -1567,7 +1567,7 @@
         "publishing_type": "international_conference_proceedings",
         "pages": "464--468"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/54337159",
       "read_only": false,
       "public_only": true,
@@ -1598,7 +1598,7 @@
         "pages": "47--60",
         "url": "https://doi.org/10.14935/jssej.50.47"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/55288144",
       "read_only": false,
       "public_only": true,
@@ -1623,7 +1623,7 @@
         "pages": "1--2",
         "url": "https://doi.org/10.1145/3822517.3849924"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/published_papers/55411072",
       "read_only": false,
       "public_only": true,
@@ -1646,11 +1646,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/233555007",
       "read_only": true,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "orcid:employment:waseda-research-associate": {
       "status": "found",
@@ -1670,7 +1670,7 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/34265581",
       "read_only": false,
       "public_only": true,
@@ -1692,11 +1692,11 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/55643876",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "orcid:employment:toyota-kosen-lecturer": {
       "status": "found",
@@ -1716,7 +1716,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282700",
       "read_only": false,
       "public_only": true,
@@ -1741,11 +1741,11 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/55643877",
       "read_only": false,
       "public_only": true,
-      "match_score": 7.0
+      "match_score": 100
     },
     "orcid:employment:tut-leading-ra": {
       "status": "found",
@@ -1765,7 +1765,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282655",
       "read_only": false,
       "public_only": true,
@@ -1789,7 +1789,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41282684",
       "read_only": false,
       "public_only": true,
@@ -1814,7 +1814,7 @@
         },
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -1836,11 +1836,11 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/55643878",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "researchmap:research_experience:tut-network-lab": {
       "status": "found",
@@ -1858,11 +1858,11 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_experience/55643879",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "orcid:funding:waseda-2026R-049": {
       "status": "found",
@@ -1885,11 +1885,11 @@
         "grant_number": "2026R-049",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703970",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:jsps-startup-2026": {
       "status": "found",
@@ -1914,11 +1914,11 @@
         "currency": "JPY",
         "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-25K23217/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703967",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:jsps-kiban-a-2026": {
       "status": "found",
@@ -1943,11 +1943,11 @@
         "currency": "JPY",
         "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24H00169/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703969",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:waseda-2026E-040": {
       "status": "found",
@@ -1970,11 +1970,11 @@
         "grant_number": "2026E-040",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703971",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:waseda-2025C-585": {
       "status": "found",
@@ -1997,11 +1997,11 @@
         "grant_number": "2025C-585",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703973",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:research_projects:tut-leading-2020": {
       "status": "found",
@@ -2022,11 +2022,11 @@
           "ja": "博士課程教育リーディングプログラム教育研究費"
         }
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/55643883",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:tut-leading-2020": {
       "status": "found",
@@ -2048,11 +2048,11 @@
         "visibility": "public",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703975",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:research_projects:tut-kosen-2020": {
       "status": "found",
@@ -2074,11 +2074,11 @@
         },
         "participation": "co-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/55643884",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:tut-kosen-2020": {
       "status": "found",
@@ -2100,11 +2100,11 @@
         "visibility": "public",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703976",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:research_projects:tut-kosen-2021": {
       "status": "found",
@@ -2126,11 +2126,11 @@
         },
         "participation": "co-investigator"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/research_projects/55643885",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:funding:tut-kosen-2021": {
       "status": "found",
@@ -2152,11 +2152,11 @@
         "visibility": "public",
         "url": "https://www.getpa.net/cv/"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2703977",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "orcid:education:doctoral-coursework": {
       "status": "found",
@@ -2176,7 +2176,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282450",
       "read_only": false,
       "public_only": true,
@@ -2200,7 +2200,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689205",
       "read_only": false,
       "public_only": true,
@@ -2224,7 +2224,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689209",
       "read_only": false,
       "public_only": true,
@@ -2242,13 +2242,13 @@
           "country": "JP"
         },
         "department": "Dept. of Information and Computer Engineering",
-        "role": "Foundation degree of Engineering",
+        "role": "Associate (Jun-gakushi)",
         "start_date": "2013-04",
         "end_date": "2018-03",
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/education/20689219",
       "read_only": false,
       "public_only": true,
@@ -2274,7 +2274,7 @@
         "title": "優秀学生支援制度 博士前期課程在学生支援",
         "award_date": "2022-03"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282761",
       "read_only": false,
       "public_only": true,
@@ -2300,7 +2300,7 @@
         "title": "学生表彰（学術研究活動）",
         "award_date": "2022-03"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282764",
       "read_only": false,
       "public_only": true,
@@ -2326,7 +2326,7 @@
         "title": "特別研究報告会（修士論文本審査会）最優秀特別研究発表賞",
         "award_date": "2022-02"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282766",
       "read_only": false,
       "public_only": true,
@@ -2352,7 +2352,7 @@
         "title": "優秀学生支援制度 博士前期課程在学生支援",
         "award_date": "2021-04"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41282769",
       "read_only": false,
       "public_only": true,
@@ -2380,7 +2380,7 @@
         "end_date": "2026-12",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
@@ -2404,7 +2404,7 @@
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/education/41282428",
       "read_only": false,
       "public_only": true,
@@ -2428,11 +2428,11 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282755",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "orcid:membership:jset-member": {
       "status": "found",
@@ -2452,11 +2452,11 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/membership/41282741",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "researchmap:committee_memberships:koyodai-expert": {
       "status": "found",
@@ -2474,11 +2474,11 @@
         "ongoing": true,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/committee_memberships/55643875",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "researchmap:teaching_experience:2017-winter-ta": {
       "status": "found",
@@ -2490,19 +2490,19 @@
           "en": "National Institute of Technology, Toyota College"
         },
         "title": {
-          "ja": "数理工学演習Ⅰ",
-          "en": "Mathematical Engineering Exercises I"
+          "ja": "数理工学演習Ⅰ（TA）",
+          "en": "Mathematical Engineering Exercises I (TA)"
         },
         "start_date": "2017-12",
         "end_date": "2018-02",
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643880",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:teaching_experience:2020-winter-ta": {
       "status": "found",
@@ -2514,19 +2514,19 @@
           "en": "Toyohashi University of Technology"
         },
         "title": {
-          "ja": "プログラミング演習Ⅳ",
-          "en": "Programming Exercises IV"
+          "ja": "プログラミング演習Ⅳ（TA）",
+          "en": "Programming Exercises IV (TA)"
         },
         "start_date": "2020-12",
         "end_date": "2021-02",
         "ongoing": false,
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643881",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:teaching_experience:2024-spring-ta": {
       "status": "found",
@@ -2538,20 +2538,20 @@
           "en": "Toyohashi University of Technology"
         },
         "title": {
-          "ja": "情報・知能工学基礎実験",
-          "en": "Basic Experiments in Computer Science and Engineering"
+          "ja": "情報・知能工学基礎実験（TA）",
+          "en": "Basic Experiments in Computer Science and Engineering (TA)"
         },
         "start_date": "2024-04",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/teaching_experience/55643882",
       "read_only": false,
       "public_only": true,
-      "match_score": 8.0
+      "match_score": 100
     },
     "researchmap:presentations:poster-2023-09-16-jset-annual": {
-      "status": "found",
+      "status": "ambiguous",
       "account": "https://researchmap.jp/getpa",
       "remote_id": "55643886",
       "before": {
@@ -2571,11 +2571,12 @@
         "url": "https://www.getpa.net/files/jset2023a_poster.pdf",
         "work_type": "conference-poster"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
-      "evidence": "https://api.researchmap.jp/getpa/presentations/55643886",
+      "observed_at": "2026-12-12T03:33:09.646578+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 6.0,
+      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
     },
     "orcid:work:poster-2023-09-16-jset-annual": {
       "status": "found",
@@ -2595,11 +2596,11 @@
         "work_type": "conference-poster",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404755",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:presentations:poster-2023-12-01-gradforum2023": {
       "status": "found",
@@ -2621,11 +2622,11 @@
         "url": "https://www.getpa.net/files/gradforum2023_poster.pdf",
         "work_type": "conference-poster"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/presentations/55643887",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:poster-2023-12-01-gradforum2023": {
       "status": "found",
@@ -2643,14 +2644,14 @@
         "work_type": "conference-poster",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404822",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:presentations:poster-2025-09-27-jset-annual": {
-      "status": "found",
+      "status": "ambiguous",
       "account": "https://researchmap.jp/getpa",
       "remote_id": "55643888",
       "before": {
@@ -2671,11 +2672,12 @@
         "url": "https://www.getpa.net/files/jset2025a_poster.pdf",
         "work_type": "conference-poster"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
-      "evidence": "https://api.researchmap.jp/getpa/presentations/55643888",
+      "observed_at": "2026-12-12T03:33:09.646668+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 6.0,
+      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
     },
     "orcid:work:poster-2025-09-27-jset-annual": {
       "status": "found",
@@ -2696,11 +2698,11 @@
         "work_type": "conference-poster",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404839",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:presentations:tedx-toyotakosen-2022": {
       "status": "found",
@@ -2719,11 +2721,11 @@
         "url": "https://www.ted.com/tedx/events/48471",
         "work_type": "lecture-speech"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/presentations/55643889",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:works:circuitjs-gpio-webiopi": {
       "status": "found",
@@ -2742,11 +2744,11 @@
         ],
         "url": "https://github.com/getpa/CircuitJs-GPIOModwithWebIOPi"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://api.researchmap.jp/getpa/works/55643890",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "orcid:work:circuitjs-gpio-webiopi": {
       "status": "found",
@@ -2762,11 +2764,11 @@
         "work_type": "software",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404662",
       "read_only": false,
       "public_only": true,
-      "match_score": 5.0
+      "match_score": 100
     },
     "orcid:work:2023-09-16-jset-annual": {
       "status": "found",
@@ -2786,11 +2788,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404184",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2023-12-01-gradforum2023": {
       "status": "found",
@@ -2808,11 +2810,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404188",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2025-03-04-speasip2025": {
       "status": "found",
@@ -2833,11 +2835,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404185",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2025-09-27-jset-annual": {
       "status": "found",
@@ -2858,11 +2860,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404186",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-03-07-jset-annual-biometric-mouse": {
       "status": "found",
@@ -2882,11 +2884,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404189",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-03-07-jset-annual-disaster-ai": {
       "status": "found",
@@ -2907,11 +2909,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404179",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-03-07-jset-annual-soccer-content": {
       "status": "found",
@@ -2932,14 +2934,14 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404183",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "researchmap:published_papers:2026-03-speasip2025": {
-      "status": "found",
+      "status": "ambiguous",
       "account": "https://researchmap.jp/getpa",
       "remote_id": "55643891",
       "before": {
@@ -2956,11 +2958,12 @@
         "category": "published_papers",
         "doi": ""
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
-      "evidence": "https://api.researchmap.jp/getpa/published_papers/55643891",
+      "observed_at": "2026-12-12T03:33:09.646670+00:00",
+      "evidence": "https://api.researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 6.0,
+      "note": "初回保存後の公開データに変化。削除・非公開・分類変更の意図を本人確認するまで更新対象にしない。"
     },
     "orcid:work:2026-03-speasip2025": {
       "status": "found",
@@ -2982,11 +2985,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404178",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-06-kagakukyoiku-kenkyu": {
       "status": "found",
@@ -3007,11 +3010,11 @@
         "type": "journal-article",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404181",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-10-jset-learning-behavior": {
       "status": "found",
@@ -3032,11 +3035,11 @@
         "type": "journal-article",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404180",
       "read_only": false,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "orcid:work:2026-12-jset-disaster-ai": {
       "status": "found",
@@ -3057,11 +3060,11 @@
         "type": "journal-article",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404177",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-cscl": {
       "status": "found",
@@ -3082,11 +3085,11 @@
         "type": "conference-paper",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404182",
       "read_only": false,
       "public_only": true,
-      "match_score": 6.0
+      "match_score": 100
     },
     "orcid:work:2026-jssej-steam": {
       "status": "found",
@@ -3110,11 +3113,11 @@
         "type": "journal-article",
         "visibility": "public"
       },
-      "observed_at": "2026-12-11T15:13:20.480688+00:00",
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
       "evidence": "https://orcid.org/0009-0004-9912-6283/work/236404187",
       "read_only": false,
       "public_only": true,
-      "match_score": 10
+      "match_score": 100
     },
     "researchmap:degrees:associate-jungakushi": {
       "status": "found",
@@ -3138,12 +3141,283 @@
         "end_date": "2018-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-11T15:14:22.487355+00:00",
+      "observed_at": "2026-12-12T03:31:33.067824+00:00",
       "evidence": "https://researchmap.jp/getpa",
       "read_only": false,
       "public_only": false,
       "observation_source": "authenticated-owner-profile",
       "note": "準学士(2018年3月 豊田工業高等専門学校)を本人画面で確認。degree:3は配列位置であり業績IDではない。"
+    },
+    "orcid:employment:waseda-osaka-staff": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293925",
+      "before": {
+        "organization": "早稲田大阪学園",
+        "organization_address": {
+          "city": "Ibaraki",
+          "region": "Osaka",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "非常勤職員",
+        "start_date": "2023-06",
+        "end_date": "2024-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/employment/41293925",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:funding:toyota-D25-ST-0081": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "2704484",
+      "before": {
+        "title": "通信制高校における多様なニーズを考慮した教師・生徒をつなぐ生成AI進路指導支援システムの開発",
+        "organization": "公益財団法人トヨタ財団",
+        "organization_address": {
+          "city": "Shinjuku-ku",
+          "region": "Tokyo",
+          "country": "JP"
+        },
+        "program": "先端技術と共創する新たな人間社会",
+        "funding_type": "grant",
+        "start_date": "2026-04",
+        "end_date": "2029-03",
+        "ongoing": false,
+        "visibility": "public",
+        "grant_number": "D25-ST-0081",
+        "url": "https://toyotafound.my.salesforce-sites.com/psearch/JoseiDetail?name=D25-ST-0081"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/funding/2704484",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:distinction:award-49806604": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293917",
+      "before": {
+        "organization": "日本学生支援機構",
+        "organization_address": {
+          "city": "Yokohama",
+          "region": "Kanagawa",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "特に優れた業績による返還免除（半額）",
+        "start_date": "2022-06",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "特に優れた業績による返還免除（半額）",
+        "award_date": "2022-06"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293917",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:distinction:award-49806603": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293920",
+      "before": {
+        "organization": "リンナイ奨学財団",
+        "organization_address": {
+          "city": "Nagoya",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "給付奨学金",
+        "start_date": "2022-04",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "給付奨学金",
+        "award_date": "2022-04"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293920",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:distinction:award-49806574": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293922",
+      "before": {
+        "organization": "2020年度先進的技術シンポジウム（ATS2020）",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "優秀講演賞",
+        "start_date": "2021-03",
+        "end_date": null,
+        "ongoing": false,
+        "visibility": "public",
+        "title": "優秀講演賞",
+        "award_date": "2021-03"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/distinction/41293922",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 8.0
+    },
+    "orcid:service:koyodai-expert": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293896",
+      "before": {
+        "organization": "早稲田大阪学園 向陽台高等学校",
+        "organization_address": {
+          "city": "Ibaraki",
+          "region": "Osaka",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "実証研究 外部専門家委員",
+        "start_date": "2025-05",
+        "end_date": null,
+        "ongoing": true,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293896",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:service:icaicta2024-chair": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293906",
+      "before": {
+        "organization": "The 11th International Conference on Advanced Informatics: Concepts, Theory and Applications",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "Publicity Chair",
+        "start_date": "2024-03",
+        "end_date": "2024-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293906",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:service:koyodai-advisor": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293898",
+      "before": {
+        "organization": "早稲田大阪学園 向陽台高等学校",
+        "organization_address": {
+          "city": "Ibaraki",
+          "region": "Osaka",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "指導助言者",
+        "start_date": "2023-05",
+        "end_date": "2024-03",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293898",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:service:icaicta2022-chair": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293912",
+      "before": {
+        "organization": "The 9th International Conference on Advanced Informatics: Concepts, Theory and Applications",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "Publicity Co-chair",
+        "start_date": "2022-03",
+        "end_date": "2022-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293912",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:service:icaicta2020-chair": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "41293916",
+      "before": {
+        "organization": "The 7th International Conference on Advanced Informatics: Concepts, Theory and Applications",
+        "organization_address": {
+          "city": "Toyohashi",
+          "region": "Aichi",
+          "country": "JP"
+        },
+        "department": "",
+        "role": "Publicity Co-chair",
+        "start_date": "2020-01",
+        "end_date": "2020-09",
+        "ongoing": false,
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/service/41293916",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 5.0
+    },
+    "orcid:work:tedx-toyotakosen-2022": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236464240",
+      "before": {
+        "title": "TEDxToyotaKOSEN (Speaker)",
+        "publication_date": "2022-02-26",
+        "doi": "",
+        "venue": "TEDxToyotaKOSEN",
+        "url": "https://www.ted.com/tedx/events/48471",
+        "authors": [
+          "Shintaro Uchiyama"
+        ],
+        "visibility": "public",
+        "work_type": "lecture-speech"
+      },
+      "observed_at": "2026-12-12T03:31:32.993506+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236464240",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 6.0
     }
   }
 }

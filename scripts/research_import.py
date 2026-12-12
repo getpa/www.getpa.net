@@ -127,8 +127,8 @@ def orcid_records(record, works, funding=()):
                                    'read_only': bool((raw.get('source') or {}).get('source-client-id'))})
     normalized = pubs.orcid_snapshot(works, record['orcid-identifier']['path'])
     for raw, normalized_work in zip(works, normalized['records']):
-        if raw.get('type') in ('conference-poster', 'lecture-speech', 'software', 'data-set'):
-            normalized_work['fields']['work_type'] = raw['type']
+        if raw.get('type') in ('conference-poster', 'lecture-speech', 'public-speech', 'software', 'data-set'):
+            normalized_work['fields']['work_type'] = {'public-speech': 'lecture-speech'}.get(raw['type'], raw['type'])
         normalized_work['fields']['visibility'] = raw.get('visibility', 'public').lower()
         result.append({'section': 'work', 'remote_id': normalized_work['remote_id'],
                        'fields': normalized_work['fields'], 'evidence': 'https://orcid.org' + raw['path'],
