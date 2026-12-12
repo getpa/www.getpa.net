@@ -1,7 +1,7 @@
 name: Prepare approved browser handoff
 
 on:
-  pull_request_target:
+  pull_request:
     types: [closed]
   workflow_dispatch:
     inputs:
@@ -27,7 +27,8 @@ jobs:
         startsWith(github.event.pull_request.head.ref, 'codex/research-sync-')))
     runs-on: ubuntu-latest
     steps:
-      # Run only trusted default-branch code, never checkout a PR head in a privileged workflow.
+      # Read-only proof verification needs no pull_request_target privileges.
+      # Run default-branch code and read the approved request at its immutable head.
       - uses: actions/checkout@v4
         with:
           ref: master
