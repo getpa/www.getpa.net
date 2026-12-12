@@ -65,6 +65,8 @@ def load(path=None):
                 raise ValueError(r['id'] + ': inconsistent date range')
             if r['visibility'] not in ('public', 'limited', 'private'):
                 raise ValueError('Invalid visibility')
+            if not isinstance(r.get('excluded_services', []), list) or set(r.get('excluded_services', [])) - set(pubs.SERVICES):
+                raise ValueError('Unknown excluded service')
             address = r.get('organization_address')
             if address and address.get('country') and not re.fullmatch('[A-Z]{2}', address['country']):
                 raise ValueError('Organization country must use a two-letter code')
@@ -222,6 +224,8 @@ def forms(data):
                            'doi', 'publication_date', 'work_type')
             fields = {k: copy.deepcopy(r[k]) for k in field_names if k in r}
             for service in pubs.SERVICES:
+                if service in r.get('excluded_services', []):
+                    continue
                 if r['kind'] in MAPPINGS:
                     target = MAPPINGS[r['kind']][0 if service == 'researchmap' else 1]
                     if target is None or (r['kind'] == 'degree' and service == 'orcid' and r.get('education_ref')):

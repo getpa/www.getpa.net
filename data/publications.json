@@ -823,13 +823,14 @@
       "doi": "",
       "url": "",
       "researchmap": {
-        "category": "published_papers",
-        "publishing_type": "symposium",
+        "category": "misc",
+        "publishing_type": "others",
         "id": "55643891"
       },
       "review_notes": [
         "既存サイトから移行。著者表記・業績種別・発行年月を反映前に確認。",
-        "サイトの日付は表示・並べ替え用。発行日は仮定せず年月または年まで出力。"
+        "サイトの日付は表示・並べ替え用。発行日は仮定せず年月または年まで出力。",
+        "2026-12-12 本人のresearchmap整理に従いMISCへ分類。細分類は特定せずothers。"
       ],
       "site": {
         "filename": "2026-03-speasip2025.md",

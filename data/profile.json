@@ -56,8 +56,13 @@
         "markdown": "* 2023/6-2024/3 早稲田大阪学園 非常勤職員\n",
         "source_hash": "04402a2c0696808612b4f6ae51583cf9b3c05b19c31a55128aa44666f0edf9f6"
       },
-      "organization_address": null,
-      "researchmap_id": "55643876"
+      "organization_address": {
+        "city": "Ibaraki",
+        "region": "Osaka",
+        "country": "JP"
+      },
+      "researchmap_id": "55643876",
+      "orcid_put_code": "41293925"
     },
     {
       "id": "toyota-kosen-lecturer",
@@ -295,7 +300,9 @@
       "orcid_language": "en",
       "orcid_put_code": "34265637",
       "researchmap_career_ids": [
-        "55411105",
+        "55411105"
+      ],
+      "researchmap_previous_career_ids": [
         "55643874"
       ]
     },
@@ -570,12 +577,17 @@
       "currency": null,
       "export_enabled": true,
       "url": "https://toyotafound.my.salesforce-sites.com/psearch/JoseiDetail?name=D25-ST-0081",
-      "organization_address": null,
-      "funding_type": null,
+      "organization_address": {
+        "city": "Shinjuku-ku",
+        "region": "Tokyo",
+        "country": "JP"
+      },
+      "funding_type": "grant",
       "source_refs": [
         "https://api.researchmap.jp/getpa/research_projects/54885135"
       ],
-      "researchmap_id": "54885135"
+      "researchmap_id": "54885135",
+      "orcid_put_code": "2704484"
     },
     {
       "id": "jsps-kiban-a-2026",
@@ -943,8 +955,13 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
-      "researchmap_id": "55643875"
+      "organization_address": {
+        "city": "Ibaraki",
+        "region": "Osaka",
+        "country": "JP"
+      },
+      "researchmap_id": "55643875",
+      "orcid_put_code": "41293896"
     },
     {
       "id": "icaicta2024-chair",
@@ -964,11 +981,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "researchmap_id": "49805895",
       "source_refs": [
         "https://api.researchmap.jp/getpa/committee_memberships/49805895"
-      ]
+      ],
+      "orcid_put_code": "41293906"
     },
     {
       "id": "koyodai-advisor",
@@ -988,11 +1010,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Ibaraki",
+        "region": "Osaka",
+        "country": "JP"
+      },
       "researchmap_id": "55411010",
       "source_refs": [
         "https://api.researchmap.jp/getpa/committee_memberships/55411010"
-      ]
+      ],
+      "orcid_put_code": "41293898"
     },
     {
       "id": "icaicta2022-chair",
@@ -1012,11 +1039,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "researchmap_id": "49805892",
       "source_refs": [
         "https://api.researchmap.jp/getpa/committee_memberships/49805892"
-      ]
+      ],
+      "orcid_put_code": "41293912"
     },
     {
       "id": "icaicta2020-chair",
@@ -1036,11 +1068,16 @@
       "notes": [],
       "visibility": "public",
       "export_enabled": true,
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "researchmap_id": "49805886",
       "source_refs": [
         "https://api.researchmap.jp/getpa/committee_memberships/49805886"
-      ]
+      ],
+      "orcid_put_code": "41293916"
     }
   ],
   "education": [
@@ -1387,7 +1424,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Yokohama",
+        "region": "Kanagawa",
+        "country": "JP"
+      },
       "award_date": "2022-06",
       "title": {
         "ja": "特に優れた業績による返還免除（半額）"
@@ -1402,7 +1443,8 @@
       "researchmap_id": "49806604",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806604"
-      ]
+      ],
+      "orcid_put_code": "41293917"
     },
     {
       "id": "award-49806603",
@@ -1420,7 +1462,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Nagoya",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2022-04",
       "title": {
         "ja": "給付奨学金"
@@ -1435,7 +1481,8 @@
       "researchmap_id": "49806603",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806603"
-      ]
+      ],
+      "orcid_put_code": "41293920"
     },
     {
       "id": "award-49806597",
@@ -1605,7 +1652,11 @@
       "visibility": "public",
       "export_enabled": true,
       "notes": [],
-      "organization_address": null,
+      "organization_address": {
+        "city": "Toyohashi",
+        "region": "Aichi",
+        "country": "JP"
+      },
       "award_date": "2021-03",
       "title": {
         "ja": "優秀講演賞"
@@ -1624,7 +1675,8 @@
       "researchmap_id": "49806574",
       "source_refs": [
         "https://api.researchmap.jp/getpa/awards/49806574"
-      ]
+      ],
+      "orcid_put_code": "41293922"
     }
   ],
   "teaching": [
@@ -1861,7 +1913,9 @@
       "ongoing": false,
       "visibility": "public",
       "export_enabled": true,
-      "notes": [],
+      "notes": [
+        "2026-12-12 本人がresearchmap上で整理したため同サービスへの再登録を除外。サイト・ORCIDのポスター情報は保持。"
+      ],
       "organization_address": null,
       "title": {
         "ja": "NHK for Schoolおよび高校講座の授業動画を用いた通信制高校向け動画視聴行動収集システム"
@@ -1889,7 +1943,10 @@
         "source_hash": "83f9c4d0b8d2bd9ded643237350497a8bb9c0e4be2fe74bf8b4a2c1d5c9d90c1"
       },
       "researchmap_id": "55643886",
-      "orcid_put_code": "236404755"
+      "orcid_put_code": "236404755",
+      "excluded_services": [
+        "researchmap"
+      ]
     },
     {
       "id": "poster-2023-12-01-gradforum2023",
@@ -1950,7 +2007,9 @@
       "ongoing": false,
       "visibility": "public",
       "export_enabled": true,
-      "notes": [],
+      "notes": [
+        "2026-12-12 本人がresearchmap上で整理したため同サービスへの再登録を除外。サイト・ORCIDのポスター情報は保持。"
+      ],
       "organization_address": null,
       "title": {
         "ja": "学習者の興味関心を向上させる画像生成AIを用いて編集した全天球画像防災学習コンテンツの予備的検討"
@@ -1979,7 +2038,10 @@
         "source_hash": "b73894cf2aae09479616311480ccfd023a314f35e17ce048bd083191878fbc52"
       },
       "researchmap_id": "55643888",
-      "orcid_put_code": "236404839"
+      "orcid_put_code": "236404839",
+      "excluded_services": [
+        "researchmap"
+      ]
     },
     {
       "id": "tedx-toyotakosen-2022",
@@ -2020,7 +2082,8 @@
         "body": "\n[Event](https://www.ted.com/tedx/events/48471)\n",
         "source_hash": "9f1f2cb14f6911495922a16c2f6f46ba427e7c20f28cd554dd86e060b7c548db"
       },
-      "researchmap_id": "55643889"
+      "researchmap_id": "55643889",
+      "orcid_put_code": "236464240"
     }
   ],
   "research_data": [],
