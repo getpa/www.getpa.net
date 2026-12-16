@@ -3331,6 +3331,34 @@
       "read_only": false,
       "public_only": true,
       "match_score": 100
+    },
+    "researchmap:misc:2026-12-12-jsser-entrepreneurship": {
+      "status": "found",
+      "account": "https://researchmap.jp/getpa",
+      "remote_id": "55678799",
+      "before": {
+        "title": "中学校理科におけるアントレプレナーシップ教育プログラムの効果分析",
+        "authors": [
+          "飯田 祐",
+          "内山 慎太郎",
+          "仲谷 佳恵",
+          "森田 裕介"
+        ],
+        "publication_date": "2026-12-12",
+        "venue": "日本科学教育学会研究会研究報告",
+        "doi": "10.14935/jsser.41.2_33",
+        "volume": "41",
+        "issue": "2",
+        "pages": "33-38",
+        "url": "https://doi.org/10.14935/jsser.41.2_33",
+        "category": "misc",
+        "publishing_type": "summary_national_conference"
+      },
+      "observed_at": "2026-12-16T08:35:57.581232+00:00",
+      "evidence": "https://researchmap.jp/getpa/misc/55678799",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
     }
   }
 }

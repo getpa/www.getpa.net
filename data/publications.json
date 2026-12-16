@@ -1148,6 +1148,49 @@
       "orcid": {
         "put_code": "233555007"
       }
+    },
+    {
+      "id": "2026-12-12-jsser-entrepreneurship",
+      "title": "中学校理科におけるアントレプレナーシップ教育プログラムの効果分析",
+      "language": "ja",
+      "authors": [
+        "飯田 祐",
+        "内山 慎太郎",
+        "仲谷 佳恵",
+        "森田 裕介"
+      ],
+      "type": "conference-paper",
+      "publication_date": "2026-12-12",
+      "venue": "日本科学教育学会研究会研究報告",
+      "volume": "41",
+      "issue": "2",
+      "pages": "33-38",
+      "doi": "10.14935/jsser.41.2_33",
+      "url": "https://doi.org/10.14935/jsser.41.2_33",
+      "researchmap": {
+        "category": "misc",
+        "publishing_type": "summary_national_conference",
+        "id": "55678799"
+      },
+      "site": {
+        "filename": "2026-12-12-jsser-entrepreneurship.md",
+        "permalink": "/publication/2026-12-12-jsser-entrepreneurship",
+        "date": "2026-12-12",
+        "body": "\n",
+        "field_order": [
+          "title",
+          "collection",
+          "permalink",
+          "date",
+          "venue",
+          "citation",
+          "paperurl"
+        ]
+      },
+      "source_refs": [
+        "https://doi.org/10.14935/jsser.41.2_33",
+        "https://researchmap.jp/getpa/misc/55678799"
+      ]
     }
   ]
 }
