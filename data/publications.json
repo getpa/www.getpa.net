@@ -14,8 +14,8 @@
         "Hiroshi Inagaki"
       ],
       "type": "conference-paper",
-      "publication_date": "2018-08-14",
-      "venue": "In the proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications",
+      "publication_date": "2018-09",
+      "venue": "The proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications",
       "doi": "",
       "url": "",
       "researchmap": {
@@ -62,10 +62,10 @@
         "Kyoji Umemura"
       ],
       "type": "conference-paper",
-      "publication_date": "2019-09-20",
-      "venue": "In the proceedings of The 2019 International Conference on Advanced Informatics: Concepts, Theory and Applications",
-      "doi": "10.1109/ICAICTA.2019.8904173",
-      "url": "https://doi.org/10.1109/ICAICTA.2019.8904173",
+      "publication_date": "2019-09",
+      "venue": "2019 International Conference of Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+      "doi": "10.1109/icaicta.2019.8904173",
+      "url": "https://doi.org/10.1109/icaicta.2019.8904173",
       "researchmap": {
         "category": "published_papers",
         "publishing_type": "international_conference_proceedings",
@@ -109,7 +109,7 @@
         "梅村 恭司"
       ],
       "type": "conference-paper",
-      "publication_date": "2020-02-29",
+      "publication_date": "2020-02",
       "venue": "日本教育工学会 2020年春季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -154,7 +154,7 @@
         "梅村 恭司"
       ],
       "type": "conference-paper",
-      "publication_date": "2020-09-12",
+      "publication_date": "2020-09",
       "venue": "日本教育工学会 2020年秋季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -200,7 +200,7 @@
         "梅村 恭司"
       ],
       "type": "conference-paper",
-      "publication_date": "2020-12-16",
+      "publication_date": "2020-12",
       "venue": "第28回インタラクティブシステムとソフトウェアに関するワークショップ",
       "doi": "",
       "url": "",
@@ -247,7 +247,7 @@
         "市川 裕子"
       ],
       "type": "conference-paper",
-      "publication_date": "2021-03-09",
+      "publication_date": "2021-03",
       "venue": "2020年度先進的技術シンポジウム（ATS2020）",
       "doi": "",
       "url": "",
@@ -297,8 +297,8 @@
         "K Umemura"
       ],
       "type": "conference-paper",
-      "publication_date": "2021-08-17",
-      "venue": "In the proceedings of 14th International Symposium on Advances in Technology Education",
+      "publication_date": "2021-08",
+      "venue": "The proceedings of 14th International Symposium on Advances in Technology Education",
       "doi": "",
       "url": "https://julkaisut.turkuamk.fi/isbn9789522167941.pdf",
       "researchmap": {
@@ -345,7 +345,7 @@
         "奥本 隼"
       ],
       "type": "conference-paper",
-      "publication_date": "2022-03-08",
+      "publication_date": "2022-03",
       "venue": "2021年度先進的技術シンポジウム（ATS2021）",
       "doi": "",
       "url": "",
@@ -385,15 +385,15 @@
       "title": "反転授業の事前学習動画において教師から学習者に対してアノテーションを付与する機能の開発と検証",
       "language": "ja",
       "authors": [
-        "内山 慎太郎",
-        "吉田 光男",
-        "梅村 恭司"
+        "内山慎太郎",
+        "吉田光男",
+        "梅村恭司"
       ],
       "type": "journal-article",
       "publication_date": "2022",
       "venue": "日本教育工学会論文誌",
       "doi": "10.15077/jjet.45092",
-      "url": "http://dx.doi.org/10.15077/jjet.45092",
+      "url": "https://doi.org/10.15077/jjet.45092",
       "researchmap": {
         "category": "published_papers",
         "publishing_type": "scientific_journal",
@@ -440,10 +440,10 @@
         "Yusuke Morita"
       ],
       "type": "preprint",
-      "publication_date": "2023-07-24",
+      "publication_date": "2023",
       "venue": "arXiv",
-      "doi": "10.48550/arXiv.2307.11388",
-      "url": "https://doi.org/10.48550/arXiv.2307.11388",
+      "doi": "10.48550/arxiv.2307.11388",
+      "url": "https://doi.org/10.48550/ARXIV.2307.11388",
       "researchmap": {
         "category": "misc",
         "publishing_type": "technical_report",
@@ -489,7 +489,7 @@
         "森田 裕介"
       ],
       "type": "conference-paper",
-      "publication_date": "2023-09-16",
+      "publication_date": "2023-09",
       "venue": "日本教育工学会 2023年秋季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -529,7 +529,7 @@
       "title": "Development and Verification of User-Behavior Collection System for Flipped Classroom",
       "language": "en",
       "authors": [
-        "内山 慎太郎"
+        "内山慎太郎"
       ],
       "type": "conference-paper",
       "publication_date": "2023-12",
@@ -579,7 +579,7 @@
         "北岡教英"
       ],
       "type": "conference-paper",
-      "publication_date": "2025-03-04",
+      "publication_date": "2025-03",
       "venue": "第11回 音声・音響・信号処理ワークショップ（SPEASIP）",
       "doi": "",
       "url": "",
@@ -626,7 +626,7 @@
         "森田 裕介"
       ],
       "type": "conference-paper",
-      "publication_date": "2025-09-27",
+      "publication_date": "2025-09",
       "venue": "日本教育工学会 2025年秋季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -673,7 +673,7 @@
         "森田 裕介"
       ],
       "type": "conference-paper",
-      "publication_date": "2026-03-07",
+      "publication_date": "2026-03",
       "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -721,7 +721,7 @@
         "森田 裕介"
       ],
       "type": "conference-paper",
-      "publication_date": "2026-03-07",
+      "publication_date": "2026-03",
       "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -769,7 +769,7 @@
         "森田 裕介"
       ],
       "type": "conference-paper",
-      "publication_date": "2026-03-07",
+      "publication_date": "2026-03",
       "venue": "日本教育工学会 2026年春季全国大会 講演論文集",
       "doi": "",
       "url": "",
@@ -857,10 +857,10 @@
       "title": "公立通信制高校数学Ⅰの単位修得率向上を目指した個別化教授システムによる面接指導の設計と実践",
       "language": "ja",
       "authors": [
-        "加藤 圭太",
-        "降矢 菜々香",
-        "内山 慎太郎",
-        "森田 裕介"
+        "加藤圭太",
+        "降矢菜々香",
+        "内山慎太郎",
+        "森田裕介"
       ],
       "type": "journal-article",
       "publication_date": "2026-06",
@@ -1004,7 +1004,7 @@
     },
     {
       "id": "2026-cscl",
-      "title": "A Case Study on the Effect of TAs' Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions",
+      "title": "A Case Study on the Effect of TAs’ Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions",
       "language": "en",
       "authors": [
         "Nozomi Fujikawa",
@@ -1013,8 +1013,8 @@
         "Yusuke Morita"
       ],
       "type": "conference-paper",
-      "publication_date": "2026-06",
-      "venue": "In the proceedings of the 19th International Conference on Computer-Supported Collaborative Learning (CSCL)",
+      "publication_date": "2026",
+      "venue": "19th International Conference on Computer-Supported Collaborative Learning (CSCL)",
       "doi": "",
       "url": "",
       "researchmap": {
@@ -1147,6 +1147,53 @@
       },
       "orcid": {
         "put_code": "233555007"
+      }
+    },
+    {
+      "id": "2026-12-12-jsser-entrepreneurship",
+      "title": "中学校理科におけるアントレプレナーシップ教育プログラムの効果分析",
+      "language": "ja",
+      "authors": [
+        "飯田 祐",
+        "内山 慎太郎",
+        "仲谷 佳恵",
+        "森田 裕介"
+      ],
+      "type": "conference-paper",
+      "publication_date": "2026-12-12",
+      "venue": "日本科学教育学会研究会研究報告",
+      "volume": "41",
+      "issue": "2",
+      "pages": "33-38",
+      "doi": "10.14935/jsser.41.2_33",
+      "url": "https://doi.org/10.14935/jsser.41.2_33",
+      "researchmap": {
+        "category": "misc",
+        "publishing_type": "summary_national_conference",
+        "id": "55678799"
+      },
+      "site": {
+        "filename": "2026-12-12-jsser-entrepreneurship.md",
+        "permalink": "/publication/2026-12-12-jsser-entrepreneurship",
+        "date": "2026-12-12",
+        "body": "\n",
+        "field_order": [
+          "title",
+          "collection",
+          "permalink",
+          "date",
+          "venue",
+          "citation",
+          "paperurl"
+        ]
+      },
+      "source_refs": [
+        "https://doi.org/10.14935/jsser.41.2_33",
+        "https://researchmap.jp/getpa/misc/55678799",
+        "https://orcid.org/0009-0004-9912-6283/work/236921073"
+      ],
+      "orcid": {
+        "put_code": "236921073"
       }
     }
   ]

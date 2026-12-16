@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "authority": "本人からDOIを指定してMISC追加を明示依頼",
+  "status": "applied",
+  "record_id": "2026-12-12-jsser-entrepreneurship",
+  "doi": "10.14935/jsser.41.2_33",
+  "remote_id": "55678799",
+  "service": "researchmap",
+  "category": "misc",
+  "verified_at": "2026-12-16T08:35:57.581232+00:00",
+  "evidence": "https://researchmap.jp/getpa/misc/55678799",
+  "method": "researchmapのDOI取り込み後、掲載種別と記述言語を整えて保存",
+  "note": "DOI取り込みの記述言語は英語だったため、J-STAGEの和文本文に合わせ日本語に修正。ORCIDへの追加は未実施。"
+}

@@ -89,8 +89,8 @@ class ImportTest(unittest.TestCase):
     def test_date_choice_is_applied_to_funding_and_researcher(self):
         data = sync.sources()['profile']
         by_id = {r['id']: r for r in data['funding']}
-        self.assertEqual(by_id['jsps-startup-2026']['start_date'], '2025-07')
-        self.assertEqual(by_id['jsps-kiban-a-2026']['start_date'], '2024-04')
+        self.assertEqual(by_id['jsps-startup-2026']['start_date'][:7], '2025-07')
+        self.assertEqual(by_id['jsps-kiban-a-2026']['start_date'][:7], '2024-04')
         researcher = next(r for r in data['affiliations'] if r['id'] == 'tut-researcher')
         self.assertEqual(researcher['start_date'], '2025-05')
 

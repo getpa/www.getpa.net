@@ -7,12 +7,11 @@ redirect_from:
   - /about/
   - /about.html
 ---
+Research Associate, Faculty of Human Sciences, Waseda University \
+早稲田大学 人間科学学術院 助手
 
-Research Associate (Yusuke MORITA Laboratory), Faculty of Human Sciences, Waseda University, Japan \
-早稲田大学 人間科学学術院 助手（森田裕介研究室）
-
-Researcher (Spoken Language Processing Laboratory), Department of Computer Science and Engineering, Toyohashi University of Technology, Japan \
-豊橋技術科学大学 情報・知能工学系 研究員（音声言語処理研究室）
+Researcher, Spoken Language Processing Laboratory, Department of Computer Science and Engineering, Toyohashi University of Technology \
+豊橋技術科学大学 情報・知能工学系 音声言語処理研究室 非常勤研究員
 
 # Bio
 After graduating from National Institute of Technology, Toyota College; I entered Toyohashi University of Technology.\

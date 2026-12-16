@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "authority": "本人が確認・調整したresearchmapを基準データにも反映する明示依頼",
+  "observed_on": "2026-12-16",
+  "evidence": "https://api.researchmap.jp/getpa",
+  "changes": [
+    {
+      "id": "waseda-research-associate",
+      "service": "researchmap",
+      "field": "department",
+      "before": {
+        "ja": "人間科学学術院"
+      },
+      "after": {
+        "ja": "人間科学学術院",
+        "en": "Faculty of Human Sciences"
+      }
+    },
+    {
+      "id": "tut-ict-ra",
+      "service": "researchmap",
+      "field": "organization",
+      "before": {
+        "ja": "豊橋技術科学大学"
+      },
+      "after": {
+        "ja": "豊橋技術科学大学",
+        "en": "Toyohashi University of Technology"
+      }
+    },
+    {
+      "id": "tut-ict-ra",
+      "service": "researchmap",
+      "field": "department",
+      "before": {
+        "ja": "IT活用教育センター"
+      },
+      "after": {
+        "ja": "IT活用教育センター",
+        "en": "Center for IT-based Education"
+      }
+    },
+    {
+      "id": "tut-ict-ra",
+      "service": "researchmap",
+      "field": "role",
+      "before": {
+        "ja": "RA"
+      },
+      "after": {
+        "ja": "RA",
+        "en": "RA"
+      }
+    },
+    {
+      "id": "waseda-morita",
+      "service": "researchmap",
+      "field": "department",
+      "before": {
+        "ja": "人間科学学術院/研究科/学部 森田裕介研究室",
+        "en": "Yusuke MORITA Laboratory, Faculty of Human Sciences"
+      },
+      "after": {
+        "en": "Faculty of Human Sciences",
+        "ja": "人間科学学術院"
+      }
+    },
+    {
+      "id": "waseda-2026R-049",
+      "service": "researchmap",
+      "field": "program",
+      "before": {
+        "ja": "特定課題研究助成費（科研費連動）"
+      },
+      "after": {
+        "ja": "特定課題研究助成費 科研費連動"
+      }
+    },
+    {
+      "id": "jsps-startup-2026",
+      "service": "researchmap",
+      "field": "start_date",
+      "before": "2025-07",
+      "after": "2025-07-31"
+    },
+    {
+      "id": "jsps-startup-2026",
+      "service": "researchmap",
+      "field": "end_date",
+      "before": "2027-03",
+      "after": "2027-03-31"
+    },
+    {
+      "id": "jsps-kiban-a-2026",
+      "service": "researchmap",
+      "field": "title",
+      "before": {
+        "ja": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立"
+      },
+      "after": {
+        "ja": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立",
+        "en": "Establishing a STEAM learning environment utilizing generative AI and XR technology to explore and create"
+      }
+    },
+    {
+      "id": "jsps-kiban-a-2026",
+      "service": "researchmap",
+      "field": "start_date",
+      "before": "2024-04",
+      "after": "2024-04-01"
+    },
+    {
+      "id": "jsps-kiban-a-2026",
+      "service": "researchmap",
+      "field": "end_date",
+      "before": "2029-03",
+      "after": "2029-03-31"
+    },
+    {
+      "id": "jsps-kiban-a-2026",
+      "service": "researchmap",
+      "field": "program",
+      "before": {
+        "ja": "科学研究費助成事業 基盤研究（A）"
+      },
+      "after": {
+        "ja": "科学研究費助成事業 基盤研究(A)",
+        "en": "Grants-in-Aid for Scientific Research Grant-in-Aid for Scientific Research (A)"
+      }
+    },
+    {
+      "id": "waseda-2026E-040",
+      "service": "researchmap",
+      "field": "program",
+      "before": {
+        "ja": "特定課題研究助成費（アーリーキャリア支援）"
+      },
+      "after": {
+        "ja": "特定課題研究助成費 アーリーキャリア支援"
+      }
+    },
+    {
+      "id": "waseda-2025C-585",
+      "service": "researchmap",
+      "field": "program",
+      "before": {
+        "ja": "特定課題研究助成費（研究基盤形成）"
+      },
+      "after": {
+        "ja": "特定課題研究助成費 研究基盤形成"
+      }
+    },
+    {
+      "id": "master-engineering",
+      "service": "researchmap",
+      "field": "degree",
+      "before": {
+        "ja": "修士（工学）",
+        "en": "Master of Engineering"
+      },
+      "after": {
+        "ja": "修士（工学）",
+        "en": "Master (Engineering)"
+      }
+    },
+    {
+      "id": "master-engineering",
+      "service": "researchmap",
+      "field": "role",
+      "before": {
+        "ja": "修士（工学）",
+        "en": "Master of Engineering"
+      },
+      "after": {
+        "ja": "修士（工学）",
+        "en": "Master (Engineering)"
+      }
+    },
+    {
+      "id": "bachelor-engineering",
+      "service": "researchmap",
+      "field": "degree",
+      "before": {
+        "ja": "学士（工学）",
+        "en": "Bachelor of Engineering"
+      },
+      "after": {
+        "ja": "学士（工学）",
+        "en": "Bachelor (Engineering)"
+      }
+    },
+    {
+      "id": "bachelor-engineering",
+      "service": "researchmap",
+      "field": "role",
+      "before": {
+        "ja": "学士（工学）",
+        "en": "Bachelor of Engineering"
+      },
+      "after": {
+        "ja": "学士（工学）",
+        "en": "Bachelor (Engineering)"
+      }
+    },
+    {
+      "id": "2017-winter-ta",
+      "service": "researchmap",
+      "field": "title",
+      "before": {
+        "ja": "数理工学演習Ⅰ",
+        "en": "Mathematical Engineering Exercises I"
+      },
+      "after": {
+        "ja": "数理工学演習Ⅰ（TA）",
+        "en": "Mathematical Engineering Exercises I (TA)"
+      }
+    },
+    {
+      "id": "2020-winter-ta",
+      "service": "researchmap",
+      "field": "title",
+      "before": {
+        "ja": "プログラミング演習Ⅳ",
+        "en": "Programming Exercises IV"
+      },
+      "after": {
+        "ja": "プログラミング演習Ⅳ（TA）",
+        "en": "Programming Exercises IV (TA)"
+      }
+    },
+    {
+      "id": "2024-spring-ta",
+      "service": "researchmap",
+      "field": "title",
+      "before": {
+        "ja": "情報・知能工学基礎実験",
+        "en": "Basic Experiments in Computer Science and Engineering"
+      },
+      "after": {
+        "ja": "情報・知能工学基礎実験（TA）",
+        "en": "Basic Experiments in Computer Science and Engineering (TA)"
+      }
+    },
+    {
+      "id": "poster-2023-12-01-gradforum2023",
+      "service": "researchmap",
+      "field": "venue",
+      "before": null,
+      "after": {
+        "ja": "大学院教育改革フォーラム2023"
+      }
+    },
+    {
+      "id": "tedx-toyotakosen-2022",
+      "service": "researchmap",
+      "field": "venue",
+      "before": null,
+      "after": {
+        "ja": "TEDxToyotaKOSEN"
+      }
+    },
+    {
+      "id": "2018-08-14-ICAICTA2018",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2018-08-14",
+      "after": "2018-09"
+    },
+    {
+      "id": "2018-08-14-ICAICTA2018",
+      "service": "researchmap",
+      "field": "venue",
+      "before": "In the proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications",
+      "after": "The proceedings of 2018 5th International Conference on Advanced Informatics: Concept, Theory, and Applications"
+    },
+    {
+      "id": "2019-09-20-ICAICTA2019",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2019-09-20",
+      "after": "2019-09"
+    },
+    {
+      "id": "2019-09-20-ICAICTA2019",
+      "service": "researchmap",
+      "field": "venue",
+      "before": "In the proceedings of The 2019 International Conference on Advanced Informatics: Concepts, Theory and Applications",
+      "after": "2019 International Conference of Advanced Informatics: Concepts, Theory and Applications (ICAICTA)"
+    },
+    {
+      "id": "2019-09-20-ICAICTA2019",
+      "service": "researchmap",
+      "field": "doi",
+      "before": "10.1109/ICAICTA.2019.8904173",
+      "after": "10.1109/icaicta.2019.8904173"
+    },
+    {
+      "id": "2019-09-20-ICAICTA2019",
+      "service": "researchmap",
+      "field": "url",
+      "before": "https://doi.org/10.1109/ICAICTA.2019.8904173",
+      "after": "https://doi.org/10.1109/icaicta.2019.8904173"
+    },
+    {
+      "id": "2020-02-29-jset-annual",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2020-02-29",
+      "after": "2020-02"
+    },
+    {
+      "id": "2020-09-12-jset-annual",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2020-09-12",
+      "after": "2020-09"
+    },
+    {
+      "id": "2020-12-16-wiss2020",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2020-12-16",
+      "after": "2020-12"
+    },
+    {
+      "id": "2021-03-09-ats2020",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2021-03-09",
+      "after": "2021-03"
+    },
+    {
+      "id": "2021-08-17-ISATE2021",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2021-08-17",
+      "after": "2021-08"
+    },
+    {
+      "id": "2021-08-17-ISATE2021",
+      "service": "researchmap",
+      "field": "venue",
+      "before": "In the proceedings of 14th International Symposium on Advances in Technology Education",
+      "after": "The proceedings of 14th International Symposium on Advances in Technology Education"
+    },
+    {
+      "id": "2022-03-08-ats2021",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2022-03-08",
+      "after": "2022-03"
+    },
+    {
+      "id": "2022-journal-jset",
+      "service": "researchmap",
+      "field": "authors",
+      "before": [
+        "内山 慎太郎",
+        "吉田 光男",
+        "梅村 恭司"
+      ],
+      "after": [
+        "内山慎太郎",
+        "吉田光男",
+        "梅村恭司"
+      ]
+    },
+    {
+      "id": "2022-journal-jset",
+      "service": "researchmap",
+      "field": "url",
+      "before": "http://dx.doi.org/10.15077/jjet.45092",
+      "after": "https://doi.org/10.15077/jjet.45092"
+    },
+    {
+      "id": "2023-07-24-arxiv",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2023-07-24",
+      "after": "2023"
+    },
+    {
+      "id": "2023-07-24-arxiv",
+      "service": "researchmap",
+      "field": "doi",
+      "before": "10.48550/arXiv.2307.11388",
+      "after": "10.48550/arxiv.2307.11388"
+    },
+    {
+      "id": "2023-07-24-arxiv",
+      "service": "researchmap",
+      "field": "url",
+      "before": "https://doi.org/10.48550/arXiv.2307.11388",
+      "after": "https://doi.org/10.48550/ARXIV.2307.11388"
+    },
+    {
+      "id": "2023-09-16-jset-annual",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2023-09-16",
+      "after": "2023-09"
+    },
+    {
+      "id": "2023-12-01-gradforum2023",
+      "service": "researchmap",
+      "field": "authors",
+      "before": [
+        "内山 慎太郎"
+      ],
+      "after": [
+        "内山慎太郎"
+      ]
+    },
+    {
+      "id": "2025-03-04-speasip2025",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2025-03-04",
+      "after": "2025-03"
+    },
+    {
+      "id": "2025-09-27-jset-annual",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2025-09-27",
+      "after": "2025-09"
+    },
+    {
+      "id": "2026-03-07-jset-annual-biometric-mouse",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2026-03-07",
+      "after": "2026-03"
+    },
+    {
+      "id": "2026-03-07-jset-annual-disaster-ai",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2026-03-07",
+      "after": "2026-03"
+    },
+    {
+      "id": "2026-03-07-jset-annual-soccer-content",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2026-03-07",
+      "after": "2026-03"
+    },
+    {
+      "id": "2026-06-kagakukyoiku-kenkyu",
+      "service": "researchmap",
+      "field": "authors",
+      "before": [
+        "加藤 圭太",
+        "降矢 菜々香",
+        "内山 慎太郎",
+        "森田 裕介"
+      ],
+      "after": [
+        "加藤圭太",
+        "降矢菜々香",
+        "内山慎太郎",
+        "森田裕介"
+      ]
+    },
+    {
+      "id": "2026-cscl",
+      "service": "researchmap",
+      "field": "title",
+      "before": "A Case Study on the Effect of TAs' Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions",
+      "after": "A Case Study on the Effect of TAs’ Awareness of Pre-class Report Submissions on Scaffolding in Small-group Discussions"
+    },
+    {
+      "id": "2026-cscl",
+      "service": "researchmap",
+      "field": "publication_date",
+      "before": "2026-06",
+      "after": "2026"
+    },
+    {
+      "id": "2026-cscl",
+      "service": "researchmap",
+      "field": "venue",
+      "before": "In the proceedings of the 19th International Conference on Computer-Supported Collaborative Learning (CSCL)",
+      "after": "19th International Conference on Computer-Supported Collaborative Learning (CSCL)"
+    }
+  ],
+  "researchmap_display": {
+    "observed_degree_order": [
+      "doctor-engineering",
+      "master-engineering",
+      "bachelor-engineering"
+    ],
+    "requested_degree_order": [
+      "doctor-engineering",
+      "master-engineering",
+      "bachelor-engineering"
+    ],
+    "order_status": "applied",
+    "verified_public_degrees": 3,
+    "verified_at": "2026-12-16T08:33:21.567500+00:00",
+    "evidence": "https://researchmap.jp/getpa"
+  },
+  "excluded_degrees": [
+    "associate-jungakushi"
+  ],
+  "note": "本人の明示依頼により学位を博士→修士→学士に並べ替え、保存後のプロフィール表示を確認。学位編集画面にも準学士はなく、researchmapへの再追加を除外する。",
+  "verified_at": "2026-12-16T08:15:01.835136+00:00",
+  "canonical_degree_display": {
+    "doctor-engineering": "博士（工学）",
+    "master-engineering": "修士（工学）",
+    "bachelor-engineering": "学士（工学）"
+  },
+  "changed_record_count": 34,
+  "degree_order_result": {
+    "status": "applied",
+    "authority": "本人のチャットでの明示依頼",
+    "method": "researchmapの学位編集画面で入力位置を入れ替えて保存",
+    "before": [
+      "bachelor-engineering",
+      "master-engineering",
+      "doctor-engineering"
+    ],
+    "after": [
+      "doctor-engineering",
+      "master-engineering",
+      "bachelor-engineering"
+    ],
+    "verified_at": "2026-12-16T08:33:21.567500+00:00",
+    "evidence": "https://researchmap.jp/getpa",
+    "preserved_fields": [
+      "degree_ja",
+      "degree_en",
+      "institution_ja",
+      "institution_en",
+      "award_date",
+      "visibility"
+    ]
+  }
+}
