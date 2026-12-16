@@ -192,7 +192,7 @@ def collection_text(r):
     fields['title'] = label(r['title'])
     fields['venue'] = label(r['organization'])
     lines = ['---'] + [k + ': ' + json.dumps(v, ensure_ascii=False) for k, v in fields.items()]
-    return '\n'.join(lines) + '\n---\n' + r['site'].get('body', '')
+    return ('\n'.join(lines) + '\n---\n' + r['site'].get('body', '')).rstrip() + '\n'
 
 
 def research_outputs(data):

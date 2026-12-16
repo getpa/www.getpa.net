@@ -12,7 +12,8 @@
         "en": "Research Associate"
       },
       "department": {
-        "ja": "人間科学学術院"
+        "ja": "人間科学学術院",
+        "en": "Faculty of Human Sciences"
       },
       "start_date": "2025-04",
       "end_date": null,
@@ -130,13 +131,16 @@
     {
       "id": "tut-ict-ra",
       "organization": {
-        "ja": "豊橋技術科学大学"
+        "ja": "豊橋技術科学大学",
+        "en": "Toyohashi University of Technology"
       },
       "role": {
-        "ja": "RA"
+        "ja": "RA",
+        "en": "RA"
       },
       "department": {
-        "ja": "IT活用教育センター"
+        "ja": "IT活用教育センター",
+        "en": "Center for IT-based Education"
       },
       "start_date": "2020-04",
       "end_date": "2020-06",
@@ -309,8 +313,8 @@
     {
       "id": "waseda-morita",
       "department": {
-        "ja": "人間科学学術院/研究科/学部 森田裕介研究室",
-        "en": "Yusuke MORITA Laboratory, Faculty of Human Sciences"
+        "en": "Faculty of Human Sciences",
+        "ja": "人間科学学術院"
       },
       "kind": "employment",
       "notes": [],
@@ -473,7 +477,7 @@
         "ja": "実空間のガウシアンスプラッティング再構成と仮想状況付加による没入型学習環境の開発"
       },
       "program": {
-        "ja": "特定課題研究助成費（科研費連動）"
+        "ja": "特定課題研究助成費 科研費連動"
       },
       "grant_number": "2026R-049",
       "participation": "principal-investigator",
@@ -504,8 +508,8 @@
       "department": {
         "ja": ""
       },
-      "start_date": "2025-07",
-      "end_date": "2027-03",
+      "start_date": "2025-07-31",
+      "end_date": "2027-03-31",
       "ongoing": false,
       "kind": "funding",
       "notes": [
@@ -601,8 +605,8 @@
       "department": {
         "ja": ""
       },
-      "start_date": "2024-04",
-      "end_date": "2029-03",
+      "start_date": "2024-04-01",
+      "end_date": "2029-03-31",
       "ongoing": false,
       "kind": "funding",
       "notes": [
@@ -614,10 +618,12 @@
         "source_hash": "date-corrected-by-owner"
       },
       "title": {
-        "ja": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立"
+        "ja": "生成AIとXR技術を活用した探究と創造を往還するSTEAM学習環境の確立",
+        "en": "Establishing a STEAM learning environment utilizing generative AI and XR technology to explore and create"
       },
       "program": {
-        "ja": "科学研究費助成事業 基盤研究（A）"
+        "ja": "科学研究費助成事業 基盤研究(A)",
+        "en": "Grants-in-Aid for Scientific Research Grant-in-Aid for Scientific Research (A)"
       },
       "grant_number": "24H00169",
       "participation": "co-investigator",
@@ -665,7 +671,7 @@
         "ja": "生体情報とクリックストリームを統合した学習者の状態推定システムの開発と検証"
       },
       "program": {
-        "ja": "特定課題研究助成費（アーリーキャリア支援）"
+        "ja": "特定課題研究助成費 アーリーキャリア支援"
       },
       "grant_number": "2026E-040",
       "participation": "principal-investigator",
@@ -712,7 +718,7 @@
         "ja": "通信制高校における学習行動分析を基にした面接指導デザインと行動収集システムの改良"
       },
       "program": {
-        "ja": "特定課題研究助成費（研究基盤形成）"
+        "ja": "特定課題研究助成費 研究基盤形成"
       },
       "grant_number": "2025C-585",
       "participation": "principal-investigator",
@@ -1134,7 +1140,7 @@
       },
       "role": {
         "ja": "修士（工学）",
-        "en": "Master of Engineering"
+        "en": "Master (Engineering)"
       },
       "department": {
         "ja": "大学院工学研究科",
@@ -1162,7 +1168,7 @@
       ],
       "degree": {
         "ja": "修士（工学）",
-        "en": "Master of Engineering"
+        "en": "Master (Engineering)"
       },
       "orcid_language": "en",
       "orcid_put_code": "20689205"
@@ -1176,7 +1182,7 @@
       },
       "role": {
         "ja": "学士（工学）",
-        "en": "Bachelor of Engineering"
+        "en": "Bachelor (Engineering)"
       },
       "department": {
         "ja": "工学部",
@@ -1204,7 +1210,7 @@
       ],
       "degree": {
         "ja": "学士（工学）",
-        "en": "Bachelor of Engineering"
+        "en": "Bachelor (Engineering)"
       },
       "orcid_language": "en",
       "orcid_put_code": "20689209"
@@ -1298,7 +1304,7 @@
       },
       "role": {
         "ja": "修士（工学）",
-        "en": "Master of Engineering"
+        "en": "Master (Engineering)"
       },
       "department": {},
       "start_date": null,
@@ -1310,12 +1316,12 @@
       "organization_address": null,
       "degree": {
         "ja": "修士（工学）",
-        "en": "Master of Engineering"
+        "en": "Master (Engineering)"
       },
       "award_date": "2022-03",
       "site": {
         "markdown": "* M.S. in Engineering, Toyohashi University of Technology, Mar 2022 \\\n  2022年3月 豊橋技術科学大学 修士（工学）\n  * 修士論文：教師のガイドによって学習の個性化を支援するシステムの開発と反転授業の事前学習動画における検証\n",
-        "source_hash": "a386af76b1e5cf24a1e9e9e7f28e685e0001877c0e223288010a87b09ac74209"
+        "source_hash": "bf97bed3b2acf474044f3df91db6e69009dda2a716e32a8b295e1da7e8612f35"
       },
       "education_ref": "masters-program",
       "orcid_language": "en"
@@ -1329,7 +1335,7 @@
       },
       "role": {
         "ja": "学士（工学）",
-        "en": "Bachelor of Engineering"
+        "en": "Bachelor (Engineering)"
       },
       "department": {},
       "start_date": null,
@@ -1341,12 +1347,12 @@
       "organization_address": null,
       "degree": {
         "ja": "学士（工学）",
-        "en": "Bachelor of Engineering"
+        "en": "Bachelor (Engineering)"
       },
       "award_date": "2020-03",
       "site": {
         "markdown": "* B.S. in Engineering, Toyohashi University of Technology, Mar 2020 \\\n  2020年3月 豊橋技術科学大学 学士（工学）\n  * 卒業論文：インタラクションの質に着目した反転授業の事前学習動画に対するアノテーション手法の提案\n",
-        "source_hash": "8d8fec845cd4d3d26b3e95ac17c452f3f19cad871f8fd3b1cb8781c0fe05b67b"
+        "source_hash": "8fb1e3ddac10fa117bbe042da97a00930588fdff61f3b9a259c3c069249a0ff4"
       },
       "education_ref": "bachelors-program",
       "orcid_language": "en"
@@ -1368,7 +1374,9 @@
       "ongoing": false,
       "visibility": "public",
       "export_enabled": true,
-      "notes": [],
+      "notes": [
+        "2026-12-16 本人が調整したresearchmap公開画面に表示されないため、同サービスへの再登録を除外。学位自体はサイト・ORCIDに保持。"
+      ],
       "organization_address": null,
       "degree": {
         "ja": "準学士",
@@ -1380,7 +1388,10 @@
         "source_hash": "3d52cbff88a01002375713ed832fb7302deadfc798c565d37250ec9a540abc00"
       },
       "education_ref": "toyota-kosen",
-      "orcid_language": "en"
+      "orcid_language": "en",
+      "excluded_services": [
+        "researchmap"
+      ]
     }
   ],
   "education_cv_order": [
@@ -1699,8 +1710,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "数理工学演習Ⅰ",
-        "en": "Mathematical Engineering Exercises I"
+        "ja": "数理工学演習Ⅰ（TA）",
+        "en": "Mathematical Engineering Exercises I (TA)"
       },
       "description": {
         "ja": "2017/12-2018/2\t豊田工業高等専門学校「数理工学演習Ⅰ」"
@@ -1741,8 +1752,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "プログラミング演習Ⅳ",
-        "en": "Programming Exercises IV"
+        "ja": "プログラミング演習Ⅳ（TA）",
+        "en": "Programming Exercises IV (TA)"
       },
       "description": {
         "ja": "2020/12-2021/2\t豊橋技術科学大学「プログラミング演習Ⅳ」"
@@ -1873,8 +1884,8 @@
       "notes": [],
       "organization_address": null,
       "title": {
-        "ja": "情報・知能工学基礎実験",
-        "en": "Basic Experiments in Computer Science and Engineering"
+        "ja": "情報・知能工学基礎実験（TA）",
+        "en": "Basic Experiments in Computer Science and Engineering (TA)"
       },
       "description": {
         "ja": ""
@@ -1990,7 +2001,10 @@
         "source_hash": "17f1726f34b4e1922ab7d09482b92f115d74ace1942abb48915861baf7731ef1"
       },
       "researchmap_id": "55643887",
-      "orcid_put_code": "236404822"
+      "orcid_put_code": "236404822",
+      "venue": {
+        "ja": "大学院教育改革フォーラム2023"
+      }
     },
     {
       "id": "poster-2025-09-27-jset-annual",
@@ -2083,7 +2097,10 @@
         "source_hash": "9f1f2cb14f6911495922a16c2f6f46ba427e7c20f28cd554dd86e060b7c548db"
       },
       "researchmap_id": "55643889",
-      "orcid_put_code": "236464240"
+      "orcid_put_code": "236464240",
+      "venue": {
+        "ja": "TEDxToyotaKOSEN"
+      }
     }
   ],
   "research_data": [],
@@ -2121,5 +2138,19 @@
       "researchmap_id": "55643890",
       "orcid_put_code": "236404662"
     }
-  ]
+  ],
+  "researchmap_display": {
+    "observed_degree_order": [
+      "bachelor-engineering",
+      "master-engineering",
+      "doctor-engineering"
+    ],
+    "requested_degree_order": [
+      "doctor-engineering",
+      "master-engineering",
+      "bachelor-engineering"
+    ],
+    "order_status": "pending-authentication",
+    "verified_public_degrees": 3
+  }
 }
