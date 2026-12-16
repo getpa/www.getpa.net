@@ -84,6 +84,18 @@ def label(value):
     return value.get('ja') or value.get('en') or ''
 
 
+def cv_months(text):
+    """Format CV dates to month precision, including preserved legacy text."""
+    text = re.sub(r'(?<![\w/])(\d{4})/(\d{1,2})(?:/\d{1,2})?(?![\d/])',
+                  lambda m: f'{m[1]}/{int(m[2]):02d}', text)
+    text = re.sub(r'(\d{4})年(\d{1,2})月(?:\d{1,2}日)?',
+                  lambda m: f'{m[1]}年{int(m[2]):02d}月', text)
+    months = {name: i for i, name in enumerate(
+        ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'), 1)}
+    return re.sub(r'\b(' + '|'.join(months) + r') (\d{4})\b',
+                  lambda m: f'{m[2]}/{months[m[1]]:02d}', text)
+
+
 def render(raw, data, section):
     r = effective(raw, data)
     if r.get('site', {}).get('source_hash') == pubs.digest(display_basis(r)):
@@ -143,6 +155,7 @@ def site(data, check=False):
             records = [next(r for r in data[ref['section']] if r['id'] == ref['id']) for ref in data['education_cv_order']]
         replacement = '\n'.join(render(r, data, section).rstrip('\n') for r in records)
         output = before + marker + replacement + '\n\n' + after
+    output = cv_months(output)
     if check and output != original:
         raise ValueError('CV out of date: run python3 scripts/research_profile.py site')
     if not check:
