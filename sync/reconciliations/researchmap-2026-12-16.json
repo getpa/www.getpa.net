@@ -487,27 +487,54 @@
   ],
   "researchmap_display": {
     "observed_degree_order": [
-      "bachelor-engineering",
+      "doctor-engineering",
       "master-engineering",
-      "doctor-engineering"
+      "bachelor-engineering"
     ],
     "requested_degree_order": [
       "doctor-engineering",
       "master-engineering",
       "bachelor-engineering"
     ],
-    "order_status": "pending-authentication",
-    "verified_public_degrees": 3
+    "order_status": "applied",
+    "verified_public_degrees": 3,
+    "verified_at": "2026-12-16T08:33:21.567500+00:00",
+    "evidence": "https://researchmap.jp/getpa"
   },
   "excluded_degrees": [
     "associate-jungakushi"
   ],
-  "note": "公開画面の未表示を削除・非公開のいずれかとは断定しない。再追加を防ぐ。学位順の保存はログイン後に行う。",
+  "note": "本人の明示依頼により学位を博士→修士→学士に並べ替え、保存後のプロフィール表示を確認。学位編集画面にも準学士はなく、researchmapへの再追加を除外する。",
   "verified_at": "2026-12-16T08:15:01.835136+00:00",
   "canonical_degree_display": {
     "doctor-engineering": "博士（工学）",
     "master-engineering": "修士（工学）",
     "bachelor-engineering": "学士（工学）"
   },
-  "changed_record_count": 34
+  "changed_record_count": 34,
+  "degree_order_result": {
+    "status": "applied",
+    "authority": "本人のチャットでの明示依頼",
+    "method": "researchmapの学位編集画面で入力位置を入れ替えて保存",
+    "before": [
+      "bachelor-engineering",
+      "master-engineering",
+      "doctor-engineering"
+    ],
+    "after": [
+      "doctor-engineering",
+      "master-engineering",
+      "bachelor-engineering"
+    ],
+    "verified_at": "2026-12-16T08:33:21.567500+00:00",
+    "evidence": "https://researchmap.jp/getpa",
+    "preserved_fields": [
+      "degree_ja",
+      "degree_en",
+      "institution_ja",
+      "institution_en",
+      "award_date",
+      "visibility"
+    ]
+  }
 }

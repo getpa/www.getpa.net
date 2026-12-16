@@ -613,8 +613,8 @@
         "end_date": "2022-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-16T08:15:01.797051+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
+      "observed_at": "2026-12-16T08:33:21.567500+00:00",
+      "evidence": "https://researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
       "match_score": 4.0
@@ -622,7 +622,7 @@
     "researchmap:degrees:bachelor-engineering": {
       "status": "found",
       "account": "https://researchmap.jp/getpa",
-      "remote_id": "R000085521:degree:0",
+      "remote_id": "R000085521:degree:2",
       "before": {
         "degree": {
           "ja": "学士（工学）",
@@ -641,8 +641,8 @@
         "end_date": "2020-03",
         "ongoing": false
       },
-      "observed_at": "2026-12-16T08:15:01.797051+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
+      "observed_at": "2026-12-16T08:33:21.567500+00:00",
+      "evidence": "https://researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
       "match_score": 4.0
@@ -2361,7 +2361,7 @@
     "researchmap:degrees:doctor-engineering": {
       "status": "found",
       "account": "https://researchmap.jp/getpa",
-      "remote_id": "R000085521:degree:2",
+      "remote_id": "R000085521:degree:0",
       "before": {
         "degree": {
           "ja": "博士（工学）",
@@ -2380,8 +2380,8 @@
         "end_date": "2026-12",
         "ongoing": false
       },
-      "observed_at": "2026-12-16T08:15:01.797051+00:00",
-      "evidence": "https://api.researchmap.jp/getpa",
+      "observed_at": "2026-12-16T08:33:21.567500+00:00",
+      "evidence": "https://researchmap.jp/getpa",
       "read_only": false,
       "public_only": true,
       "match_score": 4.0

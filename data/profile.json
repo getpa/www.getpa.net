@@ -2141,16 +2141,18 @@
   ],
   "researchmap_display": {
     "observed_degree_order": [
-      "bachelor-engineering",
+      "doctor-engineering",
       "master-engineering",
-      "doctor-engineering"
+      "bachelor-engineering"
     ],
     "requested_degree_order": [
       "doctor-engineering",
       "master-engineering",
       "bachelor-engineering"
     ],
-    "order_status": "pending-authentication",
-    "verified_public_degrees": 3
+    "order_status": "applied",
+    "verified_public_degrees": 3,
+    "verified_at": "2026-12-16T08:33:21.567500+00:00",
+    "evidence": "https://researchmap.jp/getpa"
   }
 }
