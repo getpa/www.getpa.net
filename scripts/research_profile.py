@@ -155,7 +155,10 @@ def site(data, check=False):
             records = [next(r for r in data[ref['section']] if r['id'] == ref['id']) for ref in data['education_cv_order']]
         replacement = '\n'.join(render(r, data, section).rstrip('\n') for r in records)
         output = before + marker + replacement + '\n\n' + after
-    output = cv_months(output)
+    media_heading = 'メディア掲載\n======\n'
+    before_media, media_rest = output.split(media_heading, 1)
+    media, after_media = media_rest.split('\n\n', 1)
+    output = cv_months(before_media) + media_heading + media + '\n\n' + cv_months(after_media)
     if check and output != original:
         raise ValueError('CV out of date: run python3 scripts/research_profile.py site')
     if not check:
