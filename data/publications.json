@@ -1189,8 +1189,12 @@
       },
       "source_refs": [
         "https://doi.org/10.14935/jsser.41.2_33",
-        "https://researchmap.jp/getpa/misc/55678799"
-      ]
+        "https://researchmap.jp/getpa/misc/55678799",
+        "https://orcid.org/0009-0004-9912-6283/work/236921073"
+      ],
+      "orcid": {
+        "put_code": "236921073"
+      }
     }
   ]
 }

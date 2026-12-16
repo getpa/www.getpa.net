@@ -3359,6 +3359,31 @@
       "read_only": false,
       "public_only": true,
       "match_score": 100
+    },
+    "orcid:work:2026-12-12-jsser-entrepreneurship": {
+      "status": "found",
+      "account": "0009-0004-9912-6283",
+      "remote_id": "236921073",
+      "before": {
+        "title": "中学校理科におけるアントレプレナーシップ教育プログラムの効果分析",
+        "publication_date": "2026-12-12",
+        "doi": "10.14935/jsser.41.2_33",
+        "venue": "日本科学教育学会研究会研究報告",
+        "url": "https://doi.org/10.14935/jsser.41.2_33",
+        "authors": [
+          "Yu IIDA",
+          "Shintaro UCHIYAMA",
+          "Kae NAKAYA",
+          "Yusuke MORITA"
+        ],
+        "type": "conference-paper",
+        "visibility": "public"
+      },
+      "observed_at": "2026-12-16T08:39:05.891135+00:00",
+      "evidence": "https://orcid.org/0009-0004-9912-6283/work/236921073",
+      "read_only": false,
+      "public_only": true,
+      "match_score": 100
     }
   }
 }
